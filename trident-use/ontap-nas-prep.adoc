@@ -122,8 +122,8 @@ ssl modify -vserver <vserver-name> -server-enabled true -client-enabled true -co
 +
 [listing]
 ----
-security certificate install -type client-ca -cert-name <certificate-name> -vserver <vserver-name>
-security ssl modify -vserver <vserver-name> -client-enabled true
+security certificate install -type client-ca -cert-name <certificate-name>
+security ssl modify -client-enabled true
 ----
 . ONTAP 보안 로그인 역할이 인증서 인증 방법을 지원하는지 확인합니다.
 +

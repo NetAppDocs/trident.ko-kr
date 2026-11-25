@@ -49,7 +49,6 @@
   <block id="9c83e144e5481ac6766f4055e566594d" category="section-title">자세한 내용을 확인하십시오</block>
   <block id="5ff3faebb0ff710340bdbee89a4667ad" category="doc">운영자와 함께 업그레이드하십시오</block>
   <block id="4ab464bddccdcbc36fab4cea802025f9" category="list-text">매니페스트에서 트라이디오케스트레이터 CRD를 만듭니다.</block>
-  <block id="ba09ee47d11962c1ccd13d7e1f10e6c5" category="doc">이전 버전의 문서</block>
   <block id="2fae32629d4ef4fc6341f1751b405e45" category="doc">보안</block>
   <block id="f40aef657c875e42158050f63dcfbb6f" category="section-title">ONTAP SAN 백엔드에 CHAP 인증을 사용합니다</block>
   <block id="d4e0ad8fd8e11d87eb431051692db344" category="section-title">NetApp HCI 및 SolidFire 백엔드에서 CHAP 인증을 사용합니다</block>
@@ -466,7 +465,6 @@
   <block id="5f4dcc3b5aa765d61d8327deb882cf99" category="paragraph">암호</block>
   <block id="4d3fd9a7ab4c84b857fc26b2633237d0" category="paragraph">클러스터/SVM에 연결하는 암호 자격 증명 기반 인증에 사용됩니다</block>
   <block id="19dce7ac7f5290fc8fa218ad0c858df5" category="paragraph">clientPrivateKey를 선택합니다</block>
-  <block id="8c5e8d4f9acf9295e1a96feef0c0b516" category="paragraph">Base64 - 클라이언트 개인 키의 인코딩된 값입니다. 인증서 기반 인증에 사용됩니다</block>
   <block id="039e9d80fa53ba861c06b590ba3f9d34" category="paragraph">챕터 사용자 이름</block>
   <block id="a7128cd45d4a277fe5c6ed6f6c4238f7" category="paragraph">인바운드 사용자 이름입니다. useCHAP = TRUE인 경우 필수입니다. ONTAP-SAN과 ONTAP-SAN 경제입니다</block>
   <block id="f9d0dc78b203f2c1106dc0c7d58a5397" category="paragraph">챕터시토시크릿</block>
@@ -1211,7 +1209,6 @@
   <block id="021e9ae5361eb14975bf9a30f99770f5" category="paragraph">무엇이 잘못되었는지 알 수 있도록 디버그 모드를 켜고 무엇이 문제인지 이해하는 데 도움이 되는 ''-d' 인수를 사용하여 설치 프로그램을 다시 실행할 수 있습니다.</block>
   <block id="01539f4f1fd20792cbbae6bb0506cc20" category="paragraph">이 문제를 해결한 후 다음과 같이 설치를 정리한 다음 'tridentctl install' 명령을 다시 실행할 수 있습니다.</block>
   <block id="7d0ee6fed10d3d4e5c9ee496729ab519" category="sidebar">릴리스 정보</block>
-  <block id="93168a8084b3e838d2932c4734bd234e" category="sidebar">이전 버전</block>
   <block id="312b0dc38b01ff32c1b2f5f81ee1ab2d" category="sidebar">Trident 연산자를 사용하여 배포합니다</block>
   <block id="386307d41b3f4169a1e6e046a727cdd2" category="sidebar">Trident 연산자를 사용하여 업그레이드합니다</block>
   <block id="81a123ccab93cd947289b672b0e50348" category="sidebar">데모 자습서</block>
@@ -2040,7 +2037,6 @@
   <block id="c1fd85851a162222ab0690383666bd47" category="paragraph"><block ref="05b6053c41a2130afd6fc3b158bda4e6" prefix="" category="inline-code"></block></block>
   <block id="bf0a8b77dbb95465376fb2cfec90b422" category="paragraph"><block ref="76bb7251da6a3c88e629c03a402b9d15" prefix="" category="inline-code"></block></block>
   <block id="1dedbfd605df8b562acc8f759a8e9acc" category="list-text">를 실행하는 Kubernetes 클러스터 <block ref="229e1052bb9ecd8cf2680d6f44691174" category="inline-link-macro-rx"></block></block>
-  <block id="17c5eeb01739643b5aef94fe18b6c849" category="paragraph">버전 선택기를 사용하여 최신 버전과 이전 버전 4개를 탐색하거나 아래 링크를 사용할 수 있습니다.</block>
   <block id="2122a8acb599837078e6b76436e892c4" category="list-text">이제 Trident에서 Kubernetes 1.27이 지원됩니다. Kubernetes를 업그레이드하기 전에 Trident를 업그레이드하십시오.</block>
   <block id="38a0b9f59e6fe23e1617dc0e78498afe" category="section-title">강제 분리에 대한 세부 정보</block>
   <block id="20c0c9efee2da2645ec0eefaf3c75d8c" category="inline-link-macro">Kubernetes: 노드 정상 종료 아님</block>
@@ -2322,7 +2318,6 @@
   <block id="33ab2c3f94452baf7f17dab03982edfb" category="paragraph">이후<block ref="ae61bf6af1a7406b62c72a4bef1ab62d" prefix=" " category="inline-code"></block> 이 업데이트되면 운영자가 업데이트를 처리하고 기존 설치를 패치합니다. 이 경우 새 Pod가 생성되어 적절히 설치가 수정될 수 있습니다.</block>
   <block id="ac0482b416d6b2d907db760f79e018a7" category="example-title">&lt;strong&gt; Clean &lt;/strong&gt; 재설치</block>
   <block id="6429305365094c29848a93a6d17a7f53" category="list-text">https://github.com/NetApp/trident/tree/master/trident-installer/sample-input[sample input^] 디렉토리에는 https://github.com/NetApp/trident/blob/master/trident-installer/sample-input/storage-class-samples/storage-class-basic.yaml.templ와 같은 예가 포함되어 있습니다<block ref="9abb8c7777ddb413820ee07d5d93aa4a" prefix="[" category="inline-code"></block>^] 및 링크: https://github.com/NetApp/trident/blob/master/trident-installer/sample-input/storage-class-samples/storage-class-bronze-default.yaml<block ref="69ae2d9a6d831af7488e53fec053b77e" prefix="[" category="inline-code"></block>^].</block>
-  <block id="2251733916a92fc0c61d943165128928" category="inline-link-macro">이전 버전</block>
   <block id="7bd3bf704987c7c25848acd94f0e499d" category="list-text">사용<block ref="8dd3e3fab389d3d56b4dbea697d52e91" prefix=" " category="inline-code"></block> 를 눌러 포드를 검사합니다.</block>
   <block id="672218727121432fb7209f42c6a00514" category="list-text"><block ref="672218727121432fb7209f42c6a00514" category="inline-link-macro-rx"></block></block>
   <block id="a81c3a8630da0b8548245caae368a3c2" category="inline-link-macro">운영자 업그레이드 워크플로우를 이해합니다</block>
@@ -2352,7 +2347,6 @@
   <block id="55f6e2744208ccefe34f3e05ced2c988" category="section-title">Helm 설치를 제거합니다</block>
   <block id="99dec4df69ba043a5eb3118e1e0b364e" category="section-title">를 제거합니다<block ref="c67fd1b99934afa248dfeb285a9a4191" prefix=" " category="inline-code"></block> 설치</block>
   <block id="3ef75911ec16a9d0ba70cfd4e68dcb71" category="section-title">수동 설치를 업그레이드합니다</block>
-  <block id="b0e74afe1fdeb605b5c47b501c43b71b" category="inline-link-macro">설치된 버전</block>
   <block id="eb7a4fa3d9aff7ec5b23abb8b82d516b" category="paragraph">Trident는 운영자를 설치하고 Kubernetes 버전에 대한 관련 오브젝트를 생성하는 데 사용할 수 있는 번들 파일을 제공합니다.</block>
   <block id="613909529798c8a2543da8e954e5d742" category="section-title">에서 업그레이드<block ref="c67fd1b99934afa248dfeb285a9a4191" prefix=" " category="inline-code"></block> Trident 운영자에 설치</block>
   <block id="9142b40107d9c5a0b86ef0ce8c25a88b" category="paragraph">에서 Trident 운영자의 최신 릴리즈로 업그레이드할 수 있습니다<block ref="c67fd1b99934afa248dfeb285a9a4191" prefix=" " category="inline-code"></block> 설치: 기존 백엔드 및 PVC를 자동으로 사용할 수 있습니다.</block>
@@ -2931,18 +2925,6 @@ AKS 클러스터에서 관리되는 ID가 설정된 경우 선택 사항입니�
   <block id="284bb2f9d2596017aa72985df760fdb3" category="list-text">백엔드 범위 igroup(23.04부터 더 이상 사용되지 않음)만 사용 중인 경우 iSCSI 자동 복구가 SCSI 버스에서 정확한 LUN ID에 대한 SCSI 재검색을 시작합니다.</block>
   <block id="0d6cf1de077f00140ee25c03f94e4805" category="list-text">노드당 igroup과 백엔드 범위 igroup이 함께 사용되고 있는 경우 iSCSI 자동 복구가 SCSI 버스에서 정확한 LUN ID에 대한 SCSI 재검색을 시작합니다.</block>
   <block id="472039bf3422ff2697dba6fc9fdd57d8" category="inline-link-macro">Trident 지원 라이프사이클</block>
-  <block id="c45d9c1b397ff706a7a39c069930c677" category="inline-link">Trident 24.06 을 참조하십시오</block>
-  <block id="d0fd12656eeec63fe137c83181c17c0b" category="list-text"><block ref="d0fd12656eeec63fe137c83181c17c0b" category="inline-link-rx"></block></block>
-  <block id="45d1e500370372fc7e76e110b5aff92d" category="inline-link">Trident 24.02 를 참조하십시오</block>
-  <block id="b735f50352c31f80267e7a6fc57ce804" category="list-text"><block ref="b735f50352c31f80267e7a6fc57ce804" category="inline-link-rx"></block></block>
-  <block id="b4dfeb42b5c9816777494eeb7a772461" category="inline-link">Trident 23.10 을 참조하십시오</block>
-  <block id="55cad0455da7cf59434d9f8ff225c39b" category="list-text"><block ref="55cad0455da7cf59434d9f8ff225c39b" category="inline-link-rx"></block></block>
-  <block id="8806d0d5f26e8a704b5d26c076c531bd" category="inline-link">Trident 2007년 3월</block>
-  <block id="9c74a4e8266dd7e50d12a159c32d6b10" category="list-text"><block ref="9c74a4e8266dd7e50d12a159c32d6b10" category="inline-link-rx"></block></block>
-  <block id="3a4e6f76b26aa8878f5798aba052777c" category="inline-link">Trident 23.04 를 참조하십시오</block>
-  <block id="5bff8eb1dea519dd15a076031fa9f288" category="list-text"><block ref="5bff8eb1dea519dd15a076031fa9f288" category="inline-link-rx"></block></block>
-  <block id="5382f4fbc3622ef143d9ddbe033351ab" category="inline-link">Trident 23.01 을 참조하십시오</block>
-  <block id="a9425b076f0cf301dc3a2d77e67816ca" category="list-text"><block ref="a9425b076f0cf301dc3a2d77e67816ca" category="inline-link-rx"></block></block>
   <block id="c48696f9d5a5a881f7f2f08fd40ce424" category="summary">Trident 설치, 구성, 업그레이드 및 문제 해결에 대한 질문과 대답을 찾아보십시오.</block>
   <block id="d9aca3de44ae0828dd89d53663e6e4c8" category="section-title">Trident를 얼마나 자주 릴리즈합니까?</block>
   <block id="d68e1eab03012de1cfe733b0e5a56e0a" category="paragraph">24.02 릴리즈부터 Trident는 2월, 6월, 10월 등 4개월마다 릴리즈됩니다.</block>
@@ -3279,7 +3261,6 @@ AKS 클러스터에서 관리되는 ID가 설정된 경우 선택 사항입니�
   <block id="424054df70ee64ca6c70f04f668acb1e" category="paragraph">Tridentctl은 kubectl과 유사한 플러그인을 지원합니다. Tridentctl은 플러그인 바이너리 파일 이름이 "tridentctl-&lt;plugin&gt;" 체계를 따르고 바이너리가 경로 환경 변수를 나열한 폴더에 있는 경우 플러그인을 감지합니다. 검색된 모든 플러그인은 tridentctl 도움말의 플러그인 섹션에 나열됩니다. 필요한 경우 환경 변수 TRIDENTCTL_PLUGIN_PATH에 플러그인 폴더를 지정하여 검색을 제한할 수도 있습니다(예:<block ref="d8923b227a7eb64a54abbd6aa4ee0f6d" prefix=" " category="inline-code"></block>). 변수가 사용되는 경우, tridenctl 은 지정된 폴더에서만 검색합니다.</block>
   <block id="deeb141b9b83e90418e171a1871e4c4c" category="summary">Trident를 설치하는 데 사용한 Trident를 제거하는 것과 동일한 방법을 사용해야 합니다. 업그레이드, 종속성 문제 또는 실패하거나 불완전한 업그레이드 후에 발견된 버그에 대한 수정이 필요한 경우 Trident를 제거하고 해당 버전에 대한 특정 지침을 사용하여 이전 버전을 다시 설치해야 합니다.</block>
   <block id="7fdff6d1496ee07f5530882ace839236" category="paragraph">Trident를 설치하는 데 사용한 Trident를 제거하는 것과 동일한 방법을 사용해야 합니다.</block>
-  <block id="e2f3eebc5fb0722c4ff76f470c4c3644" category="list-text">업그레이드, 종속성 문제 또는 실패하거나 불완전한 업그레이드 후에 발견된 버그에 대한 수정이 필요한 경우 Trident를 제거하고 해당 지침에 따라 이전 버전을 다시 설치해야 <block ref="e168bf6cc8da3b05fae6b22bcd12ba37" category="inline-link-macro-rx"></block>합니다. 이전 버전으로 _download_하는 유일한 권장 방법입니다.</block>
   <block id="0a5e338ee1a9820e7a4a7d64f09e4a90" category="inline-link-macro">Trident 및 CRD를 완전히 제거합니다</block>
   <block id="bfc34bbf9ae6407400b3d77e0e84543b" category="list-text">간편한 업그레이드 및 재설치를 위해 Trident를 제거해도 Trident에서 생성한 CRD 또는 관련 개체는 제거되지 않습니다. Trident 및 모든 해당 데이터를 완전히 제거해야 하는 경우 을 참조하십시오<block ref="a2addcf593ef6071e49d2a678662f830" category="inline-link-macro-rx"></block>.</block>
   <block id="39596b8f60148eb1bbb5294ed08b18e3" category="paragraph">Kubernetes 클러스터를 사용 중단하는 경우, 를 제거하기 전에 Trident에서 만든 볼륨을 사용하는 모든 애플리케이션을 삭제해야 합니다. 따라서 PVC가 삭제되기 전에 Kubernetes 노드에 게시되지 않습니다.</block>
@@ -3297,7 +3278,6 @@ AKS 클러스터에서 관리되는 ID가 설정된 경우 선택 사항입니�
   <block id="a958e7fa65b27b4be8589d6d0de8d135" category="list-text">현재 설치된 Trident 버전(version_n_)을 검색합니다.</block>
   <block id="0efdc02c2d9fa1fcf31ff85fec4ed8de" category="summary">운영자를 사용하여 기존 Trident 설치를 쉽게 업그레이드할 수 있습니다.</block>
   <block id="9a98985a342ee2d7d213394e90d838a9" category="doc">Trident operator 또는 Helm을 사용하여 Trident 설치를 업그레이드합니다</block>
-  <block id="18466b7fafaca62c9c0d2438889ca0c6" category="admonition">네임스페이스 범위 연산자(버전 20.07 ~ 20.10)를 사용하여 설치된 Trident에서 업그레이드하려면 Trident의 업그레이드 지침을 <block ref="567dd1ff029f25a404a69ff1e3c8d83b" category="inline-link-macro-rx"></block>사용하십시오.</block>
   <block id="76e06d694db0c428e4d51e3354a7a4bd" category="list-text">Trident 버전 확인:</block>
   <block id="1863fa40be678d4efa33c952a5cba52e" category="paragraph">Trident Helm 설치를 업그레이드할 수 있습니다.</block>
   <block id="b2095ed231848e69cbd92e44defb033b" category="admonition">Trident가 설치된 Kubernetes 클러스터를 1.24에서 1.25 이상으로 업그레이드할<block ref="b326b5062b2f0e69046810717534cb09" prefix=" " category="inline-code"></block><block ref="cd01e1bae83933b9c59c914bc71332ac" prefix=" " category="inline-code"></block> 경우 클러스터를 업그레이드하기 전에 value.yaml을 명령으로 설정하거나<block ref="96d5d0b9a6e3e01b2ae2ed889f75d22e" prefix=" " category="inline-code"></block> 명령에 추가해야<block ref="94ef2a130a825358ab3002442d6e5145" prefix=" " category="inline-code"></block> 합니다.</block>
@@ -3451,7 +3431,6 @@ AKS 클러스터에서 관리되는 ID가 설정된 경우 선택 사항입니�
   <block id="b1ae71d1cd3967fcca9453f4087b19ef" category="list-text">Kubernetes 1.25에 대한 지원 추가 Kubernetes 1.25로 업그레이드하기 전에 Trident를 22.10으로 업그레이드해야 합니다.</block>
   <block id="95b61962ec35cc252a4791e4101c5aaa" category="list-text">ONTAP-SAN 볼륨은 이제 노드별 igroup을 사용하며 해당 노드에 능동적으로 게시되는 LUN만 igroup에 매핑하여 보안 상태를 향상합니다. Trident가 활성 워크로드에 영향을 주지 않고 안전하게 수행할 수 있다고 판단하면 기존 볼륨이 새로운 igroup 체계로 자동으로 전환됩니다.</block>
   <block id="5e65f8ef909da6c604c403e32b1b48ee" category="paragraph">설치 시 Trident에서 사용할 수 있는 권한을 자세히 설명하는 새<block ref="305368b4f0d008a807e095ab9da58448" category="inline-link-macro-rx"></block>(PSS) 섹션이 추가되었습니다.</block>
-  <block id="1709d6f66b1414fcc9f298c36d33f86b" category="paragraph">NetApp은 제품과 서비스를 지속적으로 개선 및 개선하고 있습니다. Trident의 최신 기능은 다음과 같습니다. 이전 릴리스는 을<block ref="25da125dffad1d6323c21354bccf0203" category="inline-link-rx"></block>참조하십시오.</block>
   <block id="0e258ce589a7c5edca46e96701e7a846" category="list-text">SolidFire 볼륨에 32개가 넘는 스냅샷이 생성될 때 Trident 성능이 저하되는 문제가 해결되었습니다.</block>
   <block id="abf7e791f62ca6d68b31527c63563786" category="list-text">Trident에서 종료 시 심각한 오류를 기록하는 문제가 해결되었습니다(GitHub 문제 597).</block>
   <block id="20179fee7c8b97f5118f8bb139c3e3ee" category="list-text">모든 Trident 설치 관리자가 일반 Kubernetes를 OpenShift로 식별할 수 있는 문제가 해결되었습니다(GitHub 문제 639).</block>
@@ -4327,8 +4306,6 @@ AKS 클러스터에서 관리되는 ID가 설정된 경우 선택 사항입니�
   <block id="378e6f0ba7080535a4462b5311befb40" category="paragraph">이 명령을 실행하면 원래 클러스터, 해당 응용 프로그램 이름, 타임스탬프 및 아카이브 경로를 비롯하여 AppVault에 사용 가능한 백업이 표시됩니다.</block>
   <block id="053aba80de03f3fdf626d1c858342330" category="list-text">AppVault 이름 및 보관 경로를 사용하여 응용 프로그램을 대상 클러스터로 복원합니다.</block>
   <block id="4ef55c1fec2de9218af40d16cbc021a4" category="list-text">다음 명령을 사용하여 응용 프로그램을 복원하고 대괄호 안의 값을 사용자 환경의 정보로 바꿉니다. 네임스페이스 매핑 인수는 콜론으로 구분된 네임스페이스를 사용하여 소스 네임스페이스를 Source1:dest1, source2:dest2 형식으로 올바른 대상 네임스페이스에 매핑합니다. 예를 들면 다음과 같습니다.</block>
-  <block id="41ee1e1e674f49a8e3c78fc5517b1b83" category="inline-link">Trident 24.10 을 참조하십시오</block>
-  <block id="330905133ec61fb32dbdb0593cf466a2" category="list-text"><block ref="330905133ec61fb32dbdb0593cf466a2" category="inline-link-rx"></block></block>
   <block id="14151311f8b442ecc7db1533868dccd9" category="paragraph">권장하지는 않지만 두 개의 Trident 인스턴스에 대해 동일한 백엔드 SVM을 사용할 수 있습니다. 설치하는 동안 각 인스턴스에 대해 고유한 볼륨 이름을 지정하거나 파일에 고유한<block ref="641b2675465e765661450709e2351a8e" prefix=" " category="inline-code"></block> 매개 변수를<block ref="57a3822fdb39e72cdc47d89fd04ce467" prefix=" " category="inline-code"></block> 지정합니다. 이는 두 인스턴스에 대해 동일한 FlexVol volume를 사용하지 않도록 하기 위한 것입니다.</block>
   <block id="c45e7f5f358ba554413458272da37266" category="paragraph">이<block ref="caafdf62a2c609bfa5316118231a1007" prefix=" " category="inline-code"></block> 드라이버는 동일한 FlexVol volume에 최대 200개의 qtree(50~300개 범위에서 구성 가능), 클러스터 노드당 100,000개 qtree, 클러스터당 2.4M을 생성합니다. 이코노미 드라이버에서 서비스되는 새 항목을 입력하면<block ref="2b3f8e4d49589c4452db0a07d619d824" prefix=" " category="inline-code"></block> 운전자는 새 Qtree를 서비스할 수 있는 FlexVol volume가 이미 있는지 확인합니다. Qtree를 서비스할 수 있는 FlexVol volume가 존재하지 않으면 새 FlexVol volume가 생성됩니다.</block>
   <block id="53f6fbaa0c2bc4ebb4fc98f8a0337c54" category="paragraph">드라이버에서는 사용할 수도 있지만 FlexVol volume 레벨의 세분화된 레벨에서는 사용할 수<block ref="caafdf62a2c609bfa5316118231a1007" prefix=" " category="inline-code"></block> 없습니다. Trident에서 프로비저닝한 볼륨에 대해 스냅샷을 생성할 수 있도록 하려면 backend 매개 변수 옵션을<block ref="0a236e7685e50a59df980d0a30929d6c" prefix=" " category="inline-code"></block> ONTAP 백엔드에 정의된 대로 원하는 스냅샷 정책으로 설정합니다. 스토리지 컨트롤러에서 생성한 모든 스냅샷은 Trident에서 알 수 없습니다.</block>
@@ -4431,7 +4408,6 @@ AKS 클러스터에서 관리되는 ID가 설정된 경우 선택 사항입니�
   <block id="fcc539559cb740199f02074f11b246c3" category="paragraph">IPv6 플래그를 사용하여 Trident가 설치된 경우 IPv6 주소를 사용하도록 설정할 수 있습니다. IPv6 주소는 과 같이 대괄호로 정의해야<block ref="33e9328e92e3ef05629093b4693b3925" prefix=" " category="inline-code"></block> 합니다.</block>
   <block id="3b4dab2ec7635dde859482b32c23ab9f" category="paragraph">원활한 MetroCluster 전환은 를 <block ref="41195e18a4a81a05f5c5a6be365a5602" category="inline-xref-macro-rx"></block>참조하십시오.</block>
   <block id="2c8c9fb51502e9a1b2d2539b4d21a27b" category="cell">프로토콜 LIF의 IP 주소입니다. IPv6 플래그를 사용하여 Trident가 설치된 경우 IPv6 주소를 사용하도록 설정할 수 있습니다. IPv6 주소는 과 같이 대괄호로 정의해야<block ref="33e9328e92e3ef05629093b4693b3925" prefix=" " category="inline-code"></block> 합니다. *iSCSI에 대해 지정하지 마십시오.* Trident는 을 사용하여 <block ref="2de2f329c45219df280af5a70ed7a17c" category="inline-link-macro-rx"></block>다중 경로 세션을 설정하는 데 필요한 iSCSI LIF를 검색합니다. 이 명시적으로 정의된 경우 경고가<block ref="ea76b2438eb5996eb2c347e7341ed59a" prefix=" " category="inline-code"></block> 생성됩니다. * MetroCluster의 경우 생략합니다. * 를 <block ref="41195e18a4a81a05f5c5a6be365a5602" category="inline-xref-macro-rx"></block>참조하십시오.</block>
-  <block id="1f5f7f2866fe3a2c557b2ea38e4c2137" category="cell">iSCSI,<block ref="eac89e2640666fd1076a776e4b748fae" prefix=" " category="inline-code"></block> NVMe/TCP 또는<block ref="0f64d0456878c73cbec1ccea842a6f14" prefix=" " category="inline-code"></block> FC(SCSI over Fibre Channel)를 선택할 때<block ref="39eea648dab96b0ee6022dabb38bc420" prefix=" " category="inline-code"></block> 사용합니다.</block>
   <block id="b1b6ee25d859768bce6271cfb4265c37" category="admonition">NetApp ONTAP on Trident와 함께 Amazon FSx를 사용하는 경우, NetApp은 IP 주소 대신 LIF에 대한 DNS 이름을 지정할 것을 권장합니다.</block>
   <block id="d5be4c1bab384a780d2912d10b295308" category="paragraph">원활한 스위치오버 및 스위치백의 경우 를 사용하여 SVM을 지정하고<block ref="a6ea6092cb7b9c5f31909eb4be8fa5ea" prefix=" " category="inline-code"></block> 매개 변수를 생략합니다.<block ref="924ff83ff1e671bacfb07ff12b845703" prefix=" " category="inline-code"></block> 예를 들면 다음과 같습니다.</block>
   <block id="c905ec8a79a58aa12ad3c7ae35e3127d" category="example-title">FCP(SCSI over FC) 예</block>
@@ -4789,13 +4765,10 @@ AKS 클러스터에서 관리되는 ID가 설정된 경우 선택 사항입니�
   <block id="4d1a32c0e466ff9011c60655b98dbf71" category="inline-link-macro">Amazon EKS 애드온을 사용한 FSx for ONTAP에 대한 자동 Trident 백엔드 구성</block>
   <block id="607ed18429282657fb3f6b377df32f8c" category="inline-link-macro">Google Cloud NetApp Volumes for SMB Protocol을 갖춘 NetApp Trident</block>
   <block id="ee031d295c711ed3119e4ca1bf2829b1" category="inline-link-macro">Kubernetes 블록 스토리지를 위한 NetApp ASA r2 시스템의 잠재력 활용</block>
-  <block id="a1862e00d8111386cdf238bd23bb97db" category="inline-link">Trident 25.02 을 참조하십시오</block>
-  <block id="25bdd2f6eb0ca7663bf4152396a74a09" category="list-text"><block ref="25bdd2f6eb0ca7663bf4152396a74a09" category="inline-link-rx"></block></block>
   <block id="e26bc895e5bb00237e35bd08e101a228" category="inline-link-macro">25.06</block>
   <block id="e388180fa8946253a28286d92fcbc393" category="cell">2028년 6월</block>
   <block id="61a3094d46fa14bffb9067eeb8d3405a" category="paragraph"><block ref="61a3094d46fa14bffb9067eeb8d3405a" category="inline-link-macro-rx"></block></block>
   <block id="843e8c92f2887fa83e4564f86e6a7ca0" category="list-text">설치된 버전의 4 릴리스 창 내에 있는 모든 대상 릴리스에 대해 직접 업그레이드를 수행할 수 있습니다. 예를 들어 24.06(또는 24.06 도트 릴리스)에서 25.06로 직접 업그레이드할 수 있습니다.</block>
-  <block id="d4ea8129c0158e8c6ac0b3bb00a333e5" category="list-text">릴리스 4개가 아닌 다른 릴리스에서 업그레이드하는 경우 여러 단계로 업그레이드를 수행합니다. 에서 4개의 릴리스 윈도우에 맞는 가장 최신 릴리스로 업그레이드하려는 의 업그레이드 지침을 <block ref="a799aa6eaf3a5192b34ea19f24bb716f" category="inline-link-macro-rx"></block> 사용합니다. 예를 들어, 23.07을 실행하고 있고 25.06로 업그레이드하려는 경우:</block>
   <block id="96643a0b653f3484db440bd905d8e591" category="list-text">23.07에서 24.06로 첫 번째 업그레이드.</block>
   <block id="0d5f6bd4062e1e564fa83bfc5eb6a64c" category="list-text">그런 다음 24.06에서 25.06로 업그레이드합니다.</block>
   <block id="bc08c4a5eed12311fe8187fb000dd58a" category="paragraph">Amazon S3 정책에 대한 자세한 내용은 다음 예제를 참조하세요. <block ref="61017e44ea21b481e69f04f8ac510768" category="inline-link-rx"></block> .</block>
@@ -5067,8 +5040,6 @@ AKS 클러스터에서 관리되는 ID가 설정된 경우 선택 사항입니�
   <block id="1ad8c45e73d79fb1d5606c962d0f3cda" category="list-text">필요한 옵션을 선택하고 *설치*를 클릭하여 운영자 구성을 엽니다.</block>
   <block id="3bcd8afe0d2e66ac8ee08b64d8ab5aa9" category="admonition">최신 운영자 버전을 선택했는지 확인하세요.</block>
   <block id="e1834934410991eaa116cd9cffd2e554" category="list-text">모든 매개변수를 그대로 두고 *설치*를 클릭합니다.</block>
-  <block id="8b29df4adf6fbbaec0828beed4564d1b" category="list-text">운영자 세부 정보를 보려면 *운영자 보기*를 클릭하세요.</block>
-  <block id="7b61a3bcc8bbd41470bf0de7fcfd839e" category="list-text">*YAML 보기*를 클릭하고 다음을 양식에 붙여넣습니다.</block>
   <block id="5df2f935f2bc3df2c6378f665b3d6659" category="list-text">추가할 수 있습니다<block ref="e9a7558decb5e432d8b7c4d536cc9876" prefix=" " category="inline-code"></block> 모든 OpenShift 워커 노드에서 iSCSI 및 Multipath 서비스를 구성하고 활성화하기 위한 매개변수입니다.</block>
   <block id="f61306bfa8c6de676059739358d4479f" category="list-text">*만들기*를 클릭하면 Trident Orchestrator가 완전히 설치됩니다.</block>
   <block id="7f95b6a9d45bd5ee11107a5abb5dd69c" category="section-title">Trident 운영자 제거</block>
@@ -5093,12 +5064,10 @@ AKS 클러스터에서 관리되는 ID가 설정된 경우 선택 사항입니�
   <block id="4bdb23ea513714e3ddde2986c05c669f" category="inline-link-macro">데이터 일관성 향상: Trident 사용한 OpenShift 가상화의 볼륨 그룹 스냅샷</block>
   <block id="a21cecd213989d401167ec6cfba8d998" category="list-text">2024년 11월 11일: <block ref="daed3e0cfbeb06368e36167c5fc4f468" category="inline-link-macro-rx"></block></block>
   <block id="dcae39a3bdbd6a2685507ccc14623d62" category="list-text">클러스터에 Prometheus ServiceMonitor CRD를 적용합니다.</block>
-  <block id="710d51eba716c95765550f52a1c4fd61" category="cell"><block ref="4aff31f193e6ea4df2a1c4f841bad5d6" prefix="" category="inline-code"></block></block>
   <block id="68087b4c898b9466dc989d8086e173dc" category="cell">대부분의 Kubernetes API 작업에 대한 기본 180초 시간 제한을 재정의합니다(0이 아닌 경우 초 단위).</block>
   <block id="bd3dd99c8eae44e2ae2bfc8f00dc3db0" category="cell"><block ref="045117b0e0a11a242b9765e79cbf113f" prefix="" category="inline-code"></block></block>
   <block id="44a97f581d6467983edc4e5900722f32" category="list-text">수동 운영자 기반 배포가 있고 Helm 기반 Trident 운영자 배포를 사용하려는 경우 먼저 운영자를 수동으로 제거한 다음 Helm을 설치해야 합니다.  이를 통해 Helm은 필요한 레이블과 주석을 사용하여 Trident 연산자를 배포할 수 있습니다.  이렇게 하지 않으면 Helm 기반 Trident 운영자 배포가 실패하고 레이블 검증 오류와 주석 검증 오류가 발생합니다.</block>
   <block id="96fa331785e435bbddfc7f404fa5ce84" category="list-text">만약 당신이 가지고 있다면<block ref="c67fd1b99934afa248dfeb285a9a4191" prefix=" " category="inline-code"></block> 기반 배포의 경우 Trident 제거하지 않고도 Helm 기반 또는 Operator 기반 배포를 수행할 수 있습니다.</block>
-  <block id="ebc465247274e830568c785a604321aa" category="paragraph">Kubernetes 작업에 대한 시간 초과입니다.</block>
   <block id="487b75b94dd20a59c7005f9de6a6c4a0" category="admonition">그만큼<block ref="d5276bb17ae062102e883a18454c2f1b" prefix=" " category="inline-code"></block> 매개변수는 Trident 설치에만 적용됩니다.</block>
   <block id="0784343c721b59e3c2426a1b76297982" category="admonition">그만큼<block ref="b958a6de9ca123713491252f2ab02f59" prefix=" " category="inline-code"></block> 매개변수는 Trident 설치에만 적용됩니다.</block>
   <block id="1fceae4a3c0d1966481601a7ac4d1f83" category="cell">autoSupport.proxy</block>
@@ -5207,8 +5176,6 @@ AKS 클러스터에서 관리되는 ID가 설정된 경우 선택 사항입니�
   <block id="7cf94358f605f1f7e8dbc9526c3af907" category="cell">트라이던트.넷앱.io/스킵리커버리큐</block>
   <block id="fd94acda3d48b098f39b5364b959552d" category="cell">skipRecoveryQueue</block>
   <block id="7ea9fc727097fba59345a8e9de8695fa" category="cell">온탑-나스, 온탑-나스-이코노미, 온탑-나스-플렉스그룹, 온탑-샌, 온탑-샌-이코노미</block>
-  <block id="2f2d18de2d892d2628bd1d6072de9b16" category="inline-link">Trident 25.06</block>
-  <block id="9266010dfc4c6c6414f01708ce347cc8" category="list-text"><block ref="9266010dfc4c6c6414f01708ce347cc8" category="inline-link-rx"></block></block>
   <block id="6437a2e69fcb32c6cdefec8d1f3273ba" category="paragraph">오늘부터 주문형 스냅샷 지원이 가능합니다.<block ref="8321592ce24c8a122ecf26a63cfca407" prefix=" " category="inline-code"></block> ,<block ref="844e84da8e822b4a33c4d8188da97937" prefix=" " category="inline-code"></block> ,<block ref="73a3350a1b91aeb6e2836fdf5975672c" prefix=" " category="inline-code"></block> ,<block ref="3016c12c1db45f14c80c9c1731b9c26a" prefix=" " category="inline-code"></block> ,<block ref="c0d2a793e71b152662b3e8cd2da00620" prefix=" " category="inline-code"></block> , 그리고<block ref="bc5779a2d33eeb1304bae57f15920cfc" prefix=" " category="inline-code"></block> 백엔드 드라이버.</block>
   <block id="58ae73775a90ed0f630510fb5ac16d15" category="inline-link-macro">25.10</block>
   <block id="9067fce7e82eb78564685065686e7c0a" category="paragraph"><block ref="9067fce7e82eb78564685065686e7c0a" category="inline-link-macro-rx"></block></block>
@@ -5821,8 +5788,6 @@ AKS 클러스터에서 관리되는 ID가 설정된 경우 선택 사항입니�
   <block id="1dba8f0975c45572eb495fa5122b37e8" category="cell">ONTAP(LDAP를 사용하는 NFS/SMB)</block>
   <block id="b7f43df36fb2e13c1c3d456da9ceba9e" category="cell">유사, 이름 확인/인증의 경우 AD로 제한합니다.</block>
   <block id="e447b6c9645ce6cd63337d813a552cd5" category="sidebar">Trident ASA r2 스토리지 시스템 지원</block>
-  <block id="60706cc94c04d32db6c18b4fb8b21f21" category="inline-link">Trident 25.10</block>
-  <block id="69a4986cbe93f4162ce953d8e917b215" category="list-text"><block ref="69a4986cbe93f4162ce953d8e917b215" category="inline-link-rx"></block></block>
   <block id="627219ce2083b03812e10846d1307811" category="list-text">*spec.runImmediately*: (_선택 사항_) <block ref="b326b5062b2f0e69046810717534cb09" prefix=" " category="inline-code"></block>로 설정하면 스케줄 생성 시 일회성으로 즉시 기준선 실행(보존 설정에 따른 백업 및/또는 스냅샷)을 트리거합니다. 기본값은 <block ref="68934a3e9455fa72420237eb05902327" prefix=" " category="inline-code"></block>입니다. 이 설정은 이후 반복 실행에는 영향을 미치지 않습니다.</block>
   <block id="b267d2c4b44dd537f81ddd4d1ca1cdd8" category="paragraph">즉시 실행이 포함된 스케줄에 대한 YAML 예:</block>
   <block id="ea89dfc546da2da95449976a3262efd9" category="list-text">*즉시 기준선 보호*: <block ref="40c288e5937b634afc8b0a225fcdb4cf" prefix=" " category="inline-code"></block>을 사용하여 첫 번째 예약 실행 시간을 기다리지 않고 예약이 생성될 때 즉시 초기 백업 또는 스냅샷을 생성합니다. 기본값은 <block ref="68934a3e9455fa72420237eb05902327" prefix=" " category="inline-code"></block>입니다.</block>
@@ -5944,11 +5909,9 @@ AKS 클러스터에서 관리되는 ID가 설정된 경우 선택 사항입니�
   <block id="0963baeb80881f2591bd06d7c9106b2c" category="section-title">정책 세부 정보 보기</block>
   <block id="98f5cd9a2cbea70399d87c5824290f9d" category="section-title">자동 증가 정책 업데이트</block>
   <block id="d73a44f1efd76ad4c6b0a239a95393b5" category="section-title">자동 증가 정책 삭제</block>
-  <block id="a7d2fe608fafbe7aab36a7d35c1c1f76" category="summary">컨트롤러 확장성, 동시성 동작 및 기능 성숙도를 이해합니다.</block>
   <block id="3e763e2b1294995bd50b4c7f4ec3e8b2" category="doc">컨트롤러 확장성</block>
   <block id="e04993fd01b523a76b5b9a538805b2d6" category="section-title">핵심 개념 및 정의</block>
   <block id="21613907b762f0cc51bc3d23de9acf49" category="section-title">컨트롤러 확장성 지원</block>
-  <block id="17f275435be27f21cff221ebd3078f0b" category="section-title">일반 가용성</block>
   <block id="3d7dbef0187f91e8bfc32cbc02f806d2" category="section-title">컨트롤러 확장성 활성화</block>
   <block id="33993cacba834442900d968ea88eeba2" category="section-title">Trident 운영자 배포</block>
   <block id="6df2d6528f4849d5cbf16290f4d980aa" category="section-title">신규 설치</block>
@@ -5959,7 +5922,6 @@ AKS 클러스터에서 관리되는 ID가 설정된 경우 선택 사항입니�
   <block id="0b2b95346a7f91dffbae23958f65ce9c" category="paragraph">또는, 사용자 지정<block ref="ba05023d0f1b5d4b64b6cad4cf9a7ecd" prefix=" " category="inline-code"></block> 파일에서 <block ref="b061e443e106870da185a3681948cf1b" prefix=" " category="inline-code"></block>을(를) <block ref="b326b5062b2f0e69046810717534cb09" prefix=" " category="inline-code"></block>(으)로 설정하십시오:</block>
   <block id="d7cc744370e9beae47649c3607911efc" category="section-title">tridentctl 배포</block>
   <block id="a6f89df8745142ea39be8e5c221eaadd" category="paragraph"><block ref="c67fd1b99934afa248dfeb285a9a4191" prefix=" " category="inline-code"></block>을(를) 사용하여 컨트롤러 확장성을 활성화하려면 설치 중에 <block ref="663f61c1cf47f8a531c8d769e8bf59f4" prefix=" " category="inline-code"></block> 플래그를 전달하십시오.</block>
-  <block id="bd2f8366d8a87985dea56cffa8f903f7" category="section-title">기술 미리 보기</block>
   <block id="d37cb90ffa088c33ec5d2fac523c8cf7" category="section-title">동시성 동작</block>
   <block id="924b1402bc80f16f1f2aee38bf373f90" category="section-title">주의사항 및 제한사항</block>
   <block id="5259ae4afb5996ff48788b2fa720114c" category="section-title">권장 사항</block>
@@ -6409,9 +6371,6 @@ AKS 클러스터에서 관리되는 ID가 설정된 경우 선택 사항입니�
   <block id="7d46dc6377e8ce5df89a34c4ad4e2991" category="image-alt">Trident 추가 기능 활성 상태</block>
   <block id="2c0204a63fd46aab7636df3eb5f83972" category="paragraph"><block ref="c67fd1b99934afa248dfeb285a9a4191" prefix=" " category="inline-code"></block> 유틸리티를 사용하면 <block ref="b5eda0a74558a342cf659187f06f746f" prefix=" " category="inline-code"></block> 명령을 실행하여 하위 볼륨을 가져올 수 있습니다. 자세한 내용은 link:../trident-reference/trident-cl.html<block ref="c67fd1b99934afa248dfeb285a9a4191" prefix="[" category="inline-code"></block> 명령 및 옵션]을 참조하십시오.</block>
   <block id="955581130750cc1758fa61171c2e0575" category="paragraph">NetApp Trident는 퍼블릭 클라우드 또는 온프레미스 환경에서 모든 인기 있는 NetApp 스토리지 플랫폼의 스토리지 리소스 소비 및 관리를 가능하게 하며, 온프레미스 ONTAP 클러스터(AFF, FAS, ASA), ONTAP Select, Cloud Volumes ONTAP, Element 소프트웨어(NetApp HCI, SolidFire), Azure NetApp Files, Amazon FSx for NetApp ONTAP, Google Cloud NetApp Volumes를 포함합니다.</block>
-  <block id="1868784d55625cd96ac74dd1393e90f9" category="paragraph">사용자 인터페이스는 기본 예시를 제공합니다. 전체 구성을 복사하는 대신 직접 편집할 수 있습니다.</block>
-  <block id="ca375865284ae4e0a7735a38800e6c18" category="paragraph">선택 사항: 동시 실행 활성화</block>
-  <block id="a7dfe0e5a21691eba1519b710d8d3a75" category="paragraph">동시성을 활성화하려면 spec에 다음 필드를 추가하십시오.</block>
   <block id="e462982ca8759f37262a2a6a8451e97c" category="paragraph">자동 볼륨 확장을 사용하면 Trident에서 프로비저닝한 영구 볼륨이 사용된 용량이 정의된 임계값에 도달할 때 자동으로 증가합니다. 이 기능은 운영 오버헤드를 줄이고 용량 고갈로 인한 애플리케이션 중단을 방지하는 데 도움이 됩니다. 자동 볼륨 확장은 Autogrow 정책을 사용하여 구현됩니다. Autogrow 정책은 다음을 정의합니다.</block>
   <block id="be5604670da5d8891500d723278316d1" category="list-text">비휘발성 메모리 익스프레스(NVMe)</block>
   <block id="69ce754add983294c9646b227af63485" category="list-text">파이버 채널 프로토콜(FCP)</block>
@@ -6872,30 +6831,10 @@ AKS 클러스터에서 관리되는 ID가 설정된 경우 선택 사항입니�
   <block id="dd7353c4d7988d872335950049d0686a" category="paragraph">컨트롤러 확장성은 Trident 컨트롤러가 단일 잠금 뒤에서 여러 스토리지 작업을 직렬화하는 대신 병렬로 처리할 수 있는 능력을 의미합니다. 이러한 작업에는 볼륨 생성, 삭제 및 크기 조정, 스냅샷 생성 및 삭제, 볼륨 게시 및 게시 취소, 백엔드 관리가 포함됩니다.</block>
   <block id="b827656f7c03a84a9eec841a3ade5a73" category="paragraph">컨트롤러 확장성을 활성화하면 서로 다른 볼륨 및 백엔드에 대한 작업이 동시에 진행됩니다. 이를 통해 동시 PersistentVolumeClaim 및 VolumeSnapshot 작업이 많은 환경에서 처리량이 증가하고 엔드 투 엔드 작업 시간이 단축됩니다.</block>
   <block id="f1a5faafa169183c19702f8a50ad7f4e" category="section-title">기본 동작(직렬 모드)</block>
-  <block id="1f0d67c18fbf2d1bafc6ce9be9111d65" category="paragraph">기본적으로 Trident 컨트롤러는 작업을 한 번에 하나씩 처리합니다. 생성, 삭제, 크기 조정 또는 스냅샷 요청이 모두 완료된 후에야 Trident는 다음 작업을 시작합니다. 직렬 모드는 모든 설치에서 기본적으로 지원되는 모드이며 구성이 필요하지 않습니다.</block>
-  <block id="171475435f2b9baf282aa0c7e50ff896" category="paragraph">대부분의 워크로드에는 직렬 모드가 충분합니다. 직렬 처리 시 작업량이 누적되어 처리 지연이 발생하는 경우에만 컨트롤러 확장성을 활성화하십시오.</block>
-  <block id="984f6a78be7a7be4718af1d7a71808e6" category="paragraph">Trident는 다양한 스토리지 드라이버에 대해 서로 다른 성숙도 수준의 컨트롤러 확장성을 지원합니다.</block>
   <block id="e2d6f8e11389cc3db586674fbf6b435b" category="paragraph">The<block ref="94594b2ccbc8e0d220ad37504461650b" prefix=" " category="inline-code"></block>와<block ref="0ffa63dea74ac96b64836a273ee062bb" prefix=" " category="inline-code"></block>드라이버는 서로 다릅니다. Trident는<block ref="94594b2ccbc8e0d220ad37504461650b" prefix=" " category="inline-code"></block>만 지원합니다. 백엔드 구성이나 예제에서<block ref="0ffa63dea74ac96b64836a273ee062bb" prefix=" " category="inline-code"></block>를 사용하지 마십시오.</block>
   <block id="f6dd9691ac42776e5f7f6bd2182f9fb4" category="list-text"><block ref="19597d63b6d41cad3fbece8a4b08d9b5" prefix="" category="inline-code"></block> (SAN 및 NVMe)</block>
-  <block id="213d00ebffa67947644df91fc7b89ec8" category="paragraph">이 드라이버에는 다음과 같은 제한 사항이 있습니다.</block>
-  <block id="a8f7aef5eac440389a4ce3e1edb0bec4" category="list-text">컨트롤러 동시성 기능은 평가 및 테스트 목적으로만 사용할 수 있습니다.</block>
-  <block id="d9b978398ead99e55f2c50e5991f5eb2" category="list-text">동작 방식은 릴리스마다 변경될 수 있습니다.</block>
-  <block id="3e7ac5c341e3bbb8d6dfca1c09dc6599" category="list-text">NetApp은 운영 환경에서의 사용을 권장하지 않습니다.</block>
   <block id="7fa29dd0e21d4182aa81a3766defacd8" category="section-title">enableConcurrency 작동 방식</block>
-  <block id="1b19cdead624e77e8abc05cd66538f45" category="paragraph">이 설정 <block ref="b061e443e106870da185a3681948cf1b" prefix=" " category="inline-code"></block>을 <block ref="b326b5062b2f0e69046810717534cb09" prefix=" " category="inline-code"></block>로 설정하면 Trident는 컨트롤러가 관리하는 모든 백엔드에 걸쳐 동시 처리를 적용합니다. 이 설정은 모든 백엔드에 동시에 적용됩니다. 개별 백엔드 또는 개별 드라이버에 대해서는 활성화할 수 없습니다.</block>
-  <block id="627ef3a1e90588daa1cc0d6b0d22a935" category="paragraph">구성된 모든 백엔드는 일반 출시 또는 기술 미리 보기 목록에 있는 드라이버를 사용해야 합니다. 백엔드 중 하나라도 지원되지 않는 드라이버를 사용하는 경우 Trident가 시작되지 않으며, Trident는 지원되지 않는 드라이버를 사용하는 백엔드를 추가하지 않습니다.</block>
-  <block id="fdc6793d9c4d240381dfc489a6f6928f" category="paragraph">시작 기능을 복원하려면 지원되지 않는 드라이버를 사용하는 백엔드를 제거하거나 재구성하거나 컨트롤러 확장성을 비활성화하십시오.</block>
   <block id="2646f4a8608cfd55ea63645e7e538bc5" category="section-title">활성화하기 전에</block>
-  <block id="98cbc988108d5b70778972286d6fbae5" category="paragraph">컨트롤러 확장성을 활성화하기 전에 구성된 모든 백엔드가 일반 공급 또는 기술 미리 보기 목록에 있는 드라이버를 사용하는지 확인하십시오. 백엔드 중 하나라도 지원되지 않는 드라이버를 사용하는 경우, 해당 기능을 활성화한 후 Trident가 시작되지 않습니다.</block>
-  <block id="ad372e68120a8061ceb399ebe5658254" category="paragraph">컨트롤러 확장성 활성화 여부를 결정하려면 다음 표를 참조하십시오.</block>
-  <block id="f67cf47d898e9c3d0e9f1a1e861056bf" category="cell">환경이</block>
-  <block id="d48a5cda4bc91670bf431856c381ab40" category="cell">그 다음에</block>
-  <block id="21f712b06d30f5c37652aecacc1124d1" category="cell">지원되는 드라이버만 사용하며 컨트롤러 작업의 백로그가 발생합니다.</block>
-  <block id="0f232b64f748ecf7e7e1258aa8679a1e" category="cell">컨트롤러 확장성을 활성화합니다.</block>
-  <block id="29543f9a0433d487ca9cb5713593b299" category="cell">지원되지 않는 드라이버를 사용합니다</block>
-  <block id="ddf4119d818a6b4eaa5a2b9bd0335419" category="cell">기본 직렬 모드를 유지하십시오. 컨트롤러 확장성을 활성화하지 마십시오.</block>
-  <block id="6d38c3dbeeddaf1fd12ee33e8beecd1d" category="cell">처리량이 적고 백로그가 없는 상태를 처리합니다.</block>
-  <block id="dc0e242df03d4ed1a6436b81faefe482" category="cell">기본 직렬 모드를 유지하십시오.</block>
   <block id="f97cb7d19b627db6a9727f9de4606a22" category="paragraph">이 <block ref="b061e443e106870da185a3681948cf1b" prefix=" " category="inline-code"></block> 구성 옵션은 컨트롤러의 확장성을 제어합니다. Trident 설치 시 또는 기존 배포를 업데이트할 때 이 옵션을 명시적으로 활성화해야 합니다.</block>
   <block id="62135685adb197869866695df22120f2" category="paragraph">Trident 오퍼레이터를 사용하여 컨트롤러 확장성을 활성화하려면 <block ref="ae61bf6af1a7406b62c72a4bef1ab62d" prefix=" " category="inline-code"></block> 사용자 정의 리소스(CR)에서 <block ref="b061e443e106870da185a3681948cf1b" prefix=" " category="inline-code"></block>을(를) <block ref="b326b5062b2f0e69046810717534cb09" prefix=" " category="inline-code"></block>(으)로 설정하십시오.</block>
   <block id="e23dd382e2bb957c2302b7d7622f9c33" category="paragraph"><block ref="ae61bf6af1a7406b62c72a4bef1ab62d" prefix=" " category="inline-code"></block> CR을 생성하거나 편집하고 <block ref="b061e443e106870da185a3681948cf1b" prefix=" " category="inline-code"></block>을(를) <block ref="b326b5062b2f0e69046810717534cb09" prefix=" " category="inline-code"></block>(으)로 설정합니다.</block>
@@ -6911,20 +6850,12 @@ AKS 클러스터에서 관리되는 ID가 설정된 경우 선택 사항입니�
   <block id="97b4262422499e46aa1f44275ce278f5" category="list-text">리소스에서 읽기만 하는 작업은 해당 리소스에 대한 다른 읽기 작업과 동시에 진행됩니다.</block>
   <block id="3311a05fd283a483b7c0eb0c9344a053" category="list-text">Trident는 백엔드 스토리지 시스템의 과부하를 방지하기 위해 관리 LIF당 동시 ONTAP API 요청을 20개로 제한합니다.</block>
   <block id="f0d69cc459b42b6bb6689b3576962349" category="list-text">여러 백엔드가 동일한 관리 LIF를 공유하는 경우, 해당 백엔드들은 20건의 요청 제한을 공유합니다.</block>
-  <block id="1901101bb6595b77e7053e164fe81447" category="list-text">컨트롤러 확장성은 일반 출시 및 기술 미리 보기 목록에 있는 드라이버만 지원합니다. 자세한 내용은 <block ref="e775c19bcd26c93f19dae525559f0770" category="inline-xref-macro-rx"></block>을 참조하십시오.</block>
   <block id="7b5ba0ca92b27cfd042734dac9cdb4ac" category="list-text">Trident 컨트롤러는 동시 실행을 내부적으로 관리합니다. 이번 릴리스에서는 사용자가 구성할 수 있는 동시 실행 제한을 제공하지 않습니다.</block>
   <block id="8a0de91527d7ee550fd8aebda3c2cce9" category="list-text">전반적인 처리량은 사용 중인 스토리지 드라이버, 백엔드 응답성 및 Kubernetes API 서버 성능에 따라 달라집니다.</block>
   <block id="4284a6a99987baa75dbee580ae6637e5" category="list-text">높은 동시성은 백엔드 스토리지 시스템의 부하를 증가시킬 수 있습니다.</block>
   <block id="7897b302164e80cd2b3eb71773b47c90" category="list-text">컨트롤러 확장성 동작은 모든 드라이버에서 동일하지 않습니다.</block>
-  <block id="664cdb68693ede10651b1a577ba48f58" category="list-text">기술 미리보기 드라이버는 고부하 환경에서 성능이 불안정할 수 있으며, 릴리스 간에 동작이 변경될 수 있습니다.</block>
   <block id="604ced9bb707fe11f938238e0a01b324" category="list-text">병렬 실행으로 인해 동시 작업 디버깅이 더 복잡해질 수 있습니다. 메트릭과 로그를 통해 작업 출력이 뒤섞여 나타나는 것을 확인할 수 있습니다.</block>
-  <block id="c666e21de58511a39694b52e03411474" category="paragraph">컨트롤러 확장성을 활성화하기 전에 다음 단계를 완료하십시오.</block>
-  <block id="d564ee65b4e4a38d0f864f8540612c84" category="list-text">구성된 모든 백엔드가 일반 출시 또는 기술 미리 보기 목록에 있는 드라이버를 사용하는지 확인하십시오.</block>
-  <block id="d0099eab7bd6edc06726057b56753e3e" category="list-text">변경 사항을 프로덕션 환경에 적용하기 전에 비프로덕션 클러스터에서 테스트하십시오.</block>
-  <block id="0a3ea9e3176262c6dfa4bb14c7563fc6" category="list-text">변경 사항을 적용한 후 컨트롤러 확장성이 활성화되었는지 확인하십시오.</block>
-  <block id="10cc117343ec090091cd5fc7e7c310da" category="paragraph">컨트롤러 확장성을 활용할 때는 다음과 같은 일반적인 권장 사항을 적용하십시오.</block>
   <block id="01bb9c48bb4167ee8d0287db3c03be9c" category="list-text">높은 확장성이 요구되는 프로덕션 환경에는 일반 가용성 드라이버를 사용하십시오.</block>
-  <block id="05c72ad312294ace14237a9273d7ad6a" category="list-text">기술 미리보기 드라이버는 비운영 환경에서만 평가하십시오.</block>
   <block id="c4d06709378bbb5b22ac666acafa0e16" category="list-text">대규모 운영 환경에서 백엔드 및 컨트롤러 성능을 모니터링하십시오.</block>
   <block id="ea23709e9263e62f842d73cafbc348df" category="list-text">자동화 스크립트에서 작업 순서를 가정하지 마십시오.</block>
   <block id="4e86b8f48a549a425fa2180205394960" category="paragraph">GKE 클라우드 ID를 사용하여 Trident를 설치하면 백엔드는 워크로드 ID로 인증하고 <block ref="c9ff119073ea2567730fb42e3a4fe805" prefix=" " category="inline-code"></block> 블록을 생략합니다. 클라우드 ID는 Google Cloud NetApp Volumes 드라이버 모두에 대해 동일한 방식으로 구성됩니다. 유일한 차이점은 <block ref="d45aebe724c55b101f2ae8924ba3d486" prefix=" " category="inline-code"></block> 값입니다. NAS(NFS 또는 SMB) 볼륨에는 <block ref="94594b2ccbc8e0d220ad37504461650b" prefix=" " category="inline-code"></block>을 사용하고 SAN(iSCSI 블록) 볼륨에는 <block ref="0ffa63dea74ac96b64836a273ee062bb" prefix=" " category="inline-code"></block>을 사용합니다.</block>
@@ -7067,8 +6998,6 @@ AKS 클러스터에서 관리되는 ID가 설정된 경우 선택 사항입니�
   <block id="0678555704a75d8c6ba937ca89e44347" category="sidebar">볼륨 이동</block>
   <block id="eec73d4903362fb244dc1fa04140d8c8" category="list-text">ONTAP-SAN-ECONOMY 드라이버의 크기 조정 작업 중 Flexvol이 축소되는 것을 방지합니다.</block>
   <block id="7a1819119b273216b59fab874ebf86e8" category="list-text">AppMirrorRelationship 역방향, 역방향 재동기화 및 재동기화 작업 중에 KubeVirt 가상 머신 애플리케이션이 PersistentVolumeClaims를 잘못 재생성하는 문제를 해결했습니다.</block>
-  <block id="f4dfb48579d3f90a417158e53e75204a" category="inline-link">Trident 26.02</block>
-  <block id="20c6994509b12de80a77f23b290b8bcd" category="list-text"><block ref="20c6994509b12de80a77f23b290b8bcd" category="inline-link-rx"></block></block>
   <block id="648540f1a67ebba0071e70944d7527c2" category="paragraph"><block ref="648540f1a67ebba0071e70944d7527c2" category="inline-link-macro-rx"></block></block>
   <block id="172ebadfc5f13c0aff9b7f172bc4fed4" category="cell">2027년 7월</block>
   <block id="4aab0cfeaa9a8262994350900bdd20f2" category="cell">2028년 7월</block>
@@ -7175,7 +7104,6 @@ AKS 클러스터에서 관리되는 ID가 설정된 경우 선택 사항입니�
   <block id="791aed607ce65a32c8115590f604749d" category="list-text">기본 Kubernetes 클러스터에서 TridentTridentSnapshotInfoCR을 생성하여 내부 정보를 얻으십시오.</block>
   <block id="e239ae5dff4b309ee9e4b5a6800472ca" category="list-text">보조 Kubernetes 클러스터에서 _TridentMirrorRelationship_ CR의 _spec.state_ 필드를 _promoted_로 업데이트하고 _spec.volumeMappings[].promotedSnapshotHandle_을 스냅샷의 internalName으로 설정합니다.</block>
   <block id="053cd9e68cf6c155e5b93616bc7e3e32" category="summary">Trident 설치 환경에서 ONTAP NAS 드라이버를 생성하고 사용하는 방법을 알아보세요. 이 섹션에서는 백엔드 구성 예제와 백엔드를 StorageClasses에 매핑하는 방법에 대한 세부 정보를 제공합니다.</block>
-  <block id="6385f58528c659bddf97b765fc51aebb" category="paragraph">Trident 컨트롤러의 동시 작동을 지원하여 처리량을 향상시킵니다. 지원되는 드라이버에 대한 자세한 내용은 링크: https://docs.netapp.com/us-en/trident/trident-use/controller-scalability.html#controller-scalability[컨트롤러 확장성 문서]를 참조하십시오.</block>
   <block id="fa2a90c552980287d1861c7eac323e01" category="paragraph">처리량 향상을 위해 Trident 컨트롤러의 동시 작업을 활성화하려면 이 예시와 같이 설치 중에 <block ref="663f61c1cf47f8a531c8d769e8bf59f4" prefix=" " category="inline-code"></block> 옵션을 추가하십시오. 지원되는 드라이버에 대한 자세한 내용은 링크: https://docs.netapp.com/us-en/trident/trident-use/controller-scalability.html#controller-scalability[Controller Scalability documentation]를 참조하십시오.</block>
   <block id="47c02bc65a2a3f5c0f90a1cf7ed0ea36" category="cell">전면 지원 종료</block>
   <block id="7f96dba5716924fd66233cd2846ba50c" category="cell">제한적 지원 종료</block>
@@ -7237,7 +7165,6 @@ AKS 클러스터에서 관리되는 ID가 설정된 경우 선택 사항입니�
   <block id="64fc6c7cb21b21d1926676a7cc84c9cf" category="doc">Trident 워커 노드를 준비합니다</block>
   <block id="3cbfe5af574efdb4391d1d3e321c8cee" category="cell">v1.27.0, v1.28.0, v1.29.0, v1.30.0, v1.31.0, v1.32.0, v1.33.0, v1.34.0, v1.35.0, v1.36.0</block>
   <block id="2c5cc0fc2f7b351430f2273c60a55ce8" category="list-text">registry.k8s.io/sig-storage/csi-node-driver-registrar:v2.17.0</block>
-  <block id="7025f9b1df4a60725a7af1d637587d57" category="admonition">볼륨 가져오기는 <block ref="3016c12c1db45f14c80c9c1731b9c26a" prefix=" " category="inline-code"></block> 드라이버에서 지원됩니다. <block ref="caafdf62a2c609bfa5316118231a1007" prefix=" " category="inline-code"></block> 드라이버를 사용한 Qtree 가져오기는 기술 미리 보기 기능이며 프로덕션 용도로는 지원되지 않습니다. 가져오기는 <block ref="70d5dbddc55e3700ddbc8d21f0de22a3" prefix=" " category="inline-code"></block> 드라이버에서 지원되지 않습니다. 자세한 내용은 <block ref="789b6758f1cde553cc7d543061e548ae" category="inline-link-macro-rx"></block>를 참조하십시오.</block>
   <block id="2c7a15b5360cdb2834a297c73c8a1280" category="cell"><block ref="2c2dd2a1737a7ba68195b912fe21b1cf" prefix="" category="inline-code"></block></block>
   <block id="c5fb579991f2b764a4cb58f667d44f5f" category="cell">백엔드용 Azure 클라우드 환경을 식별합니다. Azure Government를 사용하는 경우 <block ref="061204a9983f0aecdfd52c97ddaa16de" prefix=" " category="inline-code"></block>로 설정합니다.</block>
   <block id="2407236f70cfb3e6a9089a8ae4f42493" category="list-text">Azure China</block>
@@ -7248,9 +7175,6 @@ AKS 클러스터에서 관리되는 ID가 설정된 경우 선택 사항입니�
   <block id="bd6e5449a9dedf8ce1f979d098c41e44" category="paragraph">Trident는 구성된 복제 정책 및 일정을 사용하여 SnapMirror 관계를 생성하고 초기화합니다.</block>
   <block id="2fd154f7e5b13f400a56486bd38bdabf" category="list-text">보조 Kubernetes 클러스터에서 TridentMirrorRelationship의 _spec.state_ 필드를 <block ref="036bbe13de7250844b100bc381b59214" prefix=" " category="inline-code"></block>로 업데이트합니다.</block>
   <block id="0406d6d74f60ba2c6f159acd8ec39fe3" category="paragraph">Trident Protect 24.10을 구성하여 <block ref="f05311f373ee14a3af3c60c2790709f1" category="inline-link-macro-rx"></block>을(를) 사용한 다음 다음 명령을 사용하여 데이터 보호 작업 중 VM 파일 시스템의 동결 및 해제를 관리할 수 있습니다.</block>
-  <block id="b946bbde5980c7b2e883cae71054f8ee" category="paragraph">Trident 26.10을 실행 중이 아닌 경우 이전 릴리스에 대한 문서는 <block ref="6d47e9235a19453f00cf246917b9e162" category="inline-link-macro-rx"></block>을 기반으로 제공됩니다.</block>
-  <block id="334a133ff08c4dadb2af36f2b1c9f1c6" category="inline-link">Trident 26.06</block>
-  <block id="2f5154285bcc098076baef3c0246fa8c" category="list-text"><block ref="2f5154285bcc098076baef3c0246fa8c" category="inline-link-rx"></block></block>
   <block id="94d852be64579a03785f8126dce23194" category="inline-link-macro">ONTAP 볼륨 자동 크기 조정</block>
   <block id="85f97c151cfe4a92c49f46664053600c" category="paragraph">예. Trident에서 생성한 NFS PVC를 확장할 수 있습니다. Trident 자동 확장 정책은 용량 임계값에 따라 PVC를 자동으로 확장할 수 있습니다. ONTAP 볼륨 자동 크기 조정은 별개이며 지원되는 ONTAP SAN 드라이버에 적용됩니다. 이는 PVC 크기를 변경하지 않고 백업 FlexVol을 확장합니다. 자세한 내용은 <block ref="756d4a0516957f8f26c64062743e5ac9" category="inline-link-macro-rx"></block>을 참조하십시오.</block>
   <block id="ae0ed8d0e910769af348e3a943a88167" category="inline-link-macro">26.10</block>
@@ -7437,7 +7361,6 @@ AKS 클러스터에서 관리되는 ID가 설정된 경우 선택 사항입니�
   <block id="88971c6dff50cd592e033fa37bc2f0b8" category="cell">protect.trident.netapp.io/retain-mac-address</block>
   <block id="53f2577ac72526c643a0b7b560851162" category="cell">KubeVirt VM의 경우, 복원 시 첫 번째 네트워크 인터페이스의 MAC 주소를 유지하려면(예: 애플리케이션 라이선스가 해당 인터페이스에 바인딩된 경우) <block ref="ebc576222020c2a2ae2fc769169f1d2a" prefix=" " category="inline-code"></block>로 설정하십시오. 모든 복원 CR 유형 및 AppMirrorRelationship에 적용됩니다(관계를 승격하기 전에 설정하십시오). 기본적으로 Trident Protect는 충돌을 방지하기 위해 이 MAC 주소를 제거합니다. 소스 VM이 동일한 네트워크에서 계속 실행 중인 경우, 중복 MAC 주소를 방지하기 위해 먼저 종료하거나 격리된 네트워크로 복원하십시오.</block>
   <block id="96c3286001ac8ebf6e5f4df084f5a024" category="cell">설정되지 않음 (MAC 주소가 삭제됨)</block>
-  <block id="a5589969ae7091f15ee7a2509bb8dfc8" category="list-text">4개 릴리스 기간 외의 버전에서 업그레이드하는 경우, 여러 단계를 거쳐 업그레이드하십시오. <block ref="a799aa6eaf3a5192b34ea19f24bb716f" category="inline-link-macro-rx"></block>에서 업그레이드하는 경우 해당 버전의 업그레이드 지침을 사용하여 4개 릴리스 기간에 맞는 최신 릴리스로 업그레이드하십시오. 예를 들어, 24.10 버전을 실행 중이고 26.10 버전으로 업그레이드하려는 경우:</block>
   <block id="cc1551a37cd52895c341fc978ff07c1a" category="list-text">먼저 24.10에서 25.06으로 업그레이드하십시오.</block>
   <block id="8dd275d4684bcd23d89c5292a7b8fc51" category="list-text">그다음 25.06에서 26.10으로 업그레이드하세요.</block>
   <block id="79b6880507055afcab793d03f1289e27" category="list-text">*metadata.annotations.protect.trident.netapp.io/retain-mac-address*: (_선택 사항_) 타겟 클러스터에서 KubeVirt VM의 MAC 주소를 유지하려면 <block ref="ebc576222020c2a2ae2fc769169f1d2a" prefix=" " category="inline-code"></block>(으)로 설정합니다. <block ref="cf85d34a2501a03e04af1a5a753874b6" category="inline-link-macro-rx"></block>을(를) 참조하십시오.</block>
@@ -7628,9 +7551,7 @@ AKS 클러스터에서 관리되는 ID가 설정된 경우 선택 사항입니�
   <block id="b69b6e684724957b48a9820d0e6f028f" category="list-text">소유자가 존재하는 경우에만 <block ref="0c49338edddbc04f7cbd33594a31c000" prefix=" " category="inline-code"></block>을(를) 포함하도록 PVC 전용 복원을 수정했습니다.</block>
   <block id="8c9f1034427a86feb447c23cb93cbd7c" category="list-text"><block ref="e28ab870e47892fbd81eca8fc84c45ac" prefix=" " category="inline-code"></block>에 대한 지원이 AppMirrorRelationship(AMR)에 추가되어 단일 AMR 정의 내에서 개별 PVC에 대한 스토리지 클래스 매핑이 가능해졌습니다. 자세한 내용은 <block ref="fb9af19df83305ed0e2401c59f148610" category="inline-link-macro-rx"></block>을 참조하십시오.</block>
   <block id="f54e46319b5367958a900a17d8fc5334" category="paragraph">Trident Autogrow 정책은 PVC를 확장합니다. 이는 <block ref="393332c3692707127ed7f23d7a353cb6" category="inline-link-macro-rx"></block>와(과) 다르며, PVC 크기를 변경하지 않고 백킹 FlexVol을 확장합니다.</block>
-  <block id="79f7db0b70b4d627e100e006130746b7" category="paragraph">배포하기 전에, 일반 출시 버전에서 컨트롤러 확장성을 지원하는 Trident 드라이버와 Trident 26.10에서 기술 미리 보기로 제공되는 드라이버를 확인하십시오. 이를 통해 정보에 기반한 배포 결정을 내리고 위험을 관리할 수 있습니다. 컨트롤러 확장성은 기본적으로 비활성화되어 있습니다.</block>
   <block id="584baab85e866d19c2c1351d688b6261" category="paragraph">다음 드라이버는 Trident 26.10의 정식 출시 버전에서 컨트롤러 확장성을 지원합니다.</block>
-  <block id="9e575baf73cf9245c857a33cf1348966" category="paragraph">다음 드라이버는 Trident 26.10의 기술 미리 보기 기능으로 컨트롤러 확장성을 지원합니다.</block>
   <block id="854e430c0b20ace7e7e3c440c07ee4d2" category="paragraph">Trident 26.10의 컨트롤러 확장성과 관련하여 다음과 같은 사항을 고려해야 합니다.</block>
   <block id="f2a79e9611d56c5600b31eeef854b379" category="summary">Trident와 컨테이너 오브젝트 스토리지 인터페이스를 사용하여 S3 버킷을 프로비저닝하고 액세스합니다.</block>
   <block id="8b45856ffafaa264e7a189c1c4efc020" category="paragraph">Container Object Storage Interface(COSI)를 사용하여 Trident가 관리하는 Kubernetes 리소스를 통해 Kubernetes 워크로드용 S3 버킷을 프로비저닝하십시오.</block>
@@ -7982,4 +7903,46 @@ AKS 클러스터에서 관리되는 ID가 설정된 경우 선택 사항입니�
   <block id="ed512e1d39482533d83a0a5c9f3f7491" category="list-text">FC PV를 사용하는 RHEL/Red Hat Enterprise Linux CoreOS(RHCOS) 워커 노드를 사용할 때, 인라인 공간 재확보를 수행하려면 <block ref="70f68bb2f748b85de6526bfe236ea1e9" prefix=" " category="inline-code"></block> StorageClass에서 mountOption을 지정하십시오. <block ref="39abe31e08fa522dc5c9e44f023189e0" category="inline-link-rx"></block>을(를) 참조하십시오.</block>
   <block id="97153228c65de8ff5f41d3c9002c2323" category="list-text">iSCSI PV에 대한 온라인 공간 재확보를 수행하려면 워커 노드의 기본 OS에서 볼륨에 마운트 옵션을 전달해야 할 수 있습니다. 이는 RHEL/Red Hat Enterprise Linux CoreOS(RHCOS) 인스턴스에 해당하며<block ref="70f68bb2f748b85de6526bfe236ea1e9" prefix=" " category="inline-code"></block><block ref="dcb791b017dc01f9bdeee0969588a09a" category="inline-link-rx"></block>온라인 블록 폐기를 지원하려면<block ref="15699dd651c6fec3ed329f2bf55d54b4" category="inline-link-rx"></block><block ref="e1e2a331ab1d8dccfea06fc8e04e2f5d" prefix="[" category="inline-code"></block>에 discard mountOption이 포함되어 있는지 확인하십시오.</block>
   <block id="9c2830886715ed70283933187320a758" category="list-text">RHEL/Red Hat Enterprise Linux CoreOS (RHCOS)를 실행하는 워커 노드에서 iSCSI PV를 사용할 때, 인라인 공간 재확보를 수행하려면 <block ref="70f68bb2f748b85de6526bfe236ea1e9" prefix=" " category="inline-code"></block> mountOption을 StorageClass에 지정하십시오. <block ref="39abe31e08fa522dc5c9e44f023189e0" category="inline-link-rx"></block>을(를) 참조하십시오.</block>
+  <block id="2eddef7fd1a1cf579f2ec533a848aba2" category="cell"><block ref="461bb9ff58156120103535333e397d4d" prefix="" category="inline-code"></block></block>
+  <block id="cbddac19987b107acefb48e2ce2db278" category="paragraph">스냅샷 삭제 중에 스냅샷을 계속 사용하는 클론을 Trident가 분할하기 전에 대기할 시간(초)입니다. 기본값은 <block ref="641bed6f12f5f0033edd3827deec6759" prefix=" " category="inline-code"></block>초(24시간)입니다. 기본값 이상으로 설정하면 ONTAP이 "snapshot busy" 오류를 반환할 때 Trident는 5분부터 시작하여 최대 1시간까지 지수 백오프를 적용합니다. 이 간격 내의 재시도에서는 ONTAP을 호출하지 않습니다. <block ref="641bed6f12f5f0033edd3827deec6759" prefix=" " category="inline-code"></block> 미만인 경우, Trident는 모든 CSI 재시도 시 ONTAP을 호출하며 백오프를 사용하지 않습니다.</block>
+  <block id="29e633dce834853b95ae280907bbed41" category="paragraph"><block ref="641bed6f12f5f0033edd3827deec6759" prefix="" category="inline-code"></block></block>
+  <block id="d54bd90dec2c3c82867734c8844b5d6d" category="paragraph">초 단위 정수로 지정되는 Kubernetes 작업에 대한 타임아웃입니다.</block>
+  <block id="8f6c08227a11c89c47d71368ee8be24b" category="paragraph">Trident 컨트롤러의 동시 작동을 지원하여 처리량을 향상시킵니다.</block>
+  <block id="aed942e952c7872e31878ac732d5dbef" category="admonition">Trident 설치 시 또는 기존 배포를 업데이트할 때 이 옵션을 명시적으로 활성화해야 합니다.</block>
+  <block id="24de1f904ec330ef9230dc8e03d30dca" category="paragraph">지원되는 드라이버에 대한 자세한 내용은 링크: https://docs.netapp.com/us-en/trident/trident-use/controller-scalability.html#controller-scalability[Controller Scalability documentation]를 참조하십시오.</block>
+  <block id="6a02436061265ceeba64876e93f7a4f9" category="list-text">*운영자 보기*를 클릭하여 Operator 세부 정보를 확인합니다. *Trident Orchestrator* 탭을 선택한 다음 *인스턴스 생성*을 클릭합니다.</block>
+  <block id="14be32f7ba8f84704f4c312900ff7857" category="list-text">생성 양식에서 *YAML 보기*를 선택하고 UI에서 제공하는 <block ref="ae61bf6af1a7406b62c72a4bef1ab62d" prefix=" " category="inline-code"></block> 예제를 편집하십시오. 별도의 전체 구성으로 교체하지 마십시오.</block>
+  <block id="48dacced6ec94c5cb4d6937f05d93ba8" category="paragraph">동시성을 활성화하려면 기존<block ref="084d5d41838f6b2d8b0c1f1176d66d01" prefix=" " category="inline-code"></block> 섹션 아래에<block ref="a4e7c85b25780d3405c35482fbcee8c3" prefix=" " category="inline-code"></block>을 추가하십시오.</block>
+  <block id="0919404c158a119162b6d17412099e85" category="list-text">업그레이드 후 발견된 버그, 종속성 문제 또는 업그레이드 실패나 불완전한 업그레이드에 대한 수정이 필요한 경우, Trident를 제거하고 이전 버전의 설치 지침에 따라 이전 버전을 다시 설치해야 합니다. 이것이 이전 버전으로 _다운그레이드_하는 유일하게 권장되는 방법입니다.</block>
+  <block id="6cb6457c77d43e645e6ad531fd87c3e7" category="admonition">네임스페이스 범위 연산자를 사용하여 설치된 Trident(버전 20.07~20.10)에서 업그레이드하려면 설치된 Trident 버전에 대한 업그레이드 지침을 사용하십시오.</block>
+  <block id="c6e5aff4c5e70680da18857e52172127" category="list-text">4개 릴리스 기간 외의 버전에서 업그레이드하는 경우, 여러 단계를 거쳐 업그레이드하십시오. 업그레이드하려는 이전 버전의 업그레이드 지침을 사용하여 4개 릴리스 기간에 맞는 최신 릴리스로 업그레이드하십시오. 예를 들어, 23.07 버전을 실행 중이고 25.06 버전으로 업그레이드하려는 경우:</block>
+  <block id="2e70b47949012cf02943c8e4a0aee0bf" category="list-text">4개 릴리스 기간 외의 버전에서 업그레이드하는 경우, 여러 단계를 거쳐 업그레이드하십시오. 업그레이드하려는 이전 버전의 업그레이드 지침을 사용하여 4개 릴리스 기간에 맞는 최신 릴리스로 업그레이드하십시오. 예를 들어, 24.10 버전을 실행 중이고 26.10 버전으로 업그레이드하려는 경우:</block>
+  <block id="dbd99c5a621a4214b07e05028525602a" category="admonition">볼륨 가져오기는 <block ref="3016c12c1db45f14c80c9c1731b9c26a" prefix=" " category="inline-code"></block> 드라이버에서 지원됩니다. <block ref="caafdf62a2c609bfa5316118231a1007" prefix=" " category="inline-code"></block> 드라이버를 사용한 Qtree 가져오기는 기술 미리 보기 기능이며 프로덕션 용도로는 지원되지 않습니다. 가져오기는 <block ref="844e84da8e822b4a33c4d8188da97937" prefix=" " category="inline-code"></block> 드라이버에서 지원되지 않습니다. 자세한 내용은 <block ref="789b6758f1cde553cc7d543061e548ae" category="inline-link-macro-rx"></block>을(를) 참조하십시오.</block>
+  <block id="a5f3bd6ab015dbbb8b7d917312c67e5d" category="paragraph">NetApp은 제품과 서비스를 지속적으로 개선하고 향상시키고 있습니다. 다음은 Trident의 최신 기능 중 일부입니다.</block>
+  <block id="7866a1b570218718d3d6e2c2edf7aa5e" category="paragraph">클라이언트 개인 키를 Base64로 인코딩한 값입니다. 인증서 기반 인증에 사용됩니다.</block>
+  <block id="fbdb5122847464abafb6b8fbf22ce698" category="paragraph">인증서 기반 인증을 사용하는 경우, <block ref="52c7b8f36716d3230d8fac3536f346c7" prefix=" " category="inline-code"></block>를 통해 이 Secret을 참조하는 것 외에도 <block ref="913a4b06671d1e04e6582a85afe3abbe" prefix=" " category="inline-code"></block> spec에 <block ref="79fffaff4013c1e8c508e76646eca77b" prefix=" " category="inline-code"></block> 매개변수도 포함하십시오. 신뢰할 수 있는 CA를 사용하는 경우, 백엔드 spec에도 <block ref="8468461bca00a47ab5ddba2afc45f52c" prefix=" " category="inline-code"></block>를 포함하십시오. 자세한 내용은 <block ref="3f6dcd924a8de49d7dd2ce73ebeff2c3" category="inline-link-macro-rx"></block>를 참조하십시오.</block>
+  <block id="6a6de0ba319e24e0d4b8c88f30d37ffd" category="summary">컨트롤러의 확장성, 동시성 동작 및 지원되는 드라이버를 이해하십시오.</block>
+  <block id="232abcc66c62ecea4d83b09a47f7d830" category="paragraph">기본적으로 <block ref="b061e443e106870da185a3681948cf1b" prefix=" " category="inline-code"></block>는 <block ref="68934a3e9455fa72420237eb05902327" prefix=" " category="inline-code"></block>로 설정되어 있으며 Trident는 직렬 모드로 작동합니다.</block>
+  <block id="16c8dc3326a9086ad075f5b20d9bd835" category="paragraph">기본적으로 <block ref="b061e443e106870da185a3681948cf1b" prefix=" " category="inline-code"></block>은(는) <block ref="68934a3e9455fa72420237eb05902327" prefix=" " category="inline-code"></block>(으)로 설정되며, 모든 신규 설치 및 이전 Trident 버전에서의 업그레이드 시 Trident는 직렬 모드로 작동합니다. 직렬 모드는 구성이 필요하지 않으며, 모든 백엔드와 드라이버는 추가 구성 없이 정상적으로 작동합니다. <block ref="b061e443e106870da185a3681948cf1b" prefix=" " category="inline-code"></block>을(를) <block ref="b326b5062b2f0e69046810717534cb09" prefix=" " category="inline-code"></block>(으)로 명시적으로 설정하지 않는 한 런타임 동작은 변경되지 않습니다.</block>
+  <block id="e287ed68766445199e03b92b9c2deca4" category="paragraph"><block ref="b061e443e106870da185a3681948cf1b" prefix=" " category="inline-code"></block> 옵션은 전역적인 전부 아니면 전무 설정입니다. 개별 드라이버나 백엔드로 범위를 지정할 수 없습니다. 이 옵션을 <block ref="b326b5062b2f0e69046810717534cb09" prefix=" " category="inline-code"></block>(으)로 설정하면 모든 백엔드가 동시에 동시성 모드로 전환됩니다.</block>
+  <block id="cac6e07598ded0310d149b680bf30e41" category="paragraph">컨트롤러 확장성을 활성화하기 전에 모든 백엔드가 지원되는 드라이버를 사용하는지 확인하십시오. 백엔드 중 하나라도 지원되지 않는 드라이버를 사용하는 경우 Trident가 시작되지 않으며 모든 백엔드의 스토리지 작업이 실패합니다. Trident 또한 동시성이 활성화된 상태에서는 지원되지 않는 드라이버를 사용하는 새 백엔드를 추가할 수 없습니다.</block>
+  <block id="1fb8b4cf2eb662a53a31d55f96367038" category="paragraph">백엔드에서 사용하는 드라이버를 확인하려면 다음을 실행하십시오:</block>
+  <block id="59afb7c545fbf908f85da358b8b5c1a7" category="paragraph">백엔드에서 지원되지 않는 드라이버를 사용하기 때문에 Trident가 시작되지 않는 경우, 해당 백엔드를 제거 또는 재구성하거나 컨트롤러 확장성을 비활성화하십시오.</block>
+  <block id="b0e25bd1cf79f84511d98b045a2457a3" category="paragraph">컨트롤러 확장성을 활성화하기 전에 Trident 설치의 모든 백엔드에 대한 드라이버 유형을 확인하십시오. <block ref="c3faf5c8de9f21f7eddb5f1c840000c0" prefix=" " category="inline-code"></block>을(를) 실행한 다음 아래 표를 사용하여 환경이 준비되었는지 확인하십시오.</block>
+  <block id="4bc98c974aa2bf22885b446cf0cd1187" category="cell">백엔드 환경</block>
+  <block id="d783da95dc35f014ecd1112ff6616cc3" category="cell">동시성을 활성화할 수 있습니까?</block>
+  <block id="ae651cf36408bd2f7e664d908b21b5d8" category="cell">프로덕션 준비 완료?</block>
+  <block id="746b231b966af15f3cff713ca45075eb" category="cell">안내</block>
+  <block id="bc37bb82b38f09d1482ed32e07033cbe" category="cell">모든 백엔드는 지원되는 드라이버를 사용합니다 <block ref="19597d63b6d41cad3fbece8a4b08d9b5" prefix="(" category="inline-code"></block> SAN 및 NVMe,<block ref="73a3350a1b91aeb6e2836fdf5975672c" prefix=" " category="inline-code"></block>,<block ref="8321592ce24c8a122ecf26a63cfca407" prefix=" " category="inline-code"></block>,<block ref="caafdf62a2c609bfa5316118231a1007" prefix=" " category="inline-code"></block>,<block ref="844e84da8e822b4a33c4d8188da97937" prefix=" " category="inline-code"></block>,<block ref="3016c12c1db45f14c80c9c1731b9c26a" prefix=" " category="inline-code"></block>,<block ref="94594b2ccbc8e0d220ad37504461650b" prefix=" " category="inline-code"></block>,<block ref="bc5779a2d33eeb1304bae57f15920cfc" prefix=" " category="inline-code"></block>,<block ref="c0d2a793e71b152662b3e8cd2da00620" prefix=" " category="inline-code"></block>)</block>
+  <block id="78a9f0798250b9d130c9b5a796c78249" category="cell">운영 환경에서 안전하게 활성화할 수 있습니다. 지원되는 모든 드라이버는 동시 모드로 작동합니다.</block>
+  <block id="c98768a9aa83e1785730528af8f21a32" category="cell">백엔드에서 지원되지 않는 드라이버를 사용합니다</block>
+  <block id="d583affab7577ab88eacfd34fd3030a0" category="cell">Trident가 시작되지 않고 모든 백엔드의 모든 스토리지 작업이 실패합니다. 활성화하기 전에 지원되지 않는 백엔드를 제거하거나 마이그레이션하십시오.</block>
+  <block id="fe3945abeda43e6cc5b43ef6d8c0c3a4" category="list-text">컨트롤러 확장성은 <block ref="e775c19bcd26c93f19dae525559f0770" category="inline-xref-macro-rx"></block>에 나열된 드라이버만 지원합니다.</block>
+  <block id="ef256d87faf95f110f29ea5864731778" category="paragraph">컨트롤러 확장성을 활성화하기 전에:</block>
+  <block id="567ba9ec095da2b004f688e222879a5c" category="list-text"><block ref="c3faf5c8de9f21f7eddb5f1c840000c0" prefix=" " category="inline-code"></block>을(를) 실행하고 모든 백엔드에 대한 드라이버 유형을 기록하십시오.</block>
+  <block id="27ad6aa45078cc7ae77bddfe13abd2a7" category="list-text">사용 중인 Trident 버전에 맞는 지원 드라이버 목록에 모든 드라이버가 포함되어 있는지 확인하십시오.</block>
+  <block id="0c34dbbf81eef6e49ac262dfca0a301e" category="list-text">지원되는 드라이버 목록에 없는 드라이버가 있으면 작업을 중지하십시오. 해당 백엔드를 제거하거나 지원되는 드라이버로 마이그레이션할 때까지 동시성을 활성화하지 마십시오.</block>
+  <block id="d0ac9b93d6abf70c9d08992a81176f8a" category="list-text">활성화 후 <block ref="8e2b0b24a8b447cbe2bd763f0c39872b" prefix=" " category="inline-code"></block>을(를) 사용하여 컨트롤러 로그를 확인하십시오.</block>
+  <block id="2dc11fec2fedacf3c4fc55861afb6a28" category="list-text">활성화 후 백엔드 및 Kubernetes API 서버 성능을 모니터링하십시오.</block>
+  <block id="52a1e17b2cf234e9d16ad9ae6b10c8ee" category="cell">iSCSI용 <block ref="39eea648dab96b0ee6022dabb38bc420" prefix=" " category="inline-code"></block>, NVMe/TCP용 <block ref="eac89e2640666fd1076a776e4b748fae" prefix=" " category="inline-code"></block> 또는 Fibre Channel(FC)을 통한 SCSI용 <block ref="0f64d0456878c73cbec1ccea842a6f14" prefix=" " category="inline-code"></block>를 선택하는 데 사용합니다. 참고: <block ref="3016c12c1db45f14c80c9c1731b9c26a" prefix=" " category="inline-code"></block> 드라이버는 iSCSI만 지원합니다 <block ref="39eea648dab96b0ee6022dabb38bc420" prefix="(" category="inline-code"></block>).</block>
 </blocks>

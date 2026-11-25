@@ -76,11 +76,11 @@ AKS 클러스터에서 클라우드 ID를 사용할 때 워크로드 ID("Azure.w
 
 
 | `k8sTimeout`  a| 
-Kubernetes 작업에 대한 시간 초과입니다.
+초 단위 정수로 지정되는 Kubernetes 작업에 대한 타임아웃입니다.
 
 
 NOTE: 그만큼 `k8sTimeout` 매개변수는 Trident 설치에만 적용됩니다.
-| `180sec` 
+| `180` 
 
 
 | `silenceAutosupport` | AutoSupport 번들을 NetApp로 보내지 마십시오
@@ -148,7 +148,12 @@ Kubernetes API 서버와 통신하는 동안 컨트롤러가 사용하는 초당
 
 
 | `enableConcurrency`  a| 
-Trident 컨트롤러의 동시 작동을 지원하여 처리량을 향상시킵니다. 지원되는 드라이버에 대한 자세한 내용은 링크: https://docs.netapp.com/us-en/trident/trident-use/controller-scalability.html#controller-scalability[컨트롤러 확장성 문서]를 참조하십시오.
+Trident 컨트롤러의 동시 작동을 지원하여 처리량을 향상시킵니다.
+
+
+WARNING: Trident 설치 시 또는 기존 배포를 업데이트할 때 이 옵션을 명시적으로 활성화해야 합니다.
+
+지원되는 드라이버에 대한 자세한 내용은 링크: https://docs.netapp.com/us-en/trident/trident-use/controller-scalability.html#controller-scalability[Controller Scalability documentation]를 참조하십시오.
 | `enableCOSI` 
 
 
