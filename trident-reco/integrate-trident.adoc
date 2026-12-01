@@ -1,7 +1,7 @@
 ---
 sidebar: sidebar 
 permalink: trident-reco/integrate-trident.html 
-keywords: kubernetes, clusters, nodes, components, master, compute, fsx, flexgroup, flexvolume, solidfire, hci, virtual pool 
+keywords: kubernetes, clusters, nodes, components, master, compute, fsx, flexgroup, flexvolume, solidfire, virtual pool 
 summary: Kubernetes 클러스터는 일반적으로 두 가지 유형의 노드로 구성되며, 각 노드는 다양한 기능의 측면을 담당합니다. 
 ---
 = Trident를 Kubernetes와 통합하십시오
@@ -94,10 +94,10 @@ Amazon FSx for NetApp ONTAP를 사용하면 익숙한 NetApp 기능, 성능 및 
 
 
 
-[[netapp-hcisolidfire-backend-drivers]]
-=== NetApp HCI/SolidFire 백엔드 드라이버
+[[element-software-backend-drivers]]
+=== Element 소프트웨어 백엔드 드라이버
 
-NetApp HCI/SolidFire 플랫폼과 함께 사용되는 'olidfire-SAN' 드라이버는 관리자가 QoS 제한을 기반으로 Trident에 대한 Element 백엔드를 구성하는 데 도움이 됩니다. Trident에서 프로비저닝한 볼륨에 대한 특정 QoS 제한을 설정하기 위해 백엔드를 설계하려면 백엔드 파일에 'type' 매개 변수를 사용하십시오. 또한 관리자는 'limitVolumeSize' 매개 변수를 사용하여 스토리지에 생성할 수 있는 볼륨 크기를 제한할 수 있습니다. 현재 볼륨 크기 조정 및 볼륨 복제와 같은 Element 스토리지 기능은 'olidfire-SAN' 드라이버를 통해 지원되지 않습니다. 이러한 작업은 Element 소프트웨어 웹 UI를 통해 수동으로 수행해야 합니다.
+ `solidfire-san` 드라이버는 관리자가 QoS 제한을 기반으로 Trident용 Element 백엔드를 구성할 수 있도록 지원합니다. Trident가 프로비저닝한 볼륨에 특정 QoS 제한을 설정하도록 백엔드를 설계하려면 백엔드 파일에서  `type` 매개변수를 사용하십시오. 관리자는 또한  `limitVolumeSize` 매개변수를 사용하여 스토리지에 생성할 수 있는 볼륨 크기를 제한할 수 있습니다. 현재 볼륨 크기 조정 및 볼륨 복제와 같은 Element 스토리지 기능은  `solidfire-san` 드라이버를 통해 지원되지 않습니다. 이러한 작업은 Element Software 웹 UI를 통해 수동으로 수행해야 합니다.
 
 [cols="20,10,10,10,10,10,10,10"]
 |===
@@ -183,7 +183,7 @@ excludeStoragePools 매개 변수는 속성과 일치하는 나열된 풀 세트
 [[virtual-pool-design]]
 == 가상 풀 설계
 
-백엔드를 생성할 때 일반적으로 매개변수 집합을 지정할 수 있습니다. 이전에는 관리자가 동일한 스토리지 자격 증명과 다른 매개변수 집합을 사용하여 다른 백엔드를 생성하는 것이 불가능했습니다. 가상 풀이 도입되면서 이 문제가 해결되었습니다. 가상 풀은 백엔드와 Kubernetes 스토리지 클래스 사이에 도입된 레벨 추상화로, 관리자가 백엔드에 관계없이 Kubernetes 스토리지 클래스를 통해 선택기로 참조할 수 있는 레이블과 함께 매개변수를 정의할 수 있도록 합니다. 가상 풀은 Trident 를 통해 지원되는 모든 NetApp 백엔드에 대해 정의할 수 있습니다. 해당 목록에는 SolidFire/ NetApp HCI, ONTAP, Azure NetApp Files 포함됩니다.
+백엔드를 생성할 때 일반적으로 매개변수 세트를 지정할 수 있습니다. 관리자가 동일한 스토리지 자격 증명을 사용하면서 다른 매개변수 세트를 지정하여 다른 백엔드를 생성하는 것은 불가능했습니다. 가상 풀이 도입되면서 이 문제가 완화되었습니다. 가상 풀은 백엔드와 Kubernetes 스토리지 클래스 사이에 도입된 추상화 계층으로, 관리자가 백엔드에 구애받지 않고 Kubernetes 스토리지 클래스에서 선택기로 참조할 수 있는 레이블과 함께 매개변수를 정의할 수 있도록 합니다. 가상 풀은 Trident가 지원하는 모든 NetApp 백엔드에 대해 정의할 수 있습니다. 이 목록에는 SolidFire, ONTAP 및 Azure NetApp Files가 포함됩니다.
 
 
 NOTE: 가상 풀을 정의할 때는 백엔드 정의에서 기존 가상 풀의 순서를 재정렬하지 않는 것이 좋습니다. 또한 기존 가상 풀의 속성을 편집/수정하고 대신 새 가상 풀을 정의하는 것이 좋습니다.
@@ -277,7 +277,7 @@ Trident는 또한 볼륨 스냅샷에서 PersistentVolumes 생성을 지원합�
 [[expand-volumes]]
 === 볼륨 확장
 
-Trident NFS, iSCSI, FC PV의 크기 조정을 지원합니다. 이를 통해 사용자는 Kubernetes 계층을 통해 볼륨 크기를 직접 조정할 수 있습니다. ONTAP, SolidFire/ NetApp HCI 백엔드를 포함한 모든 주요 NetApp 스토리지 플랫폼에서 볼륨 확장이 가능합니다. 나중에 확장이 가능하도록 설정하세요. `allowVolumeExpansion` 에게 `true` 볼륨과 연결된 StorageClass에서. 영구 볼륨의 크기를 조정해야 할 때마다 다음을 편집합니다. `spec.resources.requests.storage` 영구 볼륨 클레임에 필요한 볼륨 크기에 대한 주석을 추가합니다. Trident 스토리지 클러스터의 볼륨 크기를 자동으로 조정합니다.
+Trident는 NFS, iSCSI 및 FC PV의 크기 조정을 지원합니다. 이를 통해 사용자는 Kubernetes 레이어를 통해 직접 볼륨 크기를 조정할 수 있습니다. 볼륨 확장은 ONTAP 및 SolidFire 백엔드를 포함한 모든 주요 NetApp 스토리지 플랫폼에서 가능합니다. 나중에 확장이 가능하도록 하려면 볼륨과 연결된 StorageClass에서 `allowVolumeExpansion`을 `true`로 설정하십시오. Persistent Volume의 크기를 조정해야 할 때마다 Persistent Volume Claim의 `spec.resources.requests.storage` 주석을 필요한 볼륨 크기로 편집하십시오. Trident가 스토리지 클러스터에서 볼륨 크기 조정을 자동으로 처리합니다.
 
 
 
@@ -286,7 +286,7 @@ Trident NFS, iSCSI, FC PV의 크기 조정을 지원합니다. 이를 통해 사
 
 볼륨 가져오기는 기존 스토리지 볼륨을 Kubernetes 환경으로 가져오는 기능을 제공합니다. 이는 현재 다음에서 지원됩니다. `ontap-nas` , `ontap-nas-flexgroup` , `solidfire-san` , 그리고 `azure-netapp-files` 운전자. 이 기능은 기존 애플리케이션을 Kubernetes로 이식할 때나 재해 복구 시나리오에서 유용합니다.
 
-ONTAP 및 드라이버를 사용할 `solidfire-san` 경우 명령을 `tridentctl import volume <backend-name> <volume-name> -f /path/pvc.yaml` 사용하여 기존 볼륨을 Kubernetes로 임포트하여 Trident에서 관리할 수 있습니다. 가져오기 볼륨 명령에 사용된 PVC YAML 또는 JSON 파일은 Trident를 프로비저닝자로 식별하는 저장소 클래스를 가리킵니다. NetApp HCI/SolidFire 백엔드를 사용할 경우 볼륨 이름이 고유한지 확인합니다. 볼륨 이름이 중복되면 볼륨을 고유한 이름으로 복제하여 볼륨 가져오기 기능에서 볼륨 이름을 구분할 수 있도록 합니다.
+ONTAP 및 `solidfire-san` 드라이버를 사용하는 경우,  `tridentctl import volume <backend-name> <volume-name> -f /path/pvc.yaml` 명령어를 사용하여 기존 볼륨을 Kubernetes로 가져와 Trident에서 관리하도록 하십시오. 볼륨 가져오기 명령어에 사용되는 PVC YAML 또는 JSON 파일은 Trident를 프로비저너로 식별하는 스토리지 클래스를 가리킵니다. SolidFire 백엔드를 사용하는 경우 볼륨 이름이 고유한지 확인하십시오. 볼륨 이름이 중복되는 경우, 볼륨을 고유한 이름으로 복제하여 볼륨 가져오기 기능이 구분할 수 있도록 하십시오.
 
 만약 `azure-netapp-files` 드라이버가 사용되면 명령을 사용하세요 `tridentctl import volume <backend-name> <volume path> -f /path/pvc.yaml` 볼륨을 Kubernetes로 가져와서 Trident 에서 관리하도록 합니다. 이를 통해 고유한 볼륨 참조가 보장됩니다.
 

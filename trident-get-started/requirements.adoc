@@ -1,7 +1,7 @@
 ---
 sidebar: sidebar 
 permalink: trident-get-started/requirements.html 
-keywords: trident requirements, supported front ends, supported backends, kubernetes cluster, cluster requirements, version requirements, supported versions, host configuration, host os, system configuration, host operating system, fsx, ports, csi, images, orchestrators, storage systems, feature, kubernetes 
+keywords: trident requirements, supported front ends, supported backends, kubernetes cluster, cluster requirements, version requirements, supported versions, host configuration, host os, system configuration, host operating system, fsx, ports, csi, images, orchestrators, storage systems, element software, solidfire, feature, kubernetes 
 summary: Trident를 설치하기 전에 다음과 같은 일반 시스템 요구 사항을 검토해야 합니다. 특정 백엔드에 추가 요구 사항이 있을 수 있습니다. 
 ---
 = Trident 요구사항
@@ -81,7 +81,7 @@ Trident를 사용하려면 다음과 같은 지원되는 백엔드가 하나 이
 * Google Cloud NetApp 볼륨
 * NetApp All SAN 어레이(ASA)
 * NetApp 의 전체 또는 제한적 지원을 받는 ONTAP 버전을 실행하는 온프레미스 FAS, AFF 또는 ASA r2(iSCSI, NVMe/TCP 및 FC). 보다 link:https://mysupport.netapp.com/site/info/version-support["소프트웨어 버전 지원"].
-* NetApp HCI/Element 소프트웨어 11 이상
+* SolidFire를 포함한 Element 소프트웨어 11 이상(2028년 10월까지 지원)
 
 
 
@@ -288,8 +288,8 @@ link:../trident-reference/ports.html["Trident 포트"]
 
 
 
-[[container-images-required-for-trident-26-10-1]]
-=== Trident 26.10.1에 필요한 컨테이너 이미지
+[[container-images-required-for-trident-26-10-2]]
+=== Trident 26.10.2에 필요한 컨테이너 이미지
 
 [cols="2"]
 |===
@@ -297,9 +297,9 @@ link:../trident-reference/ports.html["Trident 포트"]
 
 
 | v1.37.0  a| 
-* docker.io/netapp/trident:26.10.1
+* docker.io/netapp/trident:26.10.2
 * docker.io/netapp/trident-autosupport:26.10
-* docker.io/netapp/trident-operator:26.10.1(선택 사항)
+* docker.io/netapp/trident-operator:26.10.2(선택 사항)
 * registry.k8s.io/sig-storage/csi-attacher:v4.11.0
 * registry.k8s.io/sig-storage/csi-node-driver-registrar:v2.17.0
 * registry.k8s.io/sig-storage/csi-provisioner:v6.3.0

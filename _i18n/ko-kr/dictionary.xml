@@ -4,7 +4,6 @@
   <block id="33911b1eec54b4b5a7fbc504e6569989" category="inline-link">볼륨 액세스 그룹</block>
   <block id="6c92285fa6d3e827b198d120ea3ac674" category="inline-link">여기</block>
   <block id="e9c3828cd06711f9036bb4ce862a32c5" category="doc">볼륨 스냅숏</block>
-  <block id="9dbabbadda024bb7b1d0db43ab31b45f" category="list-text">'솔라이드산' 드라이버의 경우, 각 PV는 NetApp Element 소프트웨어/NetApp HCI 클러스터에서 생성된 LUN에 매핑됩니다. 볼륨 스냅샷은 기본 LUN의 요소 스냅샷으로 표시됩니다. 이러한 스냅샷은 특정 시점 복제본이며 소량의 시스템 리소스와 공간만 차지합니다.</block>
   <block id="89c3bcf0ecc1114f8d19734d9156cb40" category="doc">프로비저닝</block>
   <block id="4bd05efa612e48dd723de2bdd29f88e2" category="section-title">지원되는 Kubernetes 클러스터 아키텍처</block>
   <block id="c91cda04d3ac5ae2da327d347d4bbefe" category="cell">Kubernetes 클러스터 아키텍처</block>
@@ -51,7 +50,6 @@
   <block id="4ab464bddccdcbc36fab4cea802025f9" category="list-text">매니페스트에서 트라이디오케스트레이터 CRD를 만듭니다.</block>
   <block id="2fae32629d4ef4fc6341f1751b405e45" category="doc">보안</block>
   <block id="f40aef657c875e42158050f63dcfbb6f" category="section-title">ONTAP SAN 백엔드에 CHAP 인증을 사용합니다</block>
-  <block id="d4e0ad8fd8e11d87eb431051692db344" category="section-title">NetApp HCI 및 SolidFire 백엔드에서 CHAP 인증을 사용합니다</block>
   <block id="698aa9df4c2c5470599821c3d10620dd" category="summary">Kubernetes 클러스터는 일반적으로 두 가지 유형의 노드로 구성되며, 각 노드는 다양한 기능의 측면을 담당합니다.</block>
   <block id="1fdc23c8579638d050b7b219da011f2b" category="section-title">운전자 선택 및 전개</block>
   <block id="815a377da65ae5b66c84438c43416d82" category="paragraph">상위 레벨에서는 애플리케이션에 공유 스토리지가 필요한 구성 요소(동일한 PVC에 액세스하는 여러 Pod)가 있는 경우 NAS 기반 드라이버가 기본 선택이고 블록 기반 iSCSI 드라이버는 비공유 스토리지의 요구를 충족합니다. 애플리케이션의 요구사항 및 스토리지 및 인프라 팀의 편안함 수준을 기준으로 프로토콜을 선택합니다. 일반적으로 대부분의 애플리케이션에서 두 서버 간에 차이가 거의 없기 때문에 공유 스토리지(둘 이상의 POD에 동시 액세스가 필요한 경우)가 필요한지 여부에 따라 결정하는 경우가 많습니다.</block>
@@ -78,7 +76,6 @@
   <block id="74b4b41be17ac9897921032dfd4e94a8" category="paragraph">PV 세분화되지 않은 기능은 전체 FlexVolume에 적용되고 모든 PVS(즉, 공유 FlexVol의 qtree 또는 LUN)는 공통 스케줄을 공유합니다.</block>
   <block id="b483d59c54aea739f0806cf2f30c057e" category="paragraph">위 표에서 볼 수 있듯이, ONTAP-NAS와 ONTAP-NAS-이코노미 간의 기능 대부분은 동일합니다. 그러나 ONTAP-NAS-이코노미 드라이버는 PV 단위의 일정 제어 기능을 제한하므로 특히 재해 복구 및 백업 계획에 영향을 줄 수 있습니다. ONTAP 스토리지에서 PVC 클론 기능을 활용하고자 하는 개발팀은 ONTAP-NAS, ONTAP-SAN 또는 ONTAP-SAN 절약 드라이버를 사용할 때만 가능합니다.</block>
   <block id="45f7f2e55c0930a28d1a9e481e602a09" category="admonition">졸idfire-san의 드라이버도 PVC를 클로닝할 수 있습니다.</block>
-  <block id="e040ac9827d856d3ad8ae9ac0da92295" category="paragraph">NetApp HCI/SolidFire 플랫폼과 함께 사용되는 'olidfire-SAN' 드라이버는 관리자가 QoS 제한을 기반으로 Trident에 대한 Element 백엔드를 구성하는 데 도움이 됩니다. Trident에서 프로비저닝한 볼륨에 대한 특정 QoS 제한을 설정하기 위해 백엔드를 설계하려면 백엔드 파일에 'type' 매개 변수를 사용하십시오. 또한 관리자는 'limitVolumeSize' 매개 변수를 사용하여 스토리지에 생성할 수 있는 볼륨 크기를 제한할 수 있습니다. 현재 볼륨 크기 조정 및 볼륨 복제와 같은 Element 스토리지 기능은 'olidfire-SAN' 드라이버를 통해 지원되지 않습니다. 이러한 작업은 Element 소프트웨어 웹 UI를 통해 수동으로 수행해야 합니다.</block>
   <block id="77e9d6f249e4626d5b5c3aec863459d3" category="cell">SolidFire 드라이버</block>
   <block id="9ef2bbb12ff72558472202561a25058d" category="cell">CHAP</block>
   <block id="57ee8ed0b2796ea5f35b10f9ae5d68cd" category="cell">'솔더불-산'</block>
@@ -262,11 +259,6 @@
   <block id="36588ac65dcdb9b93916fb0ab708edb3" category="list-text"><block ref="36588ac65dcdb9b93916fb0ab708edb3" category="inline-link-rx"></block></block>
   <block id="ca7ab5ec4cba84fbef55956bb38759ce" category="paragraph">Element 소프트웨어 *</block>
   <block id="e809d9f88c2933195c4d2ab379c1b5dc" category="inline-link">Linux용 SolidFire 구성</block>
-  <block id="d64280eb12d42bb67976ffba6d268e7b" category="paragraph">* NetApp HCI *</block>
-  <block id="3bc72bedcc42d144356d4f933c48485d" category="inline-link">NetApp HCI 구축 사전 요구 사항</block>
-  <block id="85bfffc1a1f7aaabd6cf58841640c308" category="list-text"><block ref="85bfffc1a1f7aaabd6cf58841640c308" category="inline-link-rx"></block></block>
-  <block id="b52e411998b7d3a95ad5bd8a320bf271" category="inline-link">NetApp 배포 엔진에 액세스합니다</block>
-  <block id="9d0da73b02655dd7861121905db229e2" category="list-text"><block ref="9d0da73b02655dd7861121905db229e2" category="inline-link-rx"></block></block>
   <block id="9aaca8cfd79770bc4944ccc477e37141" category="paragraph">* 응용 프로그램 모범 사례 정보 *</block>
   <block id="27a5e02bc2fadee43ace94805739a0c8" category="inline-link">ONTAP 기반 MySQL의 모범 사례</block>
   <block id="17efdd7d210511985714be299d595292" category="inline-link">SolidFire 기반 MySQL의 모범 사례</block>
@@ -456,7 +448,6 @@
   <block id="c11257eff6563de2c05e353770c514ca" category="cell">필드 설명입니다</block>
   <block id="93c5bebdea9c94a0740fe6fd9bb250f0" category="paragraph">클라이언트 ID입니다</block>
   <block id="012e85295e2f1f744cfb8757f8dd4830" category="paragraph">앱 등록에서 클라이언트 ID</block>
-  <block id="25de05ab7f10e99b499db62e0b89ad33" category="cell">요소(NetApp HCI/SolidFire)</block>
   <block id="2a6ba72e93aa7fa676d07973ed2716bb" category="paragraph">엔드포인트</block>
   <block id="41eba2d95ecaf35c8bd3a972c263ffe4" category="paragraph">테넌트 자격 증명이 있는 SolidFire 클러스터의 MVIP입니다</block>
   <block id="253b40ae359ba25b56231803430c4873" category="cell">ONTAP</block>
@@ -713,8 +704,6 @@
   <block id="f00b69018be0961b32ee24ec54fb56d1" category="section-title">백엔드를 StorageClasses에 매핑합니다</block>
   <block id="87dc0337d3ded2211d9b01c32e22d90d" category="doc">백엔드 구성</block>
   <block id="2acbb5dd492d792d00383b0c76ade4ad" category="list-text"><block ref="2acbb5dd492d792d00383b0c76ade4ad" category="inline-link-macro-rx"></block></block>
-  <block id="f2733a323df72dea4b230205225bdc13" category="inline-link-macro">NetApp HCI 또는 SolidFire 백엔드를 구성합니다</block>
-  <block id="b1064b6f7a5906eac23601dc24ba95a8" category="list-text"><block ref="b1064b6f7a5906eac23601dc24ba95a8" category="inline-link-macro-rx"></block></block>
   <block id="24ca391029d6df294c5d5b8f1fe5b4eb" category="summary">ONTAP NAS 드라이버를 사용하여 ONTAP 백엔드를 구성하는 방법에 대해 알아보십시오.</block>
   <block id="15d79b565b148caa23e6f2b53813413d" category="section-title">iSCSI 볼륨을 확장합니다</block>
   <block id="0b981ab19df55a28a02578aa5f326db8" category="paragraph">CSI 프로비저닝을 사용하여 iSCSI PV(Persistent Volume)를 확장할 수 있습니다.</block>
@@ -778,7 +767,6 @@
   <block id="036c0eabd455d8a92d350429f2f5747e" category="cell">생성된 볼륨에 할당할 적응형 QoS 정책 그룹입니다. 스토리지 풀/백엔드에서 qosPolicy 또는 adapativeQosPolicy 중 하나를 선택합니다</block>
   <block id="e6e049b4753c744e95db32b0eeed8d5c" category="paragraph">현재 기존 볼륨에 대해 새 계산을 사용하는 유일한 방법은 크기 조정입니다.</block>
   <block id="d1d184cecc23825cff20fabf3cdfb862" category="list-text">Element 소프트웨어를 실행하는 지원되는 스토리지 시스템</block>
-  <block id="4055116469942da7f6ed83abcf57d0a4" category="list-text">볼륨을 관리할 수 있는 NetApp HCI/SolidFire 클러스터 관리자 또는 테넌트 사용자에 대한 자격 증명</block>
   <block id="d5fa5f22855b065d96647dfb0c06d685" category="inline-link-macro">작업자 노드 준비 정보</block>
   <block id="02017e70674a0c740b2b95fbb0cc2aa1" category="paragraph">파일 시스템이 없습니다. 원시 블록 장치.</block>
   <block id="06981b2729b4b522b21d903c7738a2ca" category="cell">끝점</block>
@@ -1026,9 +1014,6 @@
   <block id="27bb76bfb1e4f9966c31f5042348cd1e" category="section-title">Element 소프트웨어</block>
   <block id="231afe47f3f37d3808096b36c28b4ded" category="inline-link">요소</block>
   <block id="1fdf61a8f946268990d8e15dd9069a6d" category="paragraph"><block ref="eca39b018af81e7b5c8e71b5b4aa3790" category="inline-link-rx"></block> 스토리지 관리자가 성능을 보장하고 단순화된 스토리지 설치 공간을 활용하여 워크로드를 통합할 수 있도록 지원합니다. Element는 스토리지 관리의 모든 측면을 자동화하는 API와 결합되어 스토리지 관리자가 더 적은 노력으로 더 많은 작업을 수행할 수 있게 합니다.</block>
-  <block id="08edd2123939d5309dced149763a50ee" category="section-title">NetApp HCI</block>
-  <block id="25f221cc63a7e1fa55b05c29420a72a2" category="paragraph"><block ref="2841e7defe3939e68d83d007d1ad666b" category="inline-link-rx"></block> 일상적인 작업을 자동화하고 인프라 관리자가 보다 중요한 기능에 집중할 수 있도록 하여 데이터 센터의 관리 및 확장을 단순화합니다.</block>
-  <block id="be17f8b9c728a6cb61cad5a2609b3888" category="paragraph">NetApp HCI는 Trident에서 완전히 지원합니다. Trident는 컨테이너화된 애플리케이션에 대한 스토리지 장치를 기본 NetApp HCI 스토리지 플랫폼에 직접 프로비저닝 및 관리할 수 있습니다.</block>
   <block id="5ee08ab883e000ce6b739dbb0b6ff376" category="summary">Kubernetes 시스템 일부에 대해 자세히 알아보십시오.</block>
   <block id="607ae6360b32f1bd6e559e915d414fab" category="doc">Kubernetes 개념</block>
   <block id="d60f0fff1c23a02458849862f593357e" category="inline-link">Kubernetes 시스템</block>
@@ -1161,7 +1146,6 @@
   <block id="02a100b04add3b90fddef64499e825a2" category="list-text">SVM에 대해 64비트 NFSv3 식별자를 사용하는 것이 좋습니다.</block>
   <block id="0c0f6724044ed44fb85d2ce3193cb7c3" category="section-title">ONTAP 구성 파일의 예</block>
   <block id="ffe54c343031d16e77db73e2d950e277" category="section-title">Element 소프트웨어 구성</block>
-  <block id="3afcd136a7bffa20fc39ba6581412cd2" category="paragraph">Element 소프트웨어(NetApp HCI/SolidFire)를 사용하는 경우 글로벌 구성 값 외에도 이러한 옵션을 사용할 수 있습니다.</block>
   <block id="c61f15977fe4efa0866eea87fb740cda" category="paragraph">iSCSI IP 주소 및 포트</block>
   <block id="6a6b63874c664c103982f6d422c6384e" category="paragraph">10.0.0.7:3260</block>
   <block id="72deb2676231ab8e068ef60dd89edd4c" category="paragraph">사용할 SolidFireF 테넌트(찾을 수 없는 경우 생성됨)</block>
@@ -1432,7 +1416,6 @@
   <block id="dbcf7f603282c175a634104f7dbd55f2" category="paragraph">드문 경우지만 ResourceQuota 객체를 만든 후 설치가 실패하는 경우 먼저 시도해 보십시오 <block ref="3bd802fb95da78515b3c3d98916ee73c" category="inline-link-macro-rx"></block> 그런 다음 다시 설치합니다.</block>
   <block id="c4af59b1638f70f51816423f72df4dba" category="paragraph">이 기능이 작동하지 않으면 수동으로 ResourceQuota 객체를 제거합니다.</block>
   <block id="c217b0ac2dd5504f79ba78b220a9c358" category="summary">NetApp은 다양한 방법으로 Trident를 지원합니다. 불협화채널 등 광범위한 자아 지원 옵션이 연중 무휴로 제공됩니다.</block>
-  <block id="6b51834314ece904405eb0ce1a6e6bd8" category="list-text">NetApp HCI/Element 소프트웨어 11 이상</block>
   <block id="05759468b045fc55d22e8e6881dca01f" category="paragraph">** Kubernetes**</block>
   <block id="a885c202ff7951e3ed11491edbe869b2" category="inline-link-macro">GitHub 문제 #700</block>
   <block id="b649490c5687c23484f5e4043e17b9c5" category="list-text">Hrom 또는 Trident 연산자를 사용하여 Trident를 구성할 때 노드 선택기에 대한 부울 및 숫자 값을 처리하는 문제가 해결되었습니다. (<block ref="4be853b49b0a07556a73959d38037d90" category="inline-link-macro-rx"></block>)</block>
@@ -1646,7 +1629,6 @@
   <block id="642b59503457da90c85cbb7a35e02089" category="paragraph">사용 가능한 ONTAP 백엔드 드라이버는 다음과 같습니다.</block>
   <block id="e44e590e4645ab9ef08fb84f61cede17" category="section-title">Cloud Volumes ONTAP 백엔드 드라이버</block>
   <block id="fdde450e1a16aa1461e62c6fa5ac621f" category="section-title">ONTAP 백엔드 드라이버용 Amazon FSx</block>
-  <block id="d079959bb7c738f4e1704de5ff69b897" category="section-title">NetApp HCI/SolidFire 백엔드 드라이버</block>
   <block id="64648abd6d020446c9c8d556a1584d71" category="section-title">Azure NetApp Files 백엔드 드라이버</block>
   <block id="0dceb918cb4a4d7dcbe5af26d08e7657" category="section-title">특정 백엔드 활용도</block>
   <block id="ebaf90f7386ae95e7960a2fc0084116e" category="section-title">QoS 정책을 에뮬레이트합니다</block>
@@ -1906,7 +1888,6 @@
   <block id="71f5771dab663d80ba4dad1627e3386a" category="sidebar">업그레이드 개요</block>
   <block id="301ebdf8067a213d5a55c65fbb488290" category="sidebar">보안 권장 사항</block>
   <block id="58834b137fd6fa7a9ca23468a5c91fd6" category="sidebar">구성 준비</block>
-  <block id="6fc0b7515ecca271c88eae4a685da613" category="sidebar">NetApp HCI 또는 SolidFire</block>
   <block id="df7dec428425115b59101028bbebe58c" category="list-text">사용하지 마십시오<block ref="caafdf62a2c609bfa5316118231a1007" prefix=" " category="inline-code"></block> 데이터 보호, 재해 복구 또는 이동성이 필요할 것으로 예상되는 경우</block>
   <block id="f5d176b3de4662ca3603a69ab08bc166" category="paragraph">프로비저닝된 NFS 볼륨에 액세스하기 위한 NAS 옵션입니다.</block>
   <block id="053b422d907cb55ac105c173adde1080" category="paragraph">NFS를 지원합니다<block ref="1d770934d44de09b0d24f04fd01708ba" prefix=" " category="inline-code"></block> 및<block ref="4913a9178621eadcdf191db17915fbcb" prefix=" " category="inline-code"></block> 보안 스타일. 기본값은 입니다<block ref="4913a9178621eadcdf191db17915fbcb" prefix=" " category="inline-code"></block>.</block>
@@ -2637,7 +2618,6 @@ AKS 클러스터에서 관리되는 ID가 설정된 경우 선택 사항입니�
   <block id="29ec7bd31b1a1379b78d9898d947d73d" category="paragraph"><block ref="c5e53d3a8d8d3c363071213b1e4da969" category="inline-link-rx"></block> NetApp에서 제공하는 엔터프라이즈급 Azure 파일 공유 서비스입니다. Azure에서 기본적으로 가장 까다로운 파일 기반 워크로드를 실행하고 NetApp에서 기대하는 성능 및 강력한 데이터 관리를 제공할 수 있습니다.</block>
   <block id="047d03a544a1cc3e86aff90177fbd63a" category="paragraph"><block ref="003ebe68b90d9dc2aab9b61b702f9f9b" category="inline-link-macro-rx"></block> 는 클라우드에서 ONTAP 데이터 관리 소프트웨어를 실행하는 소프트웨어 전용 스토리지 어플라이언스입니다.</block>
   <block id="7630fd61eebe4d79cfa82d81963940d7" category="paragraph"><block ref="eca39b018af81e7b5c8e71b5b4aa3790" category="inline-link-rx"></block> 스토리지 관리자가 성능을 보장하고 단순화된 스토리지 설치 공간을 활용하여 워크로드를 통합할 수 있도록 지원합니다.</block>
-  <block id="d2a67136c7c7e990d18b8e71635d0395" category="paragraph"><block ref="59c437b3f3e5b14b78b208acb3b663e2" category="inline-link-macro-rx"></block> 일상적인 작업을 자동화하고 인프라 관리자가 보다 중요한 기능에 집중할 수 있도록 하여 데이터 센터의 관리 및 확장을 단순화합니다.</block>
   <block id="7b02ea300aef2e0bff0d7f6111053284" category="example-title">NetApp ONTAP를 참조하십시오</block>
   <block id="c034280f677ad8e09361e26a1f0d8b2e" category="paragraph"><block ref="8c73590b5c61238f85244f0e29214d94" category="inline-link-macro-rx"></block> 는 모든 애플리케이션에 고급 데이터 관리 기능을 제공하는 NetApp 멀티 프로토콜 유니파이드 스토리지 운영 체제입니다.</block>
   <block id="ee4805b45f3a791791c675c82c73c1b6" category="paragraph"><block ref="081bcd7924bd528b9799fd1b1389158c" prefix="" category="inline-code"></block></block>
@@ -3017,7 +2997,6 @@ AKS 클러스터에서 관리되는 ID가 설정된 경우 선택 사항입니�
   <block id="e476cbfc1ce1aee033e17376d6942cf3" category="paragraph">Trident용 NetApp 소프트웨어에 사용된 타사 저작권 및 라이선스는 의 각 릴리스에 대한 고지 파일에서 검토할 수 있습니다<block ref="4a3c8c5a408c6db1c44c04391a8a0a2f" category="inline-link-rx"></block>.</block>
   <block id="52eb48d8202a6d184f86997bcbd937cf" category="summary">Trident에서의 프로비저닝은 기본적으로 두 가지 단계로 구성됩니다. 첫 번째 단계에서는 스토리지 클래스를 적절한 백엔드 스토리지 풀 세트와 연결하고 용량 할당 전에 필요한 준비 작업으로 수행됩니다. 두 번째 단계에서는 볼륨 생성 자체를 포함하며 보류 중인 볼륨의 스토리지 클래스와 연결된 스토리지 풀을 선택해야 합니다.</block>
   <block id="90bec6679868d1d43c3f2f5d9905165f" category="paragraph">백엔드 스토리지 풀을 스토리지 클래스와 연결하려면 스토리지 클래스의 요청된 속성과 해당 속성,<block ref="145d1b89a9f9ed8bdc16d1f7a814cace" prefix=" " category="inline-code"></block> 및<block ref="7df974d787ead594df017a11672f2f0e" prefix=" " category="inline-code"></block> 목록에 따라<block ref="c614017642b6cfd9e6a25c7df122d917" prefix=" " category="inline-code"></block> 달라집니다. 스토리지 클래스를 생성할 때 Trident는 각 백엔드에서 제공하는 특성과 풀을 스토리지 클래스에서 요청한 속성과 비교합니다. 스토리지 풀의 속성 및 이름이 요청된 속성 및 풀 이름과 모두 일치하는 경우 Trident는 해당 스토리지 클래스에 적합한 스토리지 풀 세트에 해당 스토리지 풀을 추가합니다. 또한 Trident는 목록에 나열된 모든 스토리지 풀을 해당 집합에 추가합니다. 이러한 스토리지 풀의<block ref="145d1b89a9f9ed8bdc16d1f7a814cace" prefix=" " category="inline-code"></block> 속성이 스토리지 클래스의 요청된 속성 중 일부 또는 전부를 충족하지 않는 경우에도 마찬가지입니다. 이 목록을 사용하여<block ref="7df974d787ead594df017a11672f2f0e" prefix=" " category="inline-code"></block> 스토리지 클래스에 대해 스토리지 풀을 재정의하고 사용할 수 없도록 제거해야 합니다. Trident는 새 백엔드를 추가할 때마다 유사한 프로세스를 수행하여 해당 스토리지 풀이 기존 스토리지 클래스의 스토리지 풀을 만족하는지 확인하고 제외된 것으로 표시된 스토리지 풀을 제거합니다.</block>
-  <block id="252902d6f7f664b44722075296d3ce49" category="paragraph">그런 다음 Trident는 스토리지 클래스와 스토리지 풀 간의 연결을 사용하여 볼륨을 프로비저닝할 위치를 결정합니다. 볼륨을 생성할 때 Trident는 먼저 해당 볼륨의 스토리지 클래스에 대한 스토리지 풀 세트를 가져오고, 볼륨에 대한 프로토콜을 지정하면 Trident는 요청된 프로토콜을 제공할 수 없는 스토리지 풀을 제거합니다(예: NetApp HCI/SolidFire 백엔드는 파일 기반 볼륨을 제공할 수 없지만 ONTAP NAS 백엔드는 블록 기반 볼륨을 제공할 수 없음). Trident은 볼륨을 균등하게 분산하기 위해 결과 세트의 순서를 무작위로 추출한 다음 이 순서를 반복하여 각 스토리지 풀에 볼륨을 차례로 프로비저닝합니다. 이 오류가 1에서 성공하면 프로세스에서 발생한 모든 오류를 로깅하여 성공적으로 반환됩니다. Trident는 요청된 스토리지 클래스 및 프로토콜에 사용할 수 있는 스토리지 풀을 * 모든 * 에서 프로비저닝하지 못한 경우에만 오류 * 를 반환합니다.</block>
   <block id="6cba37a64b3872e40e12212479ca8ece" category="summary">Trident에서 드라이버에 대한 볼륨 스냅샷 생성을 어떻게 처리하는지 자세히 알아보십시오.</block>
   <block id="e5200dca1b3eb1315befdc6f874d5143" category="list-text">및<block ref="73a3350a1b91aeb6e2836fdf5975672c" prefix=" " category="inline-code"></block> 드라이버로 작업할 때<block ref="8321592ce24c8a122ecf26a63cfca407" prefix=" " category="inline-code"></block> ONTAP 스냅샷은 FlexVol의 시점 복제본이며 FlexVol 자체에서 공간을 사용합니다. 따라서 스냅샷이 생성/예약될 때 시간이 경과함에 따라 볼륨의 쓰기 가능한 공간이 줄어들 수 있습니다. 이 문제를 해결하는 간단한 방법 중 하나는 Kubernetes를 통해 크기를 조정하여 볼륨을 늘리는 것입니다. 또 다른 옵션은 더 이상 필요하지 않은 스냅샷을 삭제하는 것입니다. Kubernetes를 통해 생성된 볼륨 스냅샷이 삭제되면 Trident는 연결된 ONTAP 스냅샷을 삭제합니다. Kubernetes를 통해 생성되지 않은 ONTAP 스냅샷도 삭제할 수 있습니다.</block>
   <block id="962da67bee9575fc006f5d69c948f63a" category="summary">가상 풀은 Trident의 스토리지 백엔드와 Kubernetes의 StorageClasses 간에 추상화 계층을 제공합니다. 관리자는 StorageClass를 만들지 않고도 각 백엔드에 대한 위치, 성능 및 보호와 같은 측면을 백엔드에 관계없이 공통된 방식으로 정의할 수 있습니다. 원하는 기준을 충족하는 데 사용할 물리적 백엔드, 백엔드 풀 또는 백엔드 유형을 지정할 수 있습니다.</block>
@@ -3106,7 +3085,6 @@ AKS 클러스터에서 관리되는 ID가 설정된 경우 선택 사항입니�
   <block id="b1779edf31deaecac634566a2a377f62" category="paragraph">Trident는 기본적으로 와 통합되는 CSI(컨테이너 스토리지 인터페이스) 호환 동적 스토리지 오케스트레이터입니다.<block ref="c4f47b2d4c7b6c009c3ed9bc1f952dce" category="inline-link-macro-rx"></block> Trident는 클러스터의 각 작업자 노드에서 단일 컨트롤러 Pod와 노드 Pod로 실행됩니다. 자세한 내용은 을 <block ref="9f6208219ae600271f6632db354451ed" category="inline-link-macro-rx"></block> 참조하십시오.</block>
   <block id="d613d80a6fcacbbceeb665fc5b0846f0" category="inline-link-macro">Docker용 Trident를 구축하십시오</block>
   <block id="5b6cbf8e3be454064a322ad7f9c47cc2" category="paragraph">Trident는 또한 NetApp 스토리지 플랫폼을 위한 Docker 에코시스템과의 직접 통합을 제공합니다. NetApp Docker 볼륨 플러그인(nDVP)은 스토리지 플랫폼에서 Docker 호스트로 스토리지 리소스를 프로비저닝 및 관리할 수 있도록 지원합니다. 자세한 내용은 을 <block ref="168e02b8c5756e29b56aa79aa4a1b715" category="inline-link-macro-rx"></block> 참조하십시오.</block>
-  <block id="ad82bf93e4b28ad012a8be09e30d3d59" category="paragraph">Trident는 컨테이너화된 애플리케이션에 대한 스토리지 장치를 기본 NetApp HCI 스토리지 플랫폼에 직접 프로비저닝 및 관리할 수 있습니다.</block>
   <block id="10f0fa4079121b371145e16713fdbb44" category="section-title">트라이던트</block>
   <block id="c14b72fed21fd4eafddae164ba8081d0" category="paragraph"><block ref="41274746a612585e32637b095dd7555b" category="inline-link-rx"></block> Kubernetes에서 퍼블릭 클라우드와 온프레미스에서 실행되는 데이터가 풍부한 컨테이너식 워크로드를 쉽게 관리, 보호, 이동할 수 있습니다. Trident은 퍼블릭 클라우드 및 온프레미스에서 검증되고 확장 가능한 NetApp 스토리지 포트폴리오의 Trident을 사용하여 영구 컨테이너 스토리지를 프로비저닝하고 제공합니다. 또한, 스냅샷, 백업 및 복원, 활동 로그, 데이터 보호, 재해/데이터 복구, 데이터 감사, Kubernetes 워크로드의 마이그레이션 사용 사례를 위한 액티브 클론 복제와 같은 풍부한 고급 애플리케이션 인식 데이터 관리 기능을 제공합니다.</block>
   <block id="8c33c0d65f9f2a648eb30a9703072383" category="doc">Trident의 빠른 시작</block>
@@ -3336,7 +3314,6 @@ AKS 클러스터에서 관리되는 ID가 설정된 경우 선택 사항입니�
   <block id="ed6f39ab5224d264f94fc4324f391366" category="paragraph">스토리지 관리자는 ONTAP 클러스터의 Aggregate와 컨트롤러 간에 볼륨을 스토리지 소비자로 중단 없이 이동할 수 있습니다. 대상 애그리게이트가 Trident가 사용 중인 SVM에 액세스할 수 있는 경우에만 이 작업이 Trident 또는 Kubernetes 클러스터에는 영향을 미치지 않습니다. 중요한 것은, aggregate가 SVM에 새로 추가된 경우 이를 Trident에 다시 추가하여 백엔드를 새로 고쳐야 한다는 것입니다. 이 경우 Trident가 SVM의 인벤토리를 다시 작성하도록 트리거하여 새 애그리게이트가 인식됩니다.</block>
   <block id="aec7eb75babd44ee65e8fe4e8f0b1096" category="paragraph">하지만 Trident에서는 백엔드 볼륨 이동이 자동으로 지원되지 않습니다. 여기에는 동일한 클러스터 내, 클러스터 간 또는 다른 스토리지 플랫폼(스토리지 시스템이 Trident에 연결된 SVM인 경우에도)에 있는 SVM이 포함됩니다.</block>
   <block id="16c30c56fe00d20f49bb055490dff7aa" category="paragraph">볼륨이 다른 위치에 복사되면 볼륨 가져오기 기능을 사용하여 현재 볼륨을 Trident로 가져올 수 있습니다.</block>
-  <block id="6b810970c1e58f8070c318df43054f6c" category="paragraph">ONTAP 및 드라이버를 사용할<block ref="c0d2a793e71b152662b3e8cd2da00620" prefix=" " category="inline-code"></block> 경우 명령을<block ref="5b139f5309999fcf6a4bbc8389cbc865" prefix=" " category="inline-code"></block> 사용하여 기존 볼륨을 Kubernetes로 임포트하여 Trident에서 관리할 수 있습니다. 가져오기 볼륨 명령에 사용된 PVC YAML 또는 JSON 파일은 Trident를 프로비저닝자로 식별하는 저장소 클래스를 가리킵니다. NetApp HCI/SolidFire 백엔드를 사용할 경우 볼륨 이름이 고유한지 확인합니다. 볼륨 이름이 중복되면 볼륨을 고유한 이름으로 복제하여 볼륨 가져오기 기능에서 볼륨 이름을 구분할 수 있도록 합니다.</block>
   <block id="4cb042ac9491457dd22d7368d4fa27c1" category="paragraph">위의 명령을 실행하면 Trident는 백엔드에서 볼륨을 찾고 크기를 읽습니다. 구성된 PVC 볼륨 크기를 자동으로 추가(필요한 경우 덮어쓰기)합니다. 그런 다음 Trident는 새 PV를 만들고 Kubernetes는 PV에 PVC를 바인딩합니다.</block>
   <block id="e8b2e1fd32346fcd38f11f84cd51d409" category="paragraph">호스트/인벤토리 파일에 정의된 적절한 Ansible 변수를 사용하여 서비스를 구축하십시오. OpenShift 설치 시 배포하는 경우 PV가 자동으로 생성되고 사용됩니다. 구성 요소 플레이북을 사용하여 배포하려는 경우 OpenShift 설치 후 Ansible은 필요한 PVC를 생성하고 Trident에서 이를 위해 스토리지를 프로비저닝한 후 서비스를 배포합니다.</block>
   <block id="d6e925b1fae42b853ba04f3810c28628" category="summary">Linux LUKS(통합 키 설정)를 활성화하여 Trident에서 ONTAP SAN 및 ONTAP SAN 경제 볼륨을 암호화할 수 있습니다. Trident는 LUKS로 암호화된 볼륨에 대해 볼륨 크기 조정 및 키(암호) 회전을 지원합니다.</block>
@@ -3349,7 +3326,6 @@ AKS 클러스터에서 관리되는 ID가 설정된 경우 선택 사항입니�
   <block id="7d4a55ae858dcca9ad616f33e6035cc6" category="paragraph">안정적인 스토리지를 확보하고 잠재적 악의적인 활동을 차단하려면 애플리케이션, 애플리케이션 관리자, 사용자 및 관리 애플리케이션이 Trident 오브젝트 정의 또는 포드에 액세스하지 못하도록 방지하는 것이 중요합니다.</block>
   <block id="59eb6cc525324355d85d541c963c8697" category="paragraph">Trident에서 다른 애플리케이션과 사용자를 분리하려면 항상 자체 Kubernetes 네임스페이스에 Trident를 <block ref="47cb44be55a0dffa15dfc900a4c687be" prefix="(" category="inline-code"></block>설치해야 합니다.) Trident를 자체 네임스페이스에 배치하면 Kubernetes 관리 담당자만 Trident Pod와 이름 속도의 CRD 개체에 저장된 아티팩트(예: 백엔드 및 CHAP 암호(해당하는 경우)에 액세스할 수 있습니다. 관리자만 Trident 네임스페이스에 액세스하여 응용 프로그램에 액세스할 수 있도록 해야<block ref="c67fd1b99934afa248dfeb285a9a4191" prefix=" " category="inline-code"></block> 합니다.</block>
   <block id="9d9837d692b44e524c96b427964bea85" category="paragraph">Trident는 및<block ref="3016c12c1db45f14c80c9c1731b9c26a" prefix=" " category="inline-code"></block> 드라이버를 사용하여 ONTAP SAN 워크로드에 대한 CHAP 기반 인증을<block ref="73a3350a1b91aeb6e2836fdf5975672c" prefix=" " category="inline-code"></block> 지원합니다. NetApp에서는 Trident 호스트와 스토리지 백엔드 간의 인증에 양방향 CHAP를 사용할 것을 권장합니다.</block>
-  <block id="a77f6a8d6a33d8d8102cdeed9631b96d" category="paragraph">양방향 CHAP를 구축하여 호스트와 NetApp HCI 및 SolidFire 백엔드 간의 인증을 보장하는 것이 좋습니다. Trident는 테넌트당 두 개의 CHAP 암호를 포함하는 비밀 개체를 사용합니다. Trident가 설치되면 CHAP 암호를 관리하고<block ref="3ddc70b4b408f6dd5bbd5fe7d6008993" prefix=" " category="inline-code"></block> 해당 PV에 대한 CR 개체에 저장합니다. PV를 생성할 때 Trident는 CHAP 암호를 사용하여 iSCSI 세션을 시작하고 CHAP를 통해 NetApp HCI 및 SolidFire 시스템과 통신합니다.</block>
   <block id="99dfe9c8c9bd791b7382d67a440c38be" category="admonition">Trident에 의해 생성된 볼륨은 볼륨 액세스 그룹과 연결되지 않습니다.</block>
   <block id="9559c7656e8a28d235478856aa8e44ce" category="section-title">NVE 및 NAE에 Trident를 사용하십시오</block>
   <block id="4a8deb2ba46901e5599a8d9ca85ca254" category="list-text">백엔드에서 NAE가 활성화된 경우 Trident에서 프로비저닝된 모든 볼륨은 NAE가 사용됩니다.</block>
@@ -3486,7 +3462,6 @@ AKS 클러스터에서 관리되는 ID가 설정된 경우 선택 사항입니�
   <block id="db432089fc07064a10ae6334c0db7e97" category="admonition"><block ref="1f2a94e142bf020b1f7c6297ec12413f" prefix="" category="inline-code"></block> 백엔드당 지역 및 영역 목록을 제공하는 데 사용됩니다. 이러한 영역 및 영역은 StorageClass 에서 제공할 수 있는 허용 가능한 값의 목록을 나타냅니다. 백엔드에서 제공되는 영역 및 영역의 하위 집합이 포함된 StorageClasses의 경우 Trident는 백엔드에 볼륨을 생성합니다.</block>
   <block id="f8d5cb4864ad5d339fb567af550ff371" category="paragraph">위에 제공된 StorageClass 정의에서<block ref="086b513e7d83c4cf32a8bd3550679276" prefix=" " category="inline-code"></block> 는 로<block ref="ed783cfa871a96ff337b1ae9a5f8bfa5" prefix=" " category="inline-code"></block>설정됩니다. 이 StorageClass에 요청된 PVC는 POD에서 참조될 때까지 작동하지 않습니다. 및 는<block ref="df6ccab784b5892507a7d11443254dc8" prefix=" " category="inline-code"></block> 사용할 영역 및 영역을 제공합니다. <block ref="a88a8ddf9fecacf26383a3c60dc3e5fb" prefix=" " category="inline-code"></block>StorageClass는 위에 정의된 백엔드에 PVC를<block ref="e3ed370204229201f6df345a5a590519" prefix=" " category="inline-code"></block> 생성합니다.</block>
   <block id="48dec026afe488df8faca35c5c3a39ea" category="summary">Trident 설치에서 Element 백엔드를 만들고 사용하는 방법에 대해 알아보십시오.</block>
-  <block id="e3bf4f4da0c5a0a22b37a23b20b2789f" category="paragraph">Trident 설치에서 Element 백엔드를 생성하고 사용하는 방법에 대해 알아봅니다.</block>
   <block id="55d12319f030354c3d3da130783340d4" category="paragraph">Trident는<block ref="c0d2a793e71b152662b3e8cd2da00620" prefix=" " category="inline-code"></block> 클러스터와 통신할 수 있는 스토리지 드라이버를 제공합니다. 지원되는 액세스 모드는 _ReadWriteOnce_(RWO), _ReadOnlyMany_(ROX), _ReadWriteMany_(rwx), _ReadWriteOncePod_(RWOP)입니다.</block>
   <block id="d332cf1f1b1ca6601e95859b9d3b2434" category="paragraph"><block ref="c0d2a793e71b152662b3e8cd2da00620" prefix=" " category="inline-code"></block>스토리지 드라이버는 _FILE_AND_BLOCK_VOLUME 모드를 지원합니다. 볼륨 모드의 경우<block ref="ac52cf637478f3656a1fdee5c02324fd" prefix=" " category="inline-code"></block> Trident는 볼륨을 생성하고 파일 시스템을 생성합니다. 파일 시스템 유형은 StorageClass에 의해 지정됩니다.</block>
   <block id="36f37bb9b250ed1fab33dfdced302bec" category="cell">CHAP를 사용하여 iSCSI를 인증합니다. Trident는 CHAP를 사용합니다.</block>
@@ -3611,7 +3586,6 @@ AKS 클러스터에서 관리되는 ID가 설정된 경우 선택 사항입니�
   <block id="349d29de1123e1836103914780ffb39b" category="list-text">PVC에 지정해야 하지만<block ref="e1e2a331ab1d8dccfea06fc8e04e2f5d" prefix=" " category="inline-code"></block> Trident는 가져오는 동안 이 매개변수를 사용하지 않습니다. 스토리지 클래스는 볼륨 생성 중에 스토리지 특성에 따라 사용 가능한 풀에서 선택하는 데 사용됩니다. 볼륨이 이미 있으므로 가져오는 동안 풀을 선택할 필요가 없습니다. 따라서 볼륨이 PVC에 지정된 스토리지 클래스와 일치하지 않는 백엔드 또는 풀에 있더라도 가져오기에 실패합니다.</block>
   <block id="f610f3c991a9fe41a30dec78ba76caa8" category="paragraph">Trident는 및<block ref="844e84da8e822b4a33c4d8188da97937" prefix=" " category="inline-code"></block> 드라이버를 사용하여 볼륨 가져오기를<block ref="8321592ce24c8a122ecf26a63cfca407" prefix=" " category="inline-code"></block> 지원합니다.</block>
   <block id="2bde530216fea43a4e556d3bba5dce11" category="paragraph">인수를 사용할 때<block ref="e2b9359adf7cdd62fc784b5090c3c452" prefix=" " category="inline-code"></block> Trident는 볼륨의 이름을 바꾸지 않습니다.</block>
-  <block id="df1e93e323319db2375e3d3dad7fb9cc" category="paragraph">Trident는 드라이버를 사용하여 NetApp Element 소프트웨어 및 NetApp HCI 볼륨 가져오기를<block ref="c0d2a793e71b152662b3e8cd2da00620" prefix=" " category="inline-code"></block> 지원합니다.</block>
   <block id="49fdf43d32dad9fda984acfedf0be04f" category="admonition">Element 드라이버는 중복 볼륨 이름을 지원합니다. 그러나 볼륨 이름이 중복되면 Trident에서 오류를 반환합니다. 이 문제를 해결하려면 볼륨을 클론하고 고유한 볼륨 이름을 제공한 다음 복제된 볼륨을 가져옵니다.</block>
   <block id="781d7167559669ccd02b24925b4be62e" category="paragraph">Trident는 드라이버를 사용하여 볼륨 가져오기를<block ref="bc5779a2d33eeb1304bae57f15920cfc" prefix=" " category="inline-code"></block> 지원합니다.</block>
   <block id="91df12d96329d2a5cdfb509205e68b38" category="summary">Trident는 볼륨 관리를 위한 몇 가지 기능을 제공합니다. Trident이 볼륨에 제공하는 기능에 대해 알아보십시오.</block>
@@ -5303,8 +5277,6 @@ AKS 클러스터에서 관리되는 ID가 설정된 경우 선택 사항입니�
   <block id="4da4a3e0f754ec29e43c060199963cbd" category="paragraph">Node Healthcheck Operator를 대체 노드 장애 감지 도구로 교체하여 자동 장애 조치를 트리거할 수 있습니다. 자동 장애 조치 메커니즘과의 호환성을 보장하려면 사용자 지정 솔루션이 다음을 수행해야 합니다.</block>
   <block id="dfd05c1b56a969544918a179001e3381" category="list-text">노드 장애가 감지되면 장애가 발생한 노드의 이름을 TNR CR 이름으로 사용하여 TNR을 생성합니다.</block>
   <block id="2a2b37d518733686801a2530d54597d7" category="list-text">노드가 복구되고 TNR이 성공 상태가 되면 TNR을 삭제합니다.</block>
-  <block id="ebe6c186578862cd09512244b97d92f1" category="paragraph">백엔드를 생성할 때 일반적으로 매개변수 집합을 지정할 수 있습니다. 이전에는 관리자가 동일한 스토리지 자격 증명과 다른 매개변수 집합을 사용하여 다른 백엔드를 생성하는 것이 불가능했습니다. 가상 풀이 도입되면서 이 문제가 해결되었습니다. 가상 풀은 백엔드와 Kubernetes 스토리지 클래스 사이에 도입된 레벨 추상화로, 관리자가 백엔드에 관계없이 Kubernetes 스토리지 클래스를 통해 선택기로 참조할 수 있는 레이블과 함께 매개변수를 정의할 수 있도록 합니다. 가상 풀은 Trident 를 통해 지원되는 모든 NetApp 백엔드에 대해 정의할 수 있습니다. 해당 목록에는 SolidFire/ NetApp HCI, ONTAP, Azure NetApp Files 포함됩니다.</block>
-  <block id="916c0de3d4d309bb695b95548fba94ec" category="paragraph">Trident NFS, iSCSI, FC PV의 크기 조정을 지원합니다. 이를 통해 사용자는 Kubernetes 계층을 통해 볼륨 크기를 직접 조정할 수 있습니다. ONTAP, SolidFire/ NetApp HCI 백엔드를 포함한 모든 주요 NetApp 스토리지 플랫폼에서 볼륨 확장이 가능합니다. 나중에 확장이 가능하도록 설정하세요.<block ref="6add71a247c8f4513060920be14857bc" prefix=" " category="inline-code"></block> 에게<block ref="b326b5062b2f0e69046810717534cb09" prefix=" " category="inline-code"></block> 볼륨과 연결된 StorageClass에서. 영구 볼륨의 크기를 조정해야 할 때마다 다음을 편집합니다.<block ref="02b011e6fe36e26e5f7365ba08bf5a48" prefix=" " category="inline-code"></block> 영구 볼륨 클레임에 필요한 볼륨 크기에 대한 주석을 추가합니다. Trident 스토리지 클러스터의 볼륨 크기를 자동으로 조정합니다.</block>
   <block id="6ac4542ab47e2e8ff87eefc61f881211" category="paragraph">볼륨 가져오기는 기존 스토리지 볼륨을 Kubernetes 환경으로 가져오는 기능을 제공합니다. 이는 현재 다음에서 지원됩니다.<block ref="8321592ce24c8a122ecf26a63cfca407" prefix=" " category="inline-code"></block> ,<block ref="844e84da8e822b4a33c4d8188da97937" prefix=" " category="inline-code"></block> ,<block ref="c0d2a793e71b152662b3e8cd2da00620" prefix=" " category="inline-code"></block> , 그리고<block ref="bc5779a2d33eeb1304bae57f15920cfc" prefix=" " category="inline-code"></block> 운전자. 이 기능은 기존 애플리케이션을 Kubernetes로 이식할 때나 재해 복구 시나리오에서 유용합니다.</block>
   <block id="e438c57be651461f13b67b73c01fa461" category="paragraph">만약<block ref="bc5779a2d33eeb1304bae57f15920cfc" prefix=" " category="inline-code"></block> 드라이버가 사용되면 명령을 사용하세요<block ref="37e8b35fb48ead6318ca6f2f83110554" prefix=" " category="inline-code"></block> 볼륨을 Kubernetes로 가져와서 Trident 에서 관리하도록 합니다. 이를 통해 고유한 볼륨 참조가 보장됩니다.</block>
   <block id="58c44ecb694dca809648c9bc2455e6ea" category="paragraph">NetApp Trident 다음을 사용할 때 볼륨 복제를 지원합니다.<block ref="8321592ce24c8a122ecf26a63cfca407" prefix=" " category="inline-code"></block> ,<block ref="73a3350a1b91aeb6e2836fdf5975672c" prefix=" " category="inline-code"></block> , 그리고<block ref="c0d2a793e71b152662b3e8cd2da00620" prefix=" " category="inline-code"></block> 스토리지 드라이버. 사용 시<block ref="844e84da8e822b4a33c4d8188da97937" prefix=" " category="inline-code"></block> 또는<block ref="caafdf62a2c609bfa5316118231a1007" prefix=" " category="inline-code"></block> 드라이버, 복제가 지원되지 않습니다. 기존 볼륨에서 새 볼륨을 생성하면 새로운 스냅샷이 생성됩니다.</block>
@@ -5313,7 +5285,6 @@ AKS 클러스터에서 관리되는 ID가 설정된 경우 선택 사항입니�
   <block id="555bb4c92fdc6d6880a646909888bc5b" category="paragraph">ontap-nas, ontap-nas-economy, ontap-nas-flexgroup, ontap-san, solidfire-san, azure-netapp-files, ontap-san-economy</block>
   <block id="e48ddaf893ab9a71f2cb65cb8aaa2cf7" category="cell">온탑나스, 온탑씨, 솔리드파이어씨</block>
   <block id="d2583dd4ccd2bddbfb497981b5f2f808" category="cell">ontap-nas, ontap-nas-economy, ontap-nas-flexgroup, ontap-san, ontap-san-economy, solidfire-san, azure-netapp-files</block>
-  <block id="2da75969ae2c50dfcc7a3458269b1f39" category="paragraph">스토리지 풀은 각 백엔드에서 프로비저닝에 사용할 수 있는 고유한 위치를 나타냅니다. ONTAP 의 경우 이는 SVM의 집계에 해당합니다. NetApp HCI/ SolidFire 의 경우 이는 관리자가 지정한 QoS 대역에 해당합니다. 각 스토리지 풀에는 성능 특성과 데이터 보호 특성을 정의하는 일련의 고유한 스토리지 속성이 있습니다.</block>
   <block id="bf2cad21c17e517de15898a65bd88f1e" category="list-text">ONTAP -SAN(iSCSI 및 FC) 외에도 ONTAP-NAS NFS 및 ONTAP -SAN-Economy 드라이버에 대한 v1beta1 볼륨 그룹 스냅샷 Kubernetes API를 통해 CSI 볼륨 그룹 스냅샷에 대한 지원이 추가되었습니다. 보다<block ref="b136941d5c2c98d5e9ff86fd07e97048" category="inline-link-macro-rx"></block> .</block>
   <block id="56f5bb963efe48d3888916499768c7d6" category="list-text">FCP 볼륨의 노드 작업에서 더 높은 확장성을 위해 향상된 Trident 노드 동시성을 제공합니다.</block>
   <block id="06b45a58a51e7373d67a23e9559f7c66" category="list-text">ONTAP NAS 드라이버에 대한 ONTAP AFX 지원이 추가되었습니다. 보다<block ref="3da83682cd332597e99e50fecca154d7" category="inline-link-macro-rx"></block> .</block>
@@ -6370,7 +6341,6 @@ AKS 클러스터에서 관리되는 ID가 설정된 경우 선택 사항입니�
   <block id="395717e339150790e9789265ce54670c" category="image-alt">Trident 추가 기능 구성 설정</block>
   <block id="7d46dc6377e8ce5df89a34c4ad4e2991" category="image-alt">Trident 추가 기능 활성 상태</block>
   <block id="2c0204a63fd46aab7636df3eb5f83972" category="paragraph"><block ref="c67fd1b99934afa248dfeb285a9a4191" prefix=" " category="inline-code"></block> 유틸리티를 사용하면 <block ref="b5eda0a74558a342cf659187f06f746f" prefix=" " category="inline-code"></block> 명령을 실행하여 하위 볼륨을 가져올 수 있습니다. 자세한 내용은 link:../trident-reference/trident-cl.html<block ref="c67fd1b99934afa248dfeb285a9a4191" prefix="[" category="inline-code"></block> 명령 및 옵션]을 참조하십시오.</block>
-  <block id="955581130750cc1758fa61171c2e0575" category="paragraph">NetApp Trident는 퍼블릭 클라우드 또는 온프레미스 환경에서 모든 인기 있는 NetApp 스토리지 플랫폼의 스토리지 리소스 소비 및 관리를 가능하게 하며, 온프레미스 ONTAP 클러스터(AFF, FAS, ASA), ONTAP Select, Cloud Volumes ONTAP, Element 소프트웨어(NetApp HCI, SolidFire), Azure NetApp Files, Amazon FSx for NetApp ONTAP, Google Cloud NetApp Volumes를 포함합니다.</block>
   <block id="e462982ca8759f37262a2a6a8451e97c" category="paragraph">자동 볼륨 확장을 사용하면 Trident에서 프로비저닝한 영구 볼륨이 사용된 용량이 정의된 임계값에 도달할 때 자동으로 증가합니다. 이 기능은 운영 오버헤드를 줄이고 용량 고갈로 인한 애플리케이션 중단을 방지하는 데 도움이 됩니다. 자동 볼륨 확장은 Autogrow 정책을 사용하여 구현됩니다. Autogrow 정책은 다음을 정의합니다.</block>
   <block id="be5604670da5d8891500d723278316d1" category="list-text">비휘발성 메모리 익스프레스(NVMe)</block>
   <block id="69ce754add983294c9646b227af63485" category="list-text">파이버 채널 프로토콜(FCP)</block>
@@ -7813,15 +7783,7 @@ AKS 클러스터에서 관리되는 ID가 설정된 경우 선택 사항입니�
   <block id="020f68833f52df885c4b8f45e331b7e9" category="paragraph">SAN 백엔드의 <block ref="b979c2934ac0b4ba3f08dabfdd1b2299" prefix=" " category="inline-code"></block>에 다음 구문을 추가하십시오:</block>
   <block id="7a8d86b05cd11c18d46f113120caada7" category="paragraph">OpenShift Dedicated 환경에서는 OIDC 공급자를 다른 OpenShift 구성 요소와 공유할 수 있습니다. 공급자의<block ref="ac5841a183f1202f55a9c996944ac451" prefix=" " category="inline-code"></block> 목록이 비어 있는 경우 Google은<block ref="f8eae6750519389e078e1eb1bcb3d708" prefix=" " category="inline-code"></block> 접두사 유무에 관계없이 공급자의 정규 리소스 이름을 허용하므로 Trident 대상 그룹에 대해서는 공급자를 변경할 필요가 없습니다. Trident만을 위한 명시적인 대상 그룹 목록을 설정하지 마십시오. 공급자에 이미 명시적인 대상 그룹이 있는 경우 기존 값을 모두 유지하면서 Trident 대상 그룹을 추가하십시오. 목록을 교체하면 다른 OpenShift 구성 요소에서 토큰을 교환하지 못할 수 있습니다.</block>
   <block id="452e40c3400d9ec421b485f7d5c57ce7" category="paragraph"><block ref="cffe5abd93fbfd34748215c4c155e72e" prefix=" " category="inline-code"></block> 작업이 실패하면 Trident는 의도적으로 리스를 유지하여 동일한 노드에서만 재시도할 수 있도록 합니다. 이유가 <block ref="c9593e2a5dbae3a7ceaca95774bed40b" prefix=" " category="inline-code"></block>인 경고 이벤트에 실패가 기록됩니다. 리스는 자동으로 만료되지 않습니다. 관리자는 해당 보유 노드에서 <block ref="cffe5abd93fbfd34748215c4c155e72e" prefix=" " category="inline-code"></block> 작업이 실행되고 있지 않음을 확인한 후에만 리스를 제거해야 합니다. 복구 단계는 <block ref="3038921aa08c0ca47715c53126c137bd" category="inline-link-macro-rx"></block>을(를) 참조하십시오.</block>
-  <block id="8386f0096f74b748da0da9d6302a5661" category="section-title">Trident 26.10.1에 필요한 컨테이너 이미지</block>
-  <block id="aea80094b260214c9381d8718729f6ba" category="list-text">docker.io/netapp/trident:26.10.1</block>
-  <block id="4aba6ec76270b89522da8d80e83cd3c3" category="list-text">docker.io/netapp/trident-operator:26.10.1(선택 사항)</block>
-  <block id="08c127dadabc90ecafa19738db9c9952" category="cell"><block ref="cb97a0befade4b0b6401641936f03e89" prefix="" category="inline-code"></block></block>
-  <block id="bc1f8ef25779d594442cec413912692b" category="paragraph"><block ref="02f3115b006f7541a477d52ea8c0f861" prefix=" " category="inline-code"></block>에서 <block ref="66f1ae835f8af6d08da4b2603ccb40a6" prefix=" " category="inline-code"></block>를 업데이트하여 이미지 레지스트리의 위치를 반영하십시오. <block ref="57de9a35aeedde82408b1e047030d221" category="inline-link-macro-rx"></block>는 하나의 레지스트리 또는 여러 레지스트리에 위치할 수 있지만, 모든 CSI 이미지는 동일한 레지스트리에 있어야 합니다. 예를 들면 다음과 같습니다.</block>
-  <block id="1b407f9a45a08daed18c4595b96e9bfe" category="list-text"><block ref="8e59caa61c28cc6d64e20bbf0ba3c580" prefix="" category="inline-code"></block> 이미지가 모두 하나의 레지스트리에 있는 경우.</block>
-  <block id="a1c6dc1b99894f8e50af62eda69a6a13" category="list-text"><block ref="4f5b117f1fd0c9c5e2675c972e134683" prefix="" category="inline-code"></block> Trident 이미지가 CSI 이미지와 다른 레지스트리에 있는 경우.</block>
   <block id="d466686413d443b1784957e83d340b41" category="admonition">설치 프로그램이 성공적으로 완료되지 않거나<block ref="ce3abad3e11d6a43c5178e20a0c7d64b" prefix=" " category="inline-code"></block> *실행 중* 상태가 아니면 플랫폼이 설치되지 않은 것입니다. <block ref="9b017020b9d48d433ec90c548e6b5c70" prefix=" " category="inline-code"></block>을(를) 사용하여 <block ref="0c26927b9a8e07f011a7bc7653213d74" category="inline-link-macro-rx"></block>하고 문제를 해결하십시오.</block>
-  <block id="32e050df1ec85a2f1e5df0a5f58268ec" category="list-text"><block ref="cd01e1bae83933b9c59c914bc71332ac" prefix=" " category="inline-code"></block> 명령을 사용합니다. 여기서 <block ref="a4b3c2e901b9e596a96af375fe1d5a7c" prefix=" " category="inline-code"></block>는 업그레이드할 버전을 나타냅니다.</block>
   <block id="65eb82fddd05e92e211e0d77aeb0e4e1" category="section-title">26.10.1의 새로운 기능</block>
   <block id="24ab713b78d3325367406612bac11467" category="list-text">Trident 25.10 이하 버전에서 업그레이드한 후 시작 시 Trident 노드 Pod가 사용 중인 볼륨을 강제로 분리하여 Pod가 <block ref="8307b5796c66c457d6a138b37abe40c5" prefix=" " category="inline-code"></block> 오류로 실패하는 문제를 수정했습니다.</block>
   <block id="90e0d67f77c8a5ec012e93f3be5c8331" category="list-text">적어도 하나의<block ref="c5f14b2142014dc234282a513132bad4" category="inline-link-rx"></block>를 포함하는 Azure<block ref="d5189de027922f81005951e6efe0efd5" prefix=" " category="inline-code"></block>. <block ref="d5189de027922f81005951e6efe0efd5" prefix=" " category="inline-code"></block> 매개변수는 백엔드 구성 파일의 최상위 수준에서 필요합니다. 가상 풀에 지정된 위치 값은 무시됩니다.</block>
@@ -7945,4 +7907,36 @@ AKS 클러스터에서 관리되는 ID가 설정된 경우 선택 사항입니�
   <block id="d0ac9b93d6abf70c9d08992a81176f8a" category="list-text">활성화 후 <block ref="8e2b0b24a8b447cbe2bd763f0c39872b" prefix=" " category="inline-code"></block>을(를) 사용하여 컨트롤러 로그를 확인하십시오.</block>
   <block id="2dc11fec2fedacf3c4fc55861afb6a28" category="list-text">활성화 후 백엔드 및 Kubernetes API 서버 성능을 모니터링하십시오.</block>
   <block id="52a1e17b2cf234e9d16ad9ae6b10c8ee" category="cell">iSCSI용 <block ref="39eea648dab96b0ee6022dabb38bc420" prefix=" " category="inline-code"></block>, NVMe/TCP용 <block ref="eac89e2640666fd1076a776e4b748fae" prefix=" " category="inline-code"></block> 또는 Fibre Channel(FC)을 통한 SCSI용 <block ref="0f64d0456878c73cbec1ccea842a6f14" prefix=" " category="inline-code"></block>를 선택하는 데 사용합니다. 참고: <block ref="3016c12c1db45f14c80c9c1731b9c26a" prefix=" " category="inline-code"></block> 드라이버는 iSCSI만 지원합니다 <block ref="39eea648dab96b0ee6022dabb38bc420" prefix="(" category="inline-code"></block>).</block>
+  <block id="70811239de09d52127e165a298e2e757" category="paragraph">그런 다음 Trident는 스토리지 클래스와 스토리지 풀 간의 연결을 사용하여 볼륨을 프로비저닝할 위치를 결정합니다. 볼륨을 생성하면 Trident는 먼저 해당 볼륨의 스토리지 클래스에 대한 스토리지 풀 집합을 가져옵니다. 볼륨에 프로토콜을 지정한 경우, Trident는 요청된 프로토콜을 제공할 수 없는 스토리지 풀을 제거합니다(예: SolidFire 백엔드는 파일 기반 볼륨을 제공할 수 없고, ONTAP NAS 백엔드는 블록 기반 볼륨을 제공할 수 없음). Trident는 볼륨이 고르게 분산되도록 이 결과 집합의 순서를 무작위로 섞은 다음, 반복하면서 각 스토리지 풀에 순차적으로 볼륨 프로비저닝을 시도합니다. 하나라도 성공하면 성공적으로 반환하고, 과정에서 발생한 모든 실패를 로그에 기록합니다. Trident는 요청된 스토리지 클래스와 프로토콜에 사용 가능한 *모든* 스토리지 풀에서 프로비저닝에 실패한 *경우에만* 실패를 반환합니다.</block>
+  <block id="687a1529708474ea7d3a5866eb50be35" category="list-text"><block ref="c0d2a793e71b152662b3e8cd2da00620" prefix=" " category="inline-code"></block> 드라이버의 경우, 각 PV는 Element 소프트웨어 클러스터에 생성된 LUN에 매핑됩니다. VolumeSnapshots은 기본 LUN의 Element 스냅샷으로 표현됩니다. 이러한 스냅샷은 특정 시점의 복사본이며 시스템 리소스와 공간을 적게 차지합니다.</block>
+  <block id="a6b61453641aa5dbb0b0b5ab1d249110" category="paragraph">전역 구성값 외에도 Element 소프트웨어(SolidFire)를 사용할 때 이러한 옵션을 사용할 수 있습니다.</block>
+  <block id="9ff5cf73f2d65586af06fd3c7407a3c4" category="paragraph">Netapp Trident는 온프레미스 ONTAP 클러스터(AFF, FAS, ASA), ONTAP Select, Cloud Volumes ONTAP, Element 소프트웨어(SolidFire), Azure NetApp Files, Amazon FSx for NetApp ONTAP, Google Cloud NetApp Volumes 등 퍼블릭 클라우드 또는 온프레미스의 모든 주요 NetApp 스토리지 플랫폼에서 스토리지 리소스의 사용 및 관리를 지원합니다.</block>
+  <block id="31086afaff342bdc0e05da100d650009" category="list-text">SolidFire를 포함한 Element 소프트웨어 11 이상(2028년 10월까지 지원)</block>
+  <block id="0e743a29adb55976b8182f696dd5aafd" category="section-title">Trident 26.10.2에 필요한 컨테이너 이미지</block>
+  <block id="e6783c89cc3047e6046eebb9b1b179f9" category="list-text">docker.io/netapp/trident:26.10.2</block>
+  <block id="d1ae1eeb21a0e70f6584df779fe53d7e" category="list-text">docker.io/netapp/trident-operator:26.10.2(선택 사항)</block>
+  <block id="980899104386da8629f9f3afb1062d7d" category="cell"><block ref="1d5535d2f8f26de08292adb7420fbe6f" prefix="" category="inline-code"></block></block>
+  <block id="b0e60ecc813b8f0b9cd09cf4869e98b7" category="paragraph"><block ref="02f3115b006f7541a477d52ea8c0f861" prefix=" " category="inline-code"></block>에서 <block ref="216ac1544c9dfa9536b98f378976c801" prefix=" " category="inline-code"></block>를 업데이트하여 이미지 레지스트리의 위치를 반영하십시오. <block ref="57de9a35aeedde82408b1e047030d221" category="inline-link-macro-rx"></block>는 하나의 레지스트리 또는 여러 레지스트리에 위치할 수 있지만, 모든 CSI 이미지는 동일한 레지스트리에 있어야 합니다. 예를 들면 다음과 같습니다.</block>
+  <block id="2c51e34a8d358d6a42aec5bf212db30a" category="list-text"><block ref="8314b314e14595e8cc77048fc509789b" prefix="" category="inline-code"></block> 이미지가 모두 하나의 레지스트리에 있는 경우.</block>
+  <block id="0e9de1e714477310524024474ba72890" category="list-text"><block ref="4770d06656a4ebaf8fa5313290002b00" prefix="" category="inline-code"></block> Trident 이미지가 CSI 이미지와 다른 레지스트리에 있는 경우.</block>
+  <block id="dde4bca637e5dabd12144faee8f74dc3" category="list-text"><block ref="cd01e1bae83933b9c59c914bc71332ac" prefix=" " category="inline-code"></block> 명령을 사용합니다. 여기서 <block ref="5b189138085352889687069aba3b9440" prefix=" " category="inline-code"></block>는 업그레이드할 버전을 나타냅니다.</block>
+  <block id="5894b684573b82d6c7c7d5825f2350f2" category="section-title">Element 소프트웨어 백엔드 드라이버</block>
+  <block id="ab46d336ef8792dd4570e64c1ba13846" category="paragraph"><block ref="c0d2a793e71b152662b3e8cd2da00620" prefix=" " category="inline-code"></block> 드라이버는 관리자가 QoS 제한을 기반으로 Trident용 Element 백엔드를 구성할 수 있도록 지원합니다. Trident가 프로비저닝한 볼륨에 특정 QoS 제한을 설정하도록 백엔드를 설계하려면 백엔드 파일에서 <block ref="599dcce2998a6b40b1e38e8c6006cb0a" prefix=" " category="inline-code"></block> 매개변수를 사용하십시오. 관리자는 또한 <block ref="e083f2ed1275af0ce4336a068ebee72a" prefix=" " category="inline-code"></block> 매개변수를 사용하여 스토리지에 생성할 수 있는 볼륨 크기를 제한할 수 있습니다. 현재 볼륨 크기 조정 및 볼륨 복제와 같은 Element 스토리지 기능은 <block ref="c0d2a793e71b152662b3e8cd2da00620" prefix=" " category="inline-code"></block> 드라이버를 통해 지원되지 않습니다. 이러한 작업은 Element Software 웹 UI를 통해 수동으로 수행해야 합니다.</block>
+  <block id="4da5867cee3391699f45d21e739fcfba" category="paragraph">백엔드를 생성할 때 일반적으로 매개변수 세트를 지정할 수 있습니다. 관리자가 동일한 스토리지 자격 증명을 사용하면서 다른 매개변수 세트를 지정하여 다른 백엔드를 생성하는 것은 불가능했습니다. 가상 풀이 도입되면서 이 문제가 완화되었습니다. 가상 풀은 백엔드와 Kubernetes 스토리지 클래스 사이에 도입된 추상화 계층으로, 관리자가 백엔드에 구애받지 않고 Kubernetes 스토리지 클래스에서 선택기로 참조할 수 있는 레이블과 함께 매개변수를 정의할 수 있도록 합니다. 가상 풀은 Trident가 지원하는 모든 NetApp 백엔드에 대해 정의할 수 있습니다. 이 목록에는 SolidFire, ONTAP 및 Azure NetApp Files가 포함됩니다.</block>
+  <block id="a8a1a6a9925675e51ed7911c1fae912f" category="paragraph">Trident는 NFS, iSCSI 및 FC PV의 크기 조정을 지원합니다. 이를 통해 사용자는 Kubernetes 레이어를 통해 직접 볼륨 크기를 조정할 수 있습니다. 볼륨 확장은 ONTAP 및 SolidFire 백엔드를 포함한 모든 주요 NetApp 스토리지 플랫폼에서 가능합니다. 나중에 확장이 가능하도록 하려면 볼륨과 연결된 StorageClass에서<block ref="6add71a247c8f4513060920be14857bc" prefix=" " category="inline-code"></block>을<block ref="b326b5062b2f0e69046810717534cb09" prefix=" " category="inline-code"></block>로 설정하십시오. Persistent Volume의 크기를 조정해야 할 때마다 Persistent Volume Claim의<block ref="02b011e6fe36e26e5f7365ba08bf5a48" prefix=" " category="inline-code"></block> 주석을 필요한 볼륨 크기로 편집하십시오. Trident가 스토리지 클러스터에서 볼륨 크기 조정을 자동으로 처리합니다.</block>
+  <block id="2aa9dcdbe39d3caaaaa44b5d6fdbbfb4" category="paragraph">ONTAP 및<block ref="c0d2a793e71b152662b3e8cd2da00620" prefix=" " category="inline-code"></block> 드라이버를 사용하는 경우, <block ref="5b139f5309999fcf6a4bbc8389cbc865" prefix=" " category="inline-code"></block> 명령어를 사용하여 기존 볼륨을 Kubernetes로 가져와 Trident에서 관리하도록 하십시오. 볼륨 가져오기 명령어에 사용되는 PVC YAML 또는 JSON 파일은 Trident를 프로비저너로 식별하는 스토리지 클래스를 가리킵니다. SolidFire 백엔드를 사용하는 경우 볼륨 이름이 고유한지 확인하십시오. 볼륨 이름이 중복되는 경우, 볼륨을 고유한 이름으로 복제하여 볼륨 가져오기 기능이 구분할 수 있도록 하십시오.</block>
+  <block id="c2204904f08a04b859538645cea5ecf2" category="section-title">Element 소프트웨어(SolidFire) 백엔드에서 CHAP 인증을 사용하십시오.</block>
+  <block id="732539aba4150e16fc78ef4e507767fe" category="paragraph">NetApp은 호스트와 Element 소프트웨어 백엔드 간의 인증을 보장하기 위해 양방향 CHAP를 배포할 것을 권장합니다. Trident는 테넌트당 두 개의 CHAP 암호를 포함하는 시크릿 오브젝트를 사용합니다. Trident가 설치되면 CHAP 시크릿을 관리하고 이를 해당 PV에 대한 <block ref="3ddc70b4b408f6dd5bbd5fe7d6008993" prefix=" " category="inline-code"></block> CR 오브젝트에 저장합니다. PV를 생성할 때 Trident는 CHAP 시크릿을 사용하여 iSCSI 세션을 시작하고 CHAP를 통해 Element 시스템과 통신합니다.</block>
+  <block id="64735ea7840f8e3e9b9d2db7ea6616c1" category="paragraph">스토리지 풀은 각 백엔드에서 프로비저닝에 사용할 수 있는 개별 위치를 나타냅니다. ONTAP의 경우, 이는 SVM의 애그리게이트에 해당합니다. SolidFire의 경우, 이는 관리자가 지정한 QoS 대역에 해당합니다. 각 스토리지 풀에는 성능 특성과 데이터 보호 특성을 정의하는 고유한 스토리지 속성 세트가 있습니다.</block>
+  <block id="8cbdb06534edb29586faf0cec8dc5371" category="section-title">26.10.2의 새로운 기능</block>
+  <block id="255f1195b8e793231deb449be500caae" category="list-text">동시<block ref="69be20c1f0963f05d99983274e9232ea" prefix=" " category="inline-code"></block> 호출로 인해 발생하던 충돌 문제를 수정했습니다.</block>
+  <block id="e5e463df138d920b6f063e8868bdb9c5" category="list-text">백엔드 초기화 중에 가능한 SVM 데이터 LIF 중 일부만 발견되어 이후 iSCSI 볼륨 연결에 영향을 미치던 문제를 수정했습니다.</block>
+  <block id="61a535dd930f5876df8e767869f99757" category="inline-link-macro">#1162</block>
+  <block id="d4e9eac5745053b10824312c662a4312" category="list-text">동일한 백엔드에서 StorageClasses 전체에 걸쳐 클론을 생성할 때(동시성이 활성화된 경우 포함) TridentVolume이 요청된 StorageClass 및 AccessMode를 기록하도록 볼륨 클론 메타데이터를 수정했습니다(Issue <block ref="93c8d35deec9f7e2bcc138304813a668" category="inline-link-macro-rx"></block>).</block>
+  <block id="3cfd290946c88890176934b755707efd" category="cell">Element(SolidFire)</block>
+  <block id="8eb9aef7ab30e0a004b542ebb6e6a39a" category="inline-link-macro">Element 소프트웨어 백엔드 구성</block>
+  <block id="b5fb535495e017b203bbcd44f53e3d0b" category="list-text"><block ref="b5fb535495e017b203bbcd44f53e3d0b" category="inline-link-macro-rx"></block></block>
+  <block id="b4e637a382f78a232085108a708c0b24" category="paragraph">Trident 설치 환경에서 지원되는 SolidFire 클러스터를 포함하여 Element 소프트웨어 백엔드를 생성하고 사용하는 방법을 알아보십시오.</block>
+  <block id="f23c6ad72073b1fbdb81369efd48d5c8" category="list-text">볼륨을 관리할 수 있는 SolidFire 클러스터 관리자 또는 테넌트 사용자에 대한 자격 증명입니다.</block>
+  <block id="818e47f750a8aace5687ac60e608e5d4" category="paragraph">Trident는 <block ref="c0d2a793e71b152662b3e8cd2da00620" prefix=" " category="inline-code"></block> 드라이버를 사용하여 Element 소프트웨어 볼륨 가져오기를 지원합니다.</block>
 </blocks>

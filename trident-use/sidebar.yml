@@ -32,7 +32,7 @@ entries:
       url: "/trident-use/gcnv-auto-tiering.html"
     - title: ONTAP 모드 스토리지 풀 구성
       url: "/trident-use/gcnv-ontap-mode.html"
-  - title: NetApp HCI 또는 SolidFire
+  - title: Element 소프트웨어
     url: "/trident-use/element.html"
   - title: ONTAP SAN 드라이버
     entries:

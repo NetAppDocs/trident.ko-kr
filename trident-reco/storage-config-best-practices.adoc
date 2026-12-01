@@ -326,12 +326,6 @@ Element 소프트웨어 *
 * https://www.netapp.com/pdf.html?item=/media/10507-tr4639.pdf["Linux용 SolidFire 구성"^]
 
 
-* NetApp HCI *
-
-* https://docs.netapp.com/us-en/hci/docs/hci_prereqs_overview.html["NetApp HCI 구축 사전 요구 사항"^]
-* https://docs.netapp.com/us-en/hci/docs/concept_nde_access_overview.html["NetApp 배포 엔진에 액세스합니다"^]
-
-
 * 응용 프로그램 모범 사례 정보 *
 
 * https://docs.netapp.com/us-en/ontap-apps-dbs/mysql/mysql-overview.html["ONTAP 기반 MySQL의 모범 사례"^]

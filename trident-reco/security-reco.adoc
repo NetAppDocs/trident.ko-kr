@@ -34,10 +34,10 @@ SAN 스토리지 드라이버를 사용하는 ONTAP 백엔드의 경우 Trident�
 
 
 
-[[use-chap-authentication-with-netapp-hci-and-solidfire-backends]]
-== NetApp HCI 및 SolidFire 백엔드에서 CHAP 인증을 사용합니다
+[[use-chap-authentication-with-element-software-solidfire-backends]]
+== Element 소프트웨어(SolidFire) 백엔드에서 CHAP 인증을 사용하십시오.
 
-양방향 CHAP를 구축하여 호스트와 NetApp HCI 및 SolidFire 백엔드 간의 인증을 보장하는 것이 좋습니다. Trident는 테넌트당 두 개의 CHAP 암호를 포함하는 비밀 개체를 사용합니다. Trident가 설치되면 CHAP 암호를 관리하고 `tridentvolume` 해당 PV에 대한 CR 개체에 저장합니다. PV를 생성할 때 Trident는 CHAP 암호를 사용하여 iSCSI 세션을 시작하고 CHAP를 통해 NetApp HCI 및 SolidFire 시스템과 통신합니다.
+NetApp은 호스트와 Element 소프트웨어 백엔드 간의 인증을 보장하기 위해 양방향 CHAP를 배포할 것을 권장합니다. Trident는 테넌트당 두 개의 CHAP 암호를 포함하는 시크릿 오브젝트를 사용합니다. Trident가 설치되면 CHAP 시크릿을 관리하고 이를 해당 PV에 대한  `tridentvolume` CR 오브젝트에 저장합니다. PV를 생성할 때 Trident는 CHAP 시크릿을 사용하여 iSCSI 세션을 시작하고 CHAP를 통해 Element 시스템과 통신합니다.
 
 
 NOTE: Trident에 의해 생성된 볼륨은 볼륨 액세스 그룹과 연결되지 않습니다.

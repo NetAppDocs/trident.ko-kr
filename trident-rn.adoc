@@ -19,6 +19,31 @@ WARNING: 설치 프로그램 zip 파일에 제공되는 Linux용 tridentctl 바�
 
 
 
+[[whats-new-in-26-10-2]]
+== 26.10.2의 새로운 기능
+
+NetApp Trident 및 Trident Protect의 새로운 기능, 개선 사항, 버그 수정 및 사용 중단 예정 기능에 대해 알아보세요.
+
+
+
+[[trident]]
+=== 트라이던트
+
+
+
+==== 수정
+
+* * Kubernetes *:
++
+** 동시 `NodePublish` 호출로 인해 발생하던 충돌 문제를 수정했습니다.
+** 백엔드 초기화 중에 가능한 SVM 데이터 LIF 중 일부만 발견되어 이후 iSCSI 볼륨 연결에 영향을 미치던 문제를 수정했습니다.
+** 동일한 백엔드에서 StorageClasses 전체에 걸쳐 클론을 생성할 때(동시성이 활성화된 경우 포함) TridentVolume이 요청된 StorageClass 및 AccessMode를 기록하도록 볼륨 클론 메타데이터를 수정했습니다(Issue link:https://github.com/NetApp/trident/issues/1162["#1162"]).
+
+
+
+
+
+
 [[whats-new-in-26-10-1]]
 == 26.10.1의 새로운 기능
 
