@@ -9,8 +9,9 @@ entries:
 - title: Trident 업그레이드 또는 제거
   url: "/trident-docker/upgrade-uninstall-docker.html"
 - title: 볼륨 작업
-  url: "/trident-docker/volumes-docker.html"
   entries:
+  - title: 개요
+    url: "/trident-docker/volumes-docker.html"
   - title: 드라이버별 볼륨 옵션
     url: "/trident-docker/volume-driver-options.html"
 - title: 로그를 수집합니다
