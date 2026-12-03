@@ -67,6 +67,18 @@ NetApp Trident 및 Trident Protect의 새로운 기능, 개선 사항, 버그 �
 
 
 
+[[trident-protect]]
+=== Trident 프로텍트
+
+
+
+==== 수정
+
+* 애플리케이션 `resourceFilter`이 제외한 리소스를 삭제하는 AppMirrorRelationship (AMR) 정리 문제가 수정되었습니다. 이 문제는 장애 조치 후 AMR이  `Established`(으)로 다시 설정될 때 발생했습니다. 이제 정리 작업은  `resourceFilter`을(를) 따릅니다.
+
+
+
+
 [[whats-new-in-26-10]]
 == 26.10의 새로운 기능
 
