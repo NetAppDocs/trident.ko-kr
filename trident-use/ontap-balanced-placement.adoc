@@ -57,7 +57,7 @@ ONTAP 백엔드에서 ONTAP 균형 배치 기능을 활성화할 수 있습니�
 | 통합 ONTAP(AFF, FAS, ASA) | 거짓입니다 | 균형 배치를 활성화하지 않으면 Trident는 애그리게이트를 선택합니다. 
 
 
-| NetApp AFX (ONTAP 9.19.1 이상) | "참"입니다 | 균형 잡힌 배치가 필요합니다.  `useBalancedPlacement`을  `false`로 설정하면 백엔드 유효성 검사가 실패합니다. 
+| NetApp AFX (ONTAP 9.19.1 이상) | "참"입니다 | 균형 잡힌 배치가 필요합니다.  `useBalancedPlacement`을  `"false"`로 설정하면 백엔드 유효성 검사가 실패합니다. 
 
 
 | NetApp AFX (ONTAP 9.19.1 이전 버전) | 거짓입니다 | 균형 잡힌 배치는 불가능합니다. 
@@ -72,7 +72,7 @@ ONTAP 백엔드에서 ONTAP 균형 배치 기능을 활성화할 수 있습니�
 | 매개 변수 | 설명 | 기본값 
 
 
-| `useBalancedPlacement` | 새 볼륨에 대한 애그리게이트 선택을 ONTAP에 위임합니다. 이 옵션은 백엔드 구성의 루트 또는 개별 가상 풀에서 설정합니다. | `false`; `true` ONTAP 9.19.1 이상의 AFX용 
+| `useBalancedPlacement` | 새 볼륨에 대한 애그리게이트 선택을 ONTAP에 위임합니다. 이 옵션을 백엔드 구성의 루트 또는 개별 가상 풀에서 문자열 `"true"`로 설정하십시오. | `"false"`; `"true"` ONTAP 9.19.1 이상의 AFX용 
 |===
 
 
@@ -105,7 +105,7 @@ dataLIF: 10.0.0.2
 svm: trident_svm
 username: cluster-admin
 password: <password>
-useBalancedPlacement: true
+useBalancedPlacement: "true"
 ----
 다음 예시는  `TridentBackendConfig`을 사용하여 균형 잡힌 배치를 활성화합니다.
 
@@ -121,7 +121,7 @@ spec:
   backendName: nas-balanced-placement
   managementLIF: 10.0.0.1
   svm: trident_svm
-  useBalancedPlacement: true
+  useBalancedPlacement: "true"
   credentials:
     name: backend-tbc-ontap-nas-secret
 ----
@@ -140,7 +140,7 @@ password: <password>
 storage:
 - labels:
     performance: gold
-  useBalancedPlacement: true
+  useBalancedPlacement: "true"
 - labels:
     performance: bronze
 ----
@@ -156,14 +156,14 @@ storage:
 | 구성 | 결과 
 
 
-| `useBalancedPlacement: true` ONTAP 9.19.1 이전 버전 | 유효성 검사에 실패했습니다. ONTAP 9.19.1 이상 버전으로 업그레이드하십시오. 
+| `useBalancedPlacement: "true"` ONTAP 9.19.1 이전 버전 | 유효성 검사에 실패했습니다. ONTAP 9.19.1 이상 버전으로 업그레이드하십시오. 
 
 
-| `useBalancedPlacement: true` ZAPI를 사용하는 백엔드에서 | 유효성 검사에 실패했습니다. 백엔드를 REST를 사용하도록 구성하십시오. 
+| `useBalancedPlacement: "true"` ZAPI를 사용하는 백엔드에서 | 유효성 검사에 실패했습니다. 백엔드를 REST를 사용하도록 구성하십시오. 
 
 
-| `useBalancedPlacement: true` 특정 애그리게이트와 결합 | 유효성 검사에 실패했습니다. 애그리게이트 구성을 제거하거나 균형 배치 기능을 비활성화하십시오. 
+| `useBalancedPlacement: "true"` 특정 애그리게이트와 결합 | 유효성 검사에 실패했습니다. 애그리게이트 구성을 제거하거나 균형 배치 기능을 비활성화하십시오. 
 
 
-| `useBalancedPlacement: false` ONTAP 9.19.1 이상 버전이 설치된 AFX에서 사용 가능 | 유효성 검사에 실패했습니다. ONTAP 9.19.1 이상 버전에서 AFX를 사용하려면 균형 배치가 필요합니다. 
+| `useBalancedPlacement: "false"` ONTAP 9.19.1 이상 버전이 설치된 AFX에서 사용 가능 | 유효성 검사에 실패했습니다. ONTAP 9.19.1 이상 버전에서 AFX를 사용하려면 균형 배치가 필요합니다. 
 |===

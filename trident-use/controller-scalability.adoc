@@ -55,6 +55,8 @@ Trident는 여러 스토리지 드라이버에 걸쳐 동시성을 향상시켜 
 * '솔더불-산'
 
 
+ `ontap-nas-economy` 및 `ontap-san-economy`에 대한 동시성 지원은 Trident 26.02에서 Technical Preview로 도입되었으며 Trident 26.06에서 일반 공급(GA)되었습니다. Trident 26.10에서는 두 드라이버 모두 GA 수준에서 동시성을 지원합니다. <<enable-controller-scalability,컨트롤러 확장성 활성화>>에 설명된 전역 `enableConcurrency` 옵션을 사용하여 활성화하십시오. 드라이버별 별도 설정은 없습니다.
+
 [NOTE]
 ====
 The `google-cloud-netapp-volumes`와 `google-cloud-netapp-volumes-san`드라이버는 서로 다릅니다. Trident는 `google-cloud-netapp-volumes`만 지원합니다. 백엔드 구성이나 예제에서 `google-cloud-netapp-volumes-san`를 사용하지 마십시오.

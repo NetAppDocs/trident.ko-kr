@@ -68,7 +68,7 @@ NOTE: "vsadmin" 자격 증명을 사용하는 경우, 은 `managementLIF` SVM의
 | 챕터시크릿 | CHAP 이니시에이터 암호입니다. useCHAP=true인 경우 필수입니다 | "" 
 
 
-| '라벨' | 볼륨에 적용할 임의의 JSON 형식 레이블 세트입니다 | "" 
+| '라벨' | ONTAP 스토리지 시스템의 볼륨에 적용할 임의의 JSON 형식 레이블 세트입니다. 이것은 스토리지 볼륨 레이블이며, PersistentVolume(PV)의 Kubernetes 레이블이 아닙니다. | "" 
 
 
 | 챕터타겟이니터시크릿 | CHAP 타겟 이니시에이터 암호입니다. useCHAP=true인 경우 필수입니다 | "" 
@@ -109,17 +109,17 @@ NOTE: SVM에서 애그리게이트가 업데이트되면 Trident 컨트롤러를
 
 *ASA r2 시스템에 대해서는 지정하지 마세요*.
 
-* `useBalancedPlacement`이(가)  `true`(으)로 설정된 경우 지정하지 마십시오.*
+* `useBalancedPlacement`이(가)  `"true"`(으)로 설정된 경우 지정하지 마십시오.*
  a| 
 ""
 
 
 
 | `useBalancedPlacement`  a| 
-새 볼륨에 대한 애그리게이트 선택을 ONTAP에 위임합니다[Boolean]. ONTAP 9.19.1 이상이 필요하며  `useREST`을(를)  `true`로 설정해야 합니다.  `aggregate`와 함께 사용할 수 없습니다.
+새 볼륨에 대한 애그리게이트 선택을 ONTAP에 위임합니다. 활성화하려면 문자열 `"true"`로 설정하십시오. ONTAP 9.19.1 이상이 필요하며  `useREST`을(를)  `true`(으)로 설정해야 합니다.  `aggregate`와(과) 함께 사용할 수 없습니다.
 
 요구 사항 및 예시는 link:ontap-balanced-placement.html["ONTAP 백엔드와 함께 균형 잡힌 배치 사용"]을 참조하십시오.
-| 거짓입니다 
+| `"false"` 
 
 
 | 제한선태사용법 | 사용량이 이 비율을 초과하면 프로비저닝이 실패합니다. Amazon FSx for NetApp ONTAP 백엔드를 사용하는 경우 을 지정하지  `limitAggregateUsage`마십시오. 제공된 및 `vsadmin` 에는 `fsxadmin` 애그리게이트 사용량을 검색하고 Trident를 사용하여 제한하는 데 필요한 권한이 포함되어 있지 않습니다. *ASA r2 시스템에 대해서는 지정하지 마세요*. | ""(기본적으로 적용되지 않음) 
@@ -435,7 +435,7 @@ managementLIF: 10.0.0.1
 svm: svm_iscsi
 username: vsadmin
 password: <password>
-useBalancedPlacement: true
+useBalancedPlacement: "true"
 ----
 ====
 .NVMe/TCP 예

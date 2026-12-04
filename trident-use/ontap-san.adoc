@@ -101,11 +101,21 @@ RWO, 공화당
 xfs, ext3, ext4
 
 |===
+
+
+[[choosing-between-ontap-san-and-ontap-san-economy]]
+==  `ontap-san` 및  `ontap-san-economy` 중 선택
+
+ `ontap-san` 드라이버는 각 PVC에 대해 전용 FlexVol 볼륨과 LUN을 생성합니다. 대신  `ontap-san-economy` 드라이버는 각 PVC를 FlexVol 볼륨의 공유 풀 내에 LUN으로 생성합니다.  `lunsPerFlexvol` 백엔드 옵션은 Trident가 각 FlexVol에 배치하는 LUN의 최대 수를 제어합니다. 기본값은 100이며 50에서 200까지 설정할 수 있습니다.
+
+여러 PVC가  `ontap-san-economy`와(과) 함께 각 FlexVol을 공유하기 때문에, 이 드라이버는 PVC당 하나의 ONTAP 볼륨을 생성하는 환경보다 더 많은 PVC를 지원할 수 있습니다. 이것이 “지원되는 ONTAP 볼륨 제한보다 높은 영구 볼륨 사용 수”가 의미하는 바입니다. 즉, 요청된 PVC 수가 FlexVol 볼륨에 대한 ONTAP 제한을 초과한다는 것이지, 스토리지 용량이나 ONTAP 제한 자체가 증가한다는 의미는 아닙니다. 이코노미 풀은 여전히 FlexVol 볼륨과 LUN을 사용하며, 각각의 ONTAP 제한이 적용됩니다.
+
+예상되는 PVC 수로 인해 PVC당 전용 FlexVol을 사용하는 것이 비현실적이고 iSCSI가 요구 사항을 충족하는 경우  `ontap-san-economy`을(를) 선택하십시오. FC 또는 NVMe/TCP가 필요하거나 각 PVC에 전용 FlexVol이 필요한 경우  `ontap-san`을(를) 사용하십시오. FlexVol 수준 설정 및 작업은 공유 FlexVol의 모든 LUN에 적용되므로, 이코노미 드라이버를 선택하기 전에 link:../trident-reco/integrate-trident.html["Trident와 Kubernetes 통합"]에서 기능 차이 및 제한 사항을 검토하십시오.
+
 [WARNING]
 ====
-* 사용 `ontap-san-economy` 영구 볼륨 사용 수가 보다 높을 것으로 예상되는 경우에만 link:https://docs.netapp.com/us-en/ontap/volumes/storage-limits-reference.html["지원되는 ONTAP 볼륨 제한"^].
-* 사용 `ontap-nas-economy` 영구 볼륨 사용 수가 보다 높을 것으로 예상되는 경우에만 link:https://docs.netapp.com/us-en/ontap/volumes/storage-limits-reference.html["지원되는 ONTAP 볼륨 제한"^] 및 `ontap-san-economy` 드라이버를 사용할 수 없습니다.
-* 사용하지 마십시오 `ontap-nas-economy` 데이터 보호, 재해 복구 또는 이동성이 필요할 것으로 예상되는 경우
+* PVC 개수가 지원되는 ONTAP 볼륨 제한을 초과할 것으로 예상되고 iSCSI가 요구 사항을 충족하는 경우에만  `ontap-san-economy`을(를) 사용하십시오. 위의 설명과 link:https://docs.netapp.com/us-en/ontap/volumes/storage-limits-reference.html["지원되는 ONTAP 볼륨 제한"^]을(를) 참조하십시오.
+* 데이터 보호, 재해 복구 또는 이동성이 필요할 것으로 예상되는 경우  `ontap-nas-economy`을(를) 사용하지 마십시오.
 * ONTAP 볼륨 자동 크기 조정은  `ontap-san` 및  `ontap-san-economy`에서 지원됩니다. ONTAP NAS 드라이버에서는 지원되지 않습니다. 자세한 내용 및 제한 사항은 link:ontap-autosize.html["ONTAP 볼륨 자동 크기 조정을 구성합니다"]을 참조하십시오.
 
 

@@ -447,7 +447,7 @@ ONTAP-NAS, ONTAP-SAN, ONTAP-NAS-Flexgroup 드라이버에서 지원됩니다. Fl
 [[can-i-set-up-snapmirror-for-volumes-through-trident]]
 === Trident를 통해 볼륨에 SnapMirror를 설정할 수 있습니까?
 
-현재 ONTAP CLI 또는 OnCommand System Manager를 사용하여 외부에서 SnapMirror를 설정해야 합니다.
+예. Trident는  `TridentMirrorRelationship` 리소스를 사용하여 볼륨 수준의 SnapMirror 관계를 생성하고 관리할 수 있습니다. 지원되는 드라이버 및 설정 지침은 link:trident-use/vol-volume-replicate.html["SnapMirror를 사용하여 볼륨을 복제합니다"]를 참조하십시오. SVM 수준의 SnapMirror 복제는 ONTAP을 사용하여 Trident 외부에서 구성해야 합니다.
 
 
 

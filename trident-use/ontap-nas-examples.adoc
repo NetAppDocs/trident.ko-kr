@@ -66,7 +66,7 @@ NOTE: NetApp AFX 시스템의 경우에만 `ontap-nas` 지원됩니다.
 | 자동 내보내기 | 이 설정된 경우에 대해 Kubernetes 노드 IP를 필터링하는 CIDR `autoExportPolicy` 목록입니다. Trident는 및 `autoExportCIDRs` 옵션을 사용하여 `autoExportPolicy` 엑스포트 정책을 자동으로 관리할 수 있습니다. | ["0.0.0.0/0",":/0"]' 
 
 
-| '라벨' | 볼륨에 적용할 임의의 JSON 형식 레이블 세트입니다 | "" 
+| '라벨' | ONTAP 스토리지 시스템의 볼륨에 적용할 임의의 JSON 형식 레이블 세트입니다. 이것은 스토리지 볼륨 레이블이며, PersistentVolume(PV)의 Kubernetes 레이블이 아닙니다. | "" 
 
 
 | '고객증명서' | Base64 - 클라이언트 인증서의 인코딩된 값입니다. 인증서 기반 인증에 사용됩니다 | "" 
@@ -100,19 +100,19 @@ NOTE: SVM에서 애그리게이트가 업데이트되면 Trident 컨트롤러를
 
 *AFX 저장 시스템에 대해서는 지정하지 마세요.*
 
-* `useBalancedPlacement`이(가)  `true`(으)로 설정된 경우 지정하지 마십시오.*
+* `useBalancedPlacement`이(가)  `"true"`(으)로 설정된 경우 지정하지 마십시오.*
  a| 
 ""
 
 
 
 | `useBalancedPlacement`  a| 
-새 볼륨에 대한 애그리게이트 선택을 ONTAP에 위임합니다[Boolean]. ONTAP 9.19.1 이상이 필요하며  `useREST`을(를)  `true`로 설정해야 합니다.  `aggregate`와 함께 사용할 수 없습니다.
+새 볼륨에 대한 애그리게이트 선택을 ONTAP에 위임합니다. 활성화하려면 문자열 `"true"`로 설정하십시오. ONTAP 9.19.1 이상이 필요하며  `useREST`을(를)  `true`(으)로 설정해야 합니다.  `aggregate`와(과) 함께 사용할 수 없습니다.
 
 요구 사항 및 예시는 link:ontap-balanced-placement.html["ONTAP 백엔드와 함께 균형 잡힌 배치 사용"]을 참조하십시오.
 
-*명시된 경우, ONTAP 9.19.1 이상 버전의 AFX 스토리지 시스템에서는 항상  `true`으로 설정해야 합니다.*
-| `false`; `true` ONTAP 9.19.1 이상의 AFX 스토리지 시스템의 경우 
+*명시된 경우, ONTAP 9.19.1 이상 버전의 AFX 스토리지 시스템에서는 항상  `"true"`으로 설정해야 합니다.*
+| `"false"`; `"true"` ONTAP 9.19.1 이상의 AFX 스토리지 시스템의 경우 
 
 
 | 제한선태사용법 | 사용량이 이 백분율을 초과하면 프로비저닝에 실패합니다. * Amazon FSx for ONTAP 에는 적용되지 않습니다*. *AFX 저장 시스템에 대해서는 지정하지 마세요.* | ""(기본적으로 적용되지 않음) 
@@ -403,7 +403,7 @@ dataLIF: 10.0.0.2
 svm: svm_nfs
 username: vsadmin
 password: password
-useBalancedPlacement: true
+useBalancedPlacement: "true"
 ----
 ====
 .IPv6 주소 예
