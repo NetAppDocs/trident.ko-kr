@@ -171,7 +171,7 @@ volumeBindingMode: Immediate
 | 속성 | 유형 | 값 | 제공합니다 | 요청하십시오 | 에 의해 지원됩니다 
 
 
-| 미디어 ^1^ | 문자열 | HDD, 하이브리드, SSD | 풀에는 이 유형의 미디어가 포함되어 있으며, 하이브리드는 둘 모두를 의미합니다 | 지정된 미디어 유형입니다 | ONTAP-NAS, ONTAP-NAS-이코노미, ONTAP-NAS-Flexgroup, ONTAP-SAN, solidfire-SAN 
+| 미디어 ^1^ | 문자열 | HDD, 하이브리드, SSD | Pool은 이러한 미디어 유형을 광고하며  `hybrid`은(는) HDD와 SSD 모두를 나타냅니다. | 적격 풀을 필터링하는 데 사용되는 선택적 미디어 유형 | ONTAP-NAS, ONTAP-NAS-이코노미, ONTAP-NAS-Flexgroup, ONTAP-SAN, solidfire-SAN 
 
 
 | 프로비저닝 유형 | 문자열 | 얇고 두껍습니다 | 풀은 이 프로비저닝 방법을 지원합니다 | 프로비저닝 방법이 지정되었습니다 | Thick: All ONTAP; Thin: All ONTAP & solidfire-SAN 
@@ -196,6 +196,8 @@ ontap-nas, ontap-nas-economy, ontap-nas-flexgroup, ontap-san, solidfire-san, azu
 ^1^: ONTAP Select 시스템에서 지원되지 않습니다
 
 대부분의 경우 요청된 값이 프로비저닝에 직접적인 영향을 미치며, 예를 들어 일반 프로비저닝을 요청하면 볼륨이 걸쭉하게 프로비저닝됩니다. 하지만 Element 스토리지 풀은 제공된 IOPS 최소 및 최대값을 사용하여 요청된 값이 아닌 QoS 값을 설정합니다. 이 경우 요청된 값은 스토리지 풀을 선택하는 데만 사용됩니다.
+
+ `media` 속성은 NAS 드라이버를 포함하여 선택 사항입니다. 지정하면 요청된 다른 속성 외에도 미디어 유형별로 풀을 필터링합니다. 요청된 모든 속성과 일치하는 풀이 없으면 Trident는 볼륨을 프로비저닝할 수 없습니다. 미디어 유형별로 풀을 필터링해야 하는 경우가 아니면  `media`를 생략하십시오.
 
 이상적으로는 '속성'을 단독으로 사용하여 특정 클래스의 요구 사항을 충족하는 데 필요한 스토리지의 품질을 모델링할 수 있습니다. Trident는 사용자가 지정한 '속성'의 _ALL_과 일치하는 스토리지 풀을 자동으로 검색하여 선택합니다.
 

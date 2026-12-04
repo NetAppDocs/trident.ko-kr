@@ -19,7 +19,11 @@ Kubernetes StorageClass 개체를 구성하고 스토리지 클래스를 생성�
 [[configure-a-kubernetes-storageclass-object]]
 == Kubernetes StorageClass 개체를 구성합니다
 
-는 https://kubernetes.io/docs/concepts/storage/storage-classes/["Kubernetes StorageClass 객체"^] Trident를 해당 클래스에 사용되는 Provisioner로 식별하고 Trident에 볼륨 프로비저닝 방법을 지시합니다. 예를 들면 다음과 같습니다.
+ https://kubernetes.io/docs/concepts/storage/storage-classes/["Kubernetes StorageClass 객체"^]은(는) Trident를 프로비저너로 식별하고 Trident가 볼륨을 프로비저닝하는 방법을 지정합니다.
+
+이  `media` 매개변수는 NAS 드라이버를 포함하여 선택 사항입니다. 지정된 경우 요청된 미디어 유형((`hdd`,  `hybrid` 또는  `ssd`)을 알리는 스토리지 풀로 필터링합니다. 풀은 다른 StorageClass 요구 사항도 충족해야 합니다. 모든 요구 사항을 충족하는 풀이 없으면 Trident는 볼륨을 프로비저닝할 수 없습니다. 미디어 유형별로 풀을 필터링해야 하는 경우가 아니면  `media`를 생략하십시오.
+
+다음 예에서는  `media`을(를) 명시하지 않습니다:
 
 [source, yaml]
 ----
@@ -33,7 +37,6 @@ mountOptions:
   - nolock
 parameters:
   backendType: "ontap-nas"
-  media: "ssd"
 allowVolumeExpansion: true
 volumeBindingMode: Immediate
 ----

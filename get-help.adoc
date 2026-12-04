@@ -111,7 +111,7 @@ link:https://docs.netapp.com/us-en/trident-2304/index.html["23.04"^]
 [[netapp-technical-support]]
 == NetApp 기술 지원
 
-Trident에 대한 도움말을 보려면 를 사용하여 지원 번들을 만들어 `tridentctl logs -a -n trident` 로 `NetApp Support <Getting Help>`보내십시오.
+Trident에 대한 도움이 필요하면  `tridentctl logs -a -n trident`을(를) 실행하여 지원 번들을 생성하십시오. 지원 케이스를 열 때 번들을 첨부하거나 NetApp 지원 담당자에게 제공하십시오. 케이스를 열려면 link:https://www.netapp.com/company/contact-us/support/["NetApp 지원"^]에 문의하십시오.
 
 
 

@@ -21,6 +21,7 @@ Trident Protect를 사용하면 스냅샷이나 백업에서 애플리케이션�
 * Application Restore 시 해당 Application에 설정된 모든 execution hook이 App으로 복구된다. 복원 후 실행 후크가 있는 경우 복구 작업의 일부로 자동으로 실행됩니다.
 * Qtree 볼륨의 경우 백업에서 다른 네임스페이스 또는 원래 네임스페이스로 복원하는 기능이 지원됩니다. 그러나 Qtree 볼륨의 경우 스냅샷에서 다른 네임스페이스 또는 원래 네임스페이스로 복원하는 기능은 지원되지 않습니다.
 * 고급 설정을 사용하여 복원 작업을 사용자 정의할 수 있습니다. 자세한 내용은 다음을 참조하세요. link:../trident-protect/trident-protect-restore-settings.html["고급 Trident Protect 복원 설정 사용"].
+* 복원 사용자 지정 리소스에 주석을 사용하여 리소스 삭제 및 복원할 네임스페이스 주석 또는 레이블을 제어할 수 있습니다. 자세한 내용 및 지원되는 사용자 지정 리소스는 link:../trident-protect/trident-protect-restore-settings.html#supported-annotations["지원되는 주석"]을 참조하십시오.
 * 모든 네임스페이스 리소스를 복원하지 않고 아카이브에서 특정 KubeVirt 가상 머신(VM)을 복원하려면 복원 CR의 `includedVirtualMachines` 필드를 사용하십시오. 지원되는 CR, 필드 참조 및 YAML 예제는 link:trident-protect-kubevirt-vms.html["KubeVirt 가상 머신을 Trident Protect로 보호합니다"]을 참조하십시오.
 
 
