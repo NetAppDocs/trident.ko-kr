@@ -4,7 +4,7 @@ permalink: trident-docker/volumes-docker.html
 keywords: create volumes, Trident, trident for docker, docker, docker volume 
 summary: '볼륨을 생성하려면 필요에 따라 지정된 Trident 드라이버 이름으로 표준 `docker volume` 명령을 사용합니다.' 
 ---
-= 볼륨 작업
+= Docker용 Trident: 볼륨 작업
 :hardbreaks:
 :allow-uri-read: 
 :icons: font

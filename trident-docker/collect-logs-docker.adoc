@@ -4,7 +4,7 @@ permalink: trident-docker/collect-logs-docker.html
 keywords: deploy, Trident, trident for docker, docker, logs, binary, managed plugin 
 summary: 문제 해결에 도움이 되는 로그를 수집할 수 있습니다. 로그를 수집하는 방법은 Docker 플러그인을 실행하는 방법에 따라 다릅니다. 
 ---
-= 로그를 수집합니다
+= Docker용 Trident: 로그 수집
 :hardbreaks:
 :allow-uri-read: 
 :icons: font

@@ -1330,7 +1330,7 @@ IMPORTANT: 이제 Trident에서 Kubernetes 1.27이 지원됩니다. Kubernetes�
 .트라이던트
 * Amazon FSx for NetApp ONTAP를 통한 SMB 볼륨에 대한 지원을 ONTAP-NAS 스토리지 드라이버에 추가했습니다.
 * SMB 볼륨을 사용할 때 NTFS 권한에 대한 지원이 추가되었습니다.
-* CVS 서비스 수준이 있는 GCP 볼륨에 대한 스토리지 풀에 대한 지원이 추가되었습니다.
+* 서비스 수준이 다른 Google Cloud 볼륨에 대한 스토리지 풀 지원이 추가되었습니다.
 * ONTAP-NAS-flexgroup 스토리지 드라이버를 사용하여 FlexGroups를 생성할 때 flexgroupAggregateList의 선택적 사용에 대한 지원이 추가되었습니다.
 * 여러 개의 FlexVol 볼륨을 관리할 때 ONTAP-NAS 경제적인 스토리지 드라이버의 성능이 향상되었습니다
 * 모든 ONTAP NAS 스토리지 드라이버에 대해 데이터 LIF 업데이트를 사용하도록 설정했습니다.
@@ -1449,7 +1449,7 @@ IMPORTANT: 이제 Trident에서 Kubernetes 1.27이 지원됩니다. Kubernetes�
 [[removals]]
 === 제거
 
-* AWS CVS 드라이버(22.04 이후 더 이상 사용되지 않음)가 제거되었습니다.
+* 기존 AWS 클라우드 볼륨 드라이버(22.04 버전에서 더 이상 사용되지 않음)가 제거되었습니다.
 * 쿠버네티스
 +
 ** 노드 포드에 불필요한 SYS_ADMIN 기능이 제거되었습니다.
@@ -1577,7 +1577,7 @@ WARNING: v21.10.0 릴리즈에는 노드를 제거한 다음 Kubernetes 클러�
 [[fixes]]
 === 수정
 
-* GCP CVS 백엔드에서 볼륨을 가져올 때 잠재적인 경쟁 조건이 수정되어 가져오지 못했습니다.
+* Google Cloud 스토리지 백엔드에서 볼륨 가져오기가 실패할 수 있는 잠재적인 경쟁 조건을 수정했습니다.
 * 노드를 제거할 때 Trident 컨트롤러를 CrashLoopBackOff 상태로 전환할 수 있는 문제를 해결한 다음 Kubernetes 클러스터(GitHub 문제 669)에 다시 추가되었습니다.
 * SVM 이름이 지정되지 않은 경우 SVM이 더 이상 검색되지 않는 문제 해결(GitHub 문제 612)
 
@@ -1613,8 +1613,8 @@ WARNING: v21.10.0 릴리즈에는 노드를 제거한 다음 Kubernetes 클러�
 [[enhancements]]
 === 향상된 기능
 
-* GCP-CVS 성능 볼륨에 대한 "unixPermissions" 옵션에 대한 지원이 추가되었습니다.
-* 600GiB~1TiB 범위의 GCP에서 확장성 최적화 CVS 볼륨 지원 추가
+* Google Cloud의 성능 서비스 수준 볼륨에서  `unixPermissions` 옵션에 대한 지원이 추가되었습니다.
+* Google Cloud에서 600GiB~1TiB 범위의 확장 최적화 볼륨에 대한 지원이 추가되었습니다.
 * Kubernetes 관련 개선사항:
 +
 ** Kubernetes 1.22에 대한 지원이 추가되었습니다.

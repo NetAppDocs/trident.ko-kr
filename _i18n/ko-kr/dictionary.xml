@@ -795,8 +795,6 @@
   <block id="1077a1a91a96498c2f56bc630e632eee" category="list-text">스냅샷 크기 계산 수정(GitHub 문제 611)</block>
   <block id="27b76ffa775f907a1fd51f21a669551b" category="list-text">Kubernetes API 서버에 연결할 수 없는 경우 조정을 중지하도록 Trident 연산자를 수정했습니다(GitHub 문제 599).</block>
   <block id="c1748037d10cffabb8e95e4ccf77c613" category="section-title">향상된 기능</block>
-  <block id="1f9e922b6eff6cb06fca1ed9137eed38" category="list-text">GCP-CVS 성능 볼륨에 대한 "unixPermissions" 옵션에 대한 지원이 추가되었습니다.</block>
-  <block id="294b850a76a040c20913e76c2fe6589a" category="list-text">600GiB~1TiB 범위의 GCP에서 확장성 최적화 CVS 볼륨 지원 추가</block>
   <block id="0333eb54465646b87754facff75fdb5f" category="list-text">Kubernetes 관련 개선사항:</block>
   <block id="c32aa411caa1ffd0e30a271f5be834d9" category="list-text">Kubernetes 1.22에 대한 지원이 추가되었습니다.</block>
   <block id="fa1fd8841173fa7ccde5059fb7c2f903" category="list-text">Trident 운영자 및 제어 차트를 Kubernetes 1.22(GitHub 문제 628)와 함께 사용할 수 있도록 했습니다.</block>
@@ -1007,7 +1005,6 @@
   <block id="231afe47f3f37d3808096b36c28b4ded" category="inline-link">요소</block>
   <block id="1fdf61a8f946268990d8e15dd9069a6d" category="paragraph"><block ref="eca39b018af81e7b5c8e71b5b4aa3790" category="inline-link-rx"></block> 스토리지 관리자가 성능을 보장하고 단순화된 스토리지 설치 공간을 활용하여 워크로드를 통합할 수 있도록 지원합니다. Element는 스토리지 관리의 모든 측면을 자동화하는 API와 결합되어 스토리지 관리자가 더 적은 노력으로 더 많은 작업을 수행할 수 있게 합니다.</block>
   <block id="5ee08ab883e000ce6b739dbb0b6ff376" category="summary">Kubernetes 시스템 일부에 대해 자세히 알아보십시오.</block>
-  <block id="607ae6360b32f1bd6e559e915d414fab" category="doc">Kubernetes 개념</block>
   <block id="d60f0fff1c23a02458849862f593357e" category="inline-link">Kubernetes 시스템</block>
   <block id="a7018a5fd7b610274c7786aa5402e64d" category="paragraph">의 각 부분에 대해 자세히 알아보십시오<block ref="f01a74527fa0343e793eb393c9d4809a" category="inline-link-rx"></block>.</block>
   <block id="feabbbf9b5afb31194daf0d8e3ff75dc" category="doc">볼륨 작업</block>
@@ -1024,7 +1021,6 @@
   <block id="2747096689037792fa87de7a0e8440e2" category="list-text">기존 볼륨에서 새 볼륨을 생성합니다. 이렇게 하면 새 스냅샷이 생성됩니다.</block>
   <block id="31d9b5ed201aa44dbeae6d17d38c0c6f" category="list-text">볼륨의 기존 스냅샷에서 새 볼륨을 생성합니다. 새 스냅샷은 생성하지 않습니다.</block>
   <block id="516b30a46da41c6969cb7249d6567905" category="section-title">외부에서 생성된 볼륨에 액세스합니다</block>
-  <block id="3a3b7ac2e39541ea05707ccd6eb054d4" category="doc">알려진 문제 및 제한 사항</block>
   <block id="8bb35988eac5a841d2af092365f1aa42" category="section-title">이전 버전에서 Trident Docker 볼륨 플러그인을 20.10 이상으로 업그레이드하면 해당 파일 또는 디렉터리 오류가 없는 업그레이드 오류가 발생합니다.</block>
   <block id="7aebfa1e2291377e040de92d7f7f335f" category="list-title">해결 방법</block>
   <block id="f49f11bc5398ac13e500d16eac424e77" category="list-text">플러그인을 비활성화합니다.</block>
@@ -1224,7 +1220,6 @@
   <block id="a4233200da50a08b295311036bb03ac1" category="section-title">사용 중단</block>
   <block id="de6284c149d2e011da3909f1ef2af627" category="paragraph">Trident REST 인터페이스는 127.0.0.1 또는 [::1] 주소에서만 수신 및 제공할 수 있습니다</block>
   <block id="cdb544a92bee555749f43046d53ef34e" category="admonition">v21.10.0 릴리즈에는 노드를 제거한 다음 Kubernetes 클러스터에 다시 추가할 때 Trident 컨트롤러를 CrashLoopBackOff 상태로 전환할 수 있는 문제가 있습니다. 이 문제는 v21.10.1(GitHub 문제 669)에서 해결되었습니다.</block>
-  <block id="cd1bf2431d703fd3c62a278b9c812d56" category="list-text">GCP CVS 백엔드에서 볼륨을 가져올 때 잠재적인 경쟁 조건이 수정되어 가져오지 못했습니다.</block>
   <block id="8e1e1dad95de3dc781f25f58483acdf3" category="list-text">노드를 제거할 때 Trident 컨트롤러를 CrashLoopBackOff 상태로 전환할 수 있는 문제를 해결한 다음 Kubernetes 클러스터(GitHub 문제 669)에 다시 추가되었습니다.</block>
   <block id="d7c32cb5ff2be4aaff3a8eaea9d18e0d" category="list-text">SVM 이름이 지정되지 않은 경우 SVM이 더 이상 검색되지 않는 문제 해결(GitHub 문제 612)</block>
   <block id="94912f7fb206038e8527957b44dfbf25" category="paragraph">그러면 모든 Trident 포드가 다시 시작됩니다. 이 작업은 몇 초 정도 걸릴 수 있습니다. 'kubeck get pod-n trident'의 출력에서 '나이' 열을 관찰하여 이를 확인할 수 있습니다.</block>
@@ -1420,7 +1415,6 @@
   <block id="00ea108f36897d9ed3523b970b09e6ea" category="list-text">ONTAP 드라이버에 기술 미리 보기 자동 MetroCluster 전환 감지 기능이 추가되었습니다. (<block ref="0c9c84232975bfb33d3481050e5ef924" category="inline-link-macro-rx"></block>)</block>
   <block id="0b4fe975279063a2d1790cd061a8b8d1" category="list-text">** Kubernetes:** 최소 지원 Kubernetes를 1.19로 업데이트했습니다.</block>
   <block id="108e9d089b04380952a04c1021cdad80" category="list-text">백엔드 구성은 더 이상 단일 구성에서 여러 인증 유형을 사용할 수 없습니다.</block>
-  <block id="de278730ee66ed696db3f71d20aa30a5" category="list-text">AWS CVS 드라이버(22.04 이후 더 이상 사용되지 않음)가 제거되었습니다.</block>
   <block id="16cbbf51150ac75556b3850ff4a5a013" category="list-text">노드 포드에 불필요한 SYS_ADMIN 기능이 제거되었습니다.</block>
   <block id="9f0be62f4bbebd42af8782e0151af649" category="list-text">노드 준비 작업을 간단한 호스트 정보로 줄이고 활성 서비스 검색을 통해 작업 노드에서 NFS/iSCSI 서비스를 사용할 수 있다는 최선의 확인 작업을 수행할 수 있습니다.</block>
   <block id="5b6cf869265c13af8566f192b4ab3d2a" category="section-title">문서화</block>
@@ -1751,7 +1745,6 @@
   <block id="80a9d5ab26eec41d6d6967415e991c91" category="list-text">LUKS 암호화 볼륨 확장을 위한 지원이 추가되었습니다.</block>
   <block id="1e209dc1ac5964d0a9b1f9c2e9f2fc83" category="list-text">Kubernetes: LUKS 암호화 볼륨에 대한 자격 증명 회전 지원 추가.</block>
   <block id="8ce5e316405255bac435287fc5b61f0e" category="list-text">SMB 볼륨을 사용할 때 NTFS 권한에 대한 지원이 추가되었습니다.</block>
-  <block id="e67f9f12d1f7c510d94da478c87b7d19" category="list-text">CVS 서비스 수준이 있는 GCP 볼륨에 대한 스토리지 풀에 대한 지원이 추가되었습니다.</block>
   <block id="493569102442ea9186ac1061bb527388" category="list-text">ONTAP-NAS-flexgroup 스토리지 드라이버를 사용하여 FlexGroups를 생성할 때 flexgroupAggregateList의 선택적 사용에 대한 지원이 추가되었습니다.</block>
   <block id="c26c6c796afe3b5c10e0c830715daf3a" category="list-text">모든 ONTAP NAS 스토리지 드라이버에 대해 데이터 LIF 업데이트를 사용하도록 설정했습니다.</block>
   <block id="56f71deb4744b8ffc7a92bde36d3f4d4" category="list-text">호스트 노드 OS를 반영하도록 Trident 배포 및 DemonSet 명명 규칙을 업데이트했습니다.</block>
@@ -2380,7 +2373,6 @@
   <block id="302e5f91d375f03821f8fd6340563539" category="list-text">Azure NetApp Files 드라이버가 여러 내보내기 규칙을 사용하여 볼륨을 복제하지 못하는 문제가 해결되었습니다.</block>
   <block id="1d61f4e1411b6940bc918fb56346f64d" category="list-text">Azure NetApp Files 드라이버를 수정하여 중복된 리소스 이름을 허용하고 단일 위치로 작업을 제한했습니다.</block>
   <block id="409ee85d2342bf416b29a45a7b9c4e59" category="list-text">Azure NetApp Files 볼륨에 'unixPermissions' 옵션 지원이 추가되었습니다. (<block ref="b2ee1a79cce917ad1d60b3bec442914a" category="inline-link-macro-rx"></block>)</block>
-  <block id="9f65455ce006fe56e7588e4e14f1edb8" category="paragraph">서비스 클래스를 에뮬레이트하기 위한 가상 풀을 설계할 수 있습니다. Azure NetApp Files용 Cloud Volume Service에 대한 가상 풀 구현을 사용하여 다양한 서비스 클래스를 설정하는 방법을 살펴보겠습니다. 다양한 성능 수준을 나타내는 여러 레이블을 사용하여 Azure NetApp Files 백엔드를 구성합니다. 설정<block ref="28277e44c5db61612accdf326d137e96" prefix=" " category="inline-code"></block> 적절한 성과 수준에 맞게 종횡비를 지정하고 각 레이블 아래에 다른 필요한 요소를 추가합니다. 이제 다른 가상 풀에 매핑할 다른 Kubernetes 스토리지 클래스를 생성합니다. 를 사용합니다<block ref="bed471c4a88e25ac9a7e4a7b980700a8" prefix=" " category="inline-code"></block> 필드에서 각 StorageClass는 볼륨을 호스팅하는 데 사용할 수 있는 가상 풀을 호출합니다.</block>
   <block id="42f3b65b98b18c792b7b5534e40d2646" category="section-title">FSx for ONTAP 드라이버 세부 정보</block>
   <block id="629ac35dda697ad18f8fef7094213871" category="list-text">Trident의 이전 버전으로 다운그레이드하려면 먼저 를 실행하십시오<block ref="ac8650577d1b744589a6a11b60ac38c7" prefix=" " category="inline-code"></block> Trident를 제거하는 명령입니다. 원하는 를 다운로드합니다<block ref="f3d78353f8dac3e49bbefeb5f6a2383b" category="inline-link-rx"></block> 를 사용하여 를 설치합니다<block ref="430bf77bee6c59d385d4194f84c21b16" prefix=" " category="inline-code"></block> 명령.</block>
   <block id="4f5dbc74e3448e08fe0e7bfd62876fc8" category="open-title">Trident 운영자</block>
@@ -7995,4 +7987,18 @@ AKS 클러스터에서 관리되는 ID가 설정된 경우 선택 사항입니�
   <block id="eaae9d7fbb5cf5596f8f4c6888d4107b" category="paragraph">새로 생성된 20 MiB PVC를 1 GiB로 확장하려면 PVC를 편집하고 <block ref="02b011e6fe36e26e5f7365ba08bf5a48" prefix=" " category="inline-code"></block>을(를) <block ref="a8b5be68fb4198e14dac774ac7a15245" prefix=" " category="inline-code"></block>(으)로 설정합니다:</block>
   <block id="84fdaed8acf710e65d17ed9222d1cd23" category="admonition">Trident에 대한 도움이 필요한 경우 <block ref="1d41e2024c69110ad6054ffc785ca8e0" prefix=" " category="inline-code"></block>을(를) 실행하여 지원 번들을 생성하십시오. 번들을 지원 케이스에 첨부하거나 NetApp 지원 담당자에게 제공하십시오. 케이스를 개설하려면 <block ref="2e71e7d789b531664ff64122fb0c323d" category="inline-link-macro-rx"></block>에 문의하십시오.</block>
   <block id="19e01c608dc83c4f2383225028d58d5a" category="paragraph">Helm 설치 후 Trident 및 해당 CRD를 완전히 제거하려면:</block>
+  <block id="cc96840dfe950e7ef1b52b17a48baf32" category="doc">Docker용 Trident: 로그 수집</block>
+  <block id="0e44d5d539fb2242a9b7a56a1f1f25f7" category="doc">Docker용 Trident: 알려진 문제 및 제한 사항</block>
+  <block id="eb3bc200466be0f97a892f723cab38d4" category="doc">Docker용 Trident 배포를 위한 필수 조건</block>
+  <block id="70d647785637d5dc21d0e8810c99dc39" category="doc">Docker용 Trident: 스토리지 구성 옵션</block>
+  <block id="f3e27f58e5295f365ec1424bcb02d835" category="doc">Docker용 Trident: 드라이버별 볼륨 옵션</block>
+  <block id="89abca78787157d4829fa1d30ec6e36f" category="doc">Docker용 Trident: 볼륨 작업</block>
+  <block id="68d3b22dd51a9fe57a6831c9334da34a" category="paragraph">가상 풀을 설계하여 서비스 클래스를 에뮬레이션할 수 있습니다. Azure NetApp Files를 사용하여 다양한 서비스 클래스를 생성하려면 서로 다른 성능 수준을 나타내는 여러 레이블로 백엔드를 구성합니다. <block ref="28277e44c5db61612accdf326d137e96" prefix=" " category="inline-code"></block> 애스펙트를 적절한 성능 수준으로 설정하고 필요한 다른 애스펙트를 각 레이블에 추가합니다. 그런 다음 가상 풀에 매핑되는 Kubernetes StorageClasses를 생성합니다. <block ref="bed471c4a88e25ac9a7e4a7b980700a8" prefix=" " category="inline-code"></block> 필드를 사용하여 어떤 가상 풀이 볼륨을 호스팅할 수 있는지 지정합니다.</block>
+  <block id="7b584790d6823b5f215b483cba85f4d8" category="doc">Trident Kubernetes 개념</block>
+  <block id="606d97cf751af164cfae70d82db71f00" category="doc">Trident 명령줄 옵션</block>
+  <block id="f101109cf3dd9bd34d80873dcd5fcac4" category="list-text">서비스 수준이 다른 Google Cloud 볼륨에 대한 스토리지 풀 지원이 추가되었습니다.</block>
+  <block id="7fbd61ff0dc5b023595dc8a4d2ef7436" category="list-text">기존 AWS 클라우드 볼륨 드라이버(22.04 버전에서 더 이상 사용되지 않음)가 제거되었습니다.</block>
+  <block id="5b3fb0e0d0212be4b296a8f6cfdad2f1" category="list-text">Google Cloud 스토리지 백엔드에서 볼륨 가져오기가 실패할 수 있는 잠재적인 경쟁 조건을 수정했습니다.</block>
+  <block id="73b6612465559f0876c62fb15153f7d2" category="list-text">Google Cloud의 성능 서비스 수준 볼륨에서 <block ref="c005e78d4bd808038335c32dd84cf7da" prefix=" " category="inline-code"></block> 옵션에 대한 지원이 추가되었습니다.</block>
+  <block id="9b088daa842268b5f75bc5ec5bfae827" category="list-text">Google Cloud에서 600GiB~1TiB 범위의 확장 최적화 볼륨에 대한 지원이 추가되었습니다.</block>
 </blocks>
